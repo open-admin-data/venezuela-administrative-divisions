@@ -1,0 +1,47 @@
+{
+  "id": "VE1510",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bolivariano Guaicaipuro",
+    "en": "Bolivariano Guaicaipuro",
+    "slug": "bolivariano-guaicaipuro-ve1510"
+  },
+  "code": {
+    "id": "VE1510",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.248",
+    "lon": "-67"
+  },
+  "metadata": {},
+  "source": {}
+}

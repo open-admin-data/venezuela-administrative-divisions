@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE040602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Trinidad",
+      "en": "La Trinidad",
+      "slug": "la-trinidad-ve040602"
+    },
+    "code": {
+      "id": "VE040602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0406",
+      "level": 2,
+      "name": {
+        "local": "Rómulo Gallegos",
+        "en": "Romulo Gallegos",
+        "slug": "romulo-gallegos-ve0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0406",
+        "level": 2,
+        "name": {
+          "local": "Rómulo Gallegos",
+          "en": "Romulo Gallegos",
+          "slug": "romulo-gallegos-ve0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.199",
+      "lon": "-69.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Elorza",
+      "en": "Urbana Elorza",
+      "slug": "urbana-elorza-ve040601"
+    },
+    "code": {
+      "id": "VE040601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0406",
+      "level": 2,
+      "name": {
+        "local": "Rómulo Gallegos",
+        "en": "Romulo Gallegos",
+        "slug": "romulo-gallegos-ve0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0406",
+        "level": 2,
+        "name": {
+          "local": "Rómulo Gallegos",
+          "en": "Romulo Gallegos",
+          "slug": "romulo-gallegos-ve0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.774",
+      "lon": "-69.379"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

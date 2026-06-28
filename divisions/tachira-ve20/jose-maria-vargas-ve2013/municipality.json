@@ -1,0 +1,47 @@
+{
+  "id": "VE2013",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "José María Vargas",
+    "en": "Jose Maria Vargas",
+    "slug": "jose-maria-vargas-ve2013"
+  },
+  "code": {
+    "id": "VE2013",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.02",
+    "lon": "-72.078"
+  },
+  "metadata": {},
+  "source": {}
+}

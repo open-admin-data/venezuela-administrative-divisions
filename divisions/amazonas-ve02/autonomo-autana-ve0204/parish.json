@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE020404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guayapo",
+      "en": "Guayapo",
+      "slug": "guayapo-ve020404"
+    },
+    "code": {
+      "id": "VE020404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0204",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Autana",
+        "en": "Autonomo Autana",
+        "slug": "autonomo-autana-ve0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0204",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Autana",
+          "en": "Autonomo Autana",
+          "slug": "autonomo-autana-ve0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.408",
+      "lon": "-67.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Munduapo",
+      "en": "Munduapo",
+      "slug": "munduapo-ve020403"
+    },
+    "code": {
+      "id": "VE020403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0204",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Autana",
+        "en": "Autonomo Autana",
+        "slug": "autonomo-autana-ve0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0204",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Autana",
+          "en": "Autonomo Autana",
+          "slug": "autonomo-autana-ve0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.856",
+      "lon": "-67.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Samariapo",
+      "en": "Samariapo",
+      "slug": "samariapo-ve020401"
+    },
+    "code": {
+      "id": "VE020401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0204",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Autana",
+        "en": "Autonomo Autana",
+        "slug": "autonomo-autana-ve0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0204",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Autana",
+          "en": "Autonomo Autana",
+          "slug": "autonomo-autana-ve0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.357",
+      "lon": "-67.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sipapo",
+      "en": "Sipapo",
+      "slug": "sipapo-ve020402"
+    },
+    "code": {
+      "id": "VE020402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0204",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Autana",
+        "en": "Autonomo Autana",
+        "slug": "autonomo-autana-ve0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0204",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Autana",
+          "en": "Autonomo Autana",
+          "slug": "autonomo-autana-ve0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.108",
+      "lon": "-67.331"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

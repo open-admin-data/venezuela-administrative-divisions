@@ -1,0 +1,989 @@
+[
+  {
+    "id": "VE2301",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Almirante Padilla",
+      "en": "Almirante Padilla",
+      "slug": "almirante-padilla-ve2301"
+    },
+    "code": {
+      "id": "VE2301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.055",
+      "lon": "-71.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2302",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Baralt",
+      "en": "Baralt",
+      "slug": "baralt-ve2302"
+    },
+    "code": {
+      "id": "VE2302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.969",
+      "lon": "-70.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2303",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cabimas",
+      "en": "Cabimas",
+      "slug": "cabimas-ve2303"
+    },
+    "code": {
+      "id": "VE2303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "-71.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2304",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Catatumbo",
+      "en": "Catatumbo",
+      "slug": "catatumbo-ve2304"
+    },
+    "code": {
+      "id": "VE2304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.988",
+      "lon": "-72.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2305",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Colon",
+      "en": "Colon",
+      "slug": "colon-ve2305"
+    },
+    "code": {
+      "id": "VE2305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.832",
+      "lon": "-71.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2306",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Francisco Javier Pulgar",
+      "en": "Francisco Javier Pulgar",
+      "slug": "francisco-javier-pulgar-ve2306"
+    },
+    "code": {
+      "id": "VE2306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.888",
+      "lon": "-71.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2315",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Indígena Bolivariano Guajira",
+      "en": "Indigena Bolivariano Guajira",
+      "slug": "indigena-bolivariano-guajira-ve2315"
+    },
+    "code": {
+      "id": "VE2315",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.418",
+      "lon": "-72.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2307",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jesús Enrique Lossada",
+      "en": "Jesus Enrique Lossada",
+      "slug": "jesus-enrique-lossada-ve2307"
+    },
+    "code": {
+      "id": "VE2307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.563",
+      "lon": "-72.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2308",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jesús María Semprum",
+      "en": "Jesus Maria Semprum",
+      "slug": "jesus-maria-semprum-ve2308"
+    },
+    "code": {
+      "id": "VE2308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.996",
+      "lon": "-72.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2309",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Cañada de Urdaneta",
+      "en": "La Canada de Urdaneta",
+      "slug": "la-canada-de-urdaneta-ve2309"
+    },
+    "code": {
+      "id": "VE2309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.297",
+      "lon": "-71.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2310",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lagunillas",
+      "en": "Lagunillas",
+      "slug": "lagunillas-ve2310"
+    },
+    "code": {
+      "id": "VE2310",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.239",
+      "lon": "-71.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2311",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Machiques de Perija",
+      "en": "Machiques de Perija",
+      "slug": "machiques-de-perija-ve2311"
+    },
+    "code": {
+      "id": "VE2311",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.822",
+      "lon": "-72.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2312",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mara",
+      "en": "Mara",
+      "slug": "mara-ve2312"
+    },
+    "code": {
+      "id": "VE2312",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.932",
+      "lon": "-72.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2313",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maracaibo",
+      "en": "Maracaibo",
+      "slug": "maracaibo-ve2313"
+    },
+    "code": {
+      "id": "VE2313",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.676",
+      "lon": "-71.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2314",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve2314"
+    },
+    "code": {
+      "id": "VE2314",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.713",
+      "lon": "-71.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2316",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rosario de Perija",
+      "en": "Rosario de Perija",
+      "slug": "rosario-de-perija-ve2316"
+    },
+    "code": {
+      "id": "VE2316",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.231",
+      "lon": "-72.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2317",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve2317"
+    },
+    "code": {
+      "id": "VE2317",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.556",
+      "lon": "-71.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rita",
+      "en": "Santa Rita",
+      "slug": "santa-rita-ve2318"
+    },
+    "code": {
+      "id": "VE2318",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.528",
+      "lon": "-71.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2319",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simón Bolívar",
+      "en": "Simón Bolívar",
+      "slug": "simn-bolvar-ve2319"
+    },
+    "code": {
+      "id": "VE2319",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.299",
+      "lon": "-71.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve2320"
+    },
+    "code": {
+      "id": "VE2320",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.032",
+      "lon": "-71.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2321",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valmore Rodríguez",
+      "en": "Valmore Rodriguez",
+      "slug": "valmore-rodriguez-ve2321"
+    },
+    "code": {
+      "id": "VE2321",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.173",
+      "lon": "-70.968"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

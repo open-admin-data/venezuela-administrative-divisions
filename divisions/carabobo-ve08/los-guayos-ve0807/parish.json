@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE080701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana los Guayos",
+      "en": "Urbana los Guayos",
+      "slug": "urbana-los-guayos-ve080701"
+    },
+    "code": {
+      "id": "VE080701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0807",
+      "level": 2,
+      "name": {
+        "local": "Los Guayos",
+        "en": "Los Guayos",
+        "slug": "los-guayos-ve0807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0807",
+        "level": 2,
+        "name": {
+          "local": "Los Guayos",
+          "en": "Los Guayos",
+          "slug": "los-guayos-ve0807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.152",
+      "lon": "-67.895"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

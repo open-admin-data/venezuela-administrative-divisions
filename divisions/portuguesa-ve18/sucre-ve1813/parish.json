@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE181301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Sucre",
+      "en": "Capital Sucre",
+      "slug": "capital-sucre-ve181301"
+    },
+    "code": {
+      "id": "VE181301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1813",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1813",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.319",
+      "lon": "-70.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-ve181302"
+    },
+    "code": {
+      "id": "VE181302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1813",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1813",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.235",
+      "lon": "-70.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de Saguaz",
+      "en": "San Jose de Saguaz",
+      "slug": "san-jose-de-saguaz-ve181305"
+    },
+    "code": {
+      "id": "VE181305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1813",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1813",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.393",
+      "lon": "-69.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael de Palo Alzado",
+      "en": "San Rafael de Palo Alzado",
+      "slug": "san-rafael-de-palo-alzado-ve181303"
+    },
+    "code": {
+      "id": "VE181303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1813",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1813",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.326",
+      "lon": "-70.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Uvencio Antonio Velásquez",
+      "en": "Uvencio Antonio Velasquez",
+      "slug": "uvencio-antonio-velasquez-ve181304"
+    },
+    "code": {
+      "id": "VE181304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1813",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1813",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.226",
+      "lon": "-69.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181306",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Villa Rosa",
+      "en": "Villa Rosa",
+      "slug": "villa-rosa-ve181306"
+    },
+    "code": {
+      "id": "VE181306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1813",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1813",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.321",
+      "lon": "-69.94"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE2011",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Independencia",
+    "en": "Independencia",
+    "slug": "independencia-ve2011"
+  },
+  "code": {
+    "id": "VE2011",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.816",
+    "lon": "-72.291"
+  },
+  "metadata": {},
+  "source": {}
+}

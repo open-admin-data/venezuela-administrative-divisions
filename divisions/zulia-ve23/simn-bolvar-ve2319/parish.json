@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE231901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Manrique",
+      "en": "Manuel Manrique",
+      "slug": "manuel-manrique-ve231901"
+    },
+    "code": {
+      "id": "VE231901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2319",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simón Bolívar",
+        "slug": "simn-bolvar-ve2319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2319",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simón Bolívar",
+          "slug": "simn-bolvar-ve2319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.256",
+      "lon": "-71.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rafael María Baralt",
+      "en": "Rafael Maria Baralt",
+      "slug": "rafael-maria-baralt-ve231902"
+    },
+    "code": {
+      "id": "VE231902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2319",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simón Bolívar",
+        "slug": "simn-bolvar-ve2319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2319",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simón Bolívar",
+          "slug": "simn-bolvar-ve2319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.294",
+      "lon": "-71.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rafael Urdaneta",
+      "en": "Rafael Urdaneta",
+      "slug": "rafael-urdaneta-ve231903"
+    },
+    "code": {
+      "id": "VE231903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2319",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simón Bolívar",
+        "slug": "simn-bolvar-ve2319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2319",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simón Bolívar",
+          "slug": "simn-bolvar-ve2319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.321",
+      "lon": "-71.261"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

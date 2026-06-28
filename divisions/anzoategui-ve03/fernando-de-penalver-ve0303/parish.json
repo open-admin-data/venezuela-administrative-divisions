@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE030301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Fernando de Peñalver",
+      "en": "Fernando de Penalver",
+      "slug": "fernando-de-penalver-ve030301"
+    },
+    "code": {
+      "id": "VE030301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0303",
+      "level": 2,
+      "name": {
+        "local": "Fernando de Peñalver",
+        "en": "Fernando de Penalver",
+        "slug": "fernando-de-penalver-ve0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0303",
+        "level": 2,
+        "name": {
+          "local": "Fernando de Peñalver",
+          "en": "Fernando de Penalver",
+          "slug": "fernando-de-penalver-ve0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.97",
+      "lon": "-65.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-ve030302"
+    },
+    "code": {
+      "id": "VE030302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0303",
+      "level": 2,
+      "name": {
+        "local": "Fernando de Peñalver",
+        "en": "Fernando de Penalver",
+        "slug": "fernando-de-penalver-ve0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0303",
+        "level": 2,
+        "name": {
+          "local": "Fernando de Peñalver",
+          "en": "Fernando de Penalver",
+          "slug": "fernando-de-penalver-ve0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.89",
+      "lon": "-64.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve030303"
+    },
+    "code": {
+      "id": "VE030303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0303",
+      "level": 2,
+      "name": {
+        "local": "Fernando de Peñalver",
+        "en": "Fernando de Penalver",
+        "slug": "fernando-de-penalver-ve0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0303",
+        "level": 2,
+        "name": {
+          "local": "Fernando de Peñalver",
+          "en": "Fernando de Penalver",
+          "slug": "fernando-de-penalver-ve0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.064",
+      "lon": "-65.269"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

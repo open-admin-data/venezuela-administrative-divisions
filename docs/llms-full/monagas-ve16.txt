@@ -1,0 +1,250 @@
+# Monagas — Venezuela Administrative Divisions
+
+> 13 municipalitys, 44 parishs
+> Code: VE16
+> Coordinates: 9.35, -63.148
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acosta
+
+Code: VE1601, Coordinates: 10.121, -63.712
+Parishs: 2
+
+#### Capital Acosta
+
+Code: VE160101, Coordinates: 10.081, -63.774
+
+#### San Francisco
+
+Code: VE160102, Coordinates: 10.168, -63.67
+
+### Aguasay
+
+Code: VE1602, Coordinates: 9.255, -63.637
+Parishs: 1
+
+#### Aguasay
+
+Code: VE160201, Coordinates: 9.255, -63.637
+
+### Bolívar (Bolivar)
+
+Code: VE1603, Coordinates: 10.117, -63.129
+Parishs: 1
+
+#### Bolívar (Bolivar)
+
+Code: VE160301, Coordinates: 10.117, -63.129
+
+### Caripe
+
+Code: VE1604, Coordinates: 10.196, -63.418
+Parishs: 6
+
+#### Capital Caripe
+
+Code: VE160401, Coordinates: 10.15, -63.495
+
+#### El Guácharo (El Guacharo)
+
+Code: VE160402, Coordinates: 10.154, -63.559
+
+#### La Guanota
+
+Code: VE160403, Coordinates: 10.257, -63.452
+
+#### Sabana de Piedra
+
+Code: VE160404, Coordinates: 10.264, -63.509
+
+#### San Agustín (San Agustin)
+
+Code: VE160405, Coordinates: 10.192, -63.517
+
+#### Teresen
+
+Code: VE160406, Coordinates: 10.176, -63.347
+
+### Cedeño (Cedeno)
+
+Code: VE1605, Coordinates: 9.816, -63.724
+Parishs: 4
+
+#### Areo
+
+Code: VE160502, Coordinates: 9.816, -63.83
+
+#### Capital Cedeño (Capital Cedeno)
+
+Code: VE160501, Coordinates: 9.816, -63.577
+
+#### San Félix (San Felix)
+
+Code: VE160503, Coordinates: 9.961, -63.694
+
+#### Viento Fresco
+
+Code: VE160504, Coordinates: 9.801, -63.673
+
+### Ezequiel Zamora
+
+Code: VE1606, Coordinates: 9.594, -63.707
+Parishs: 2
+
+#### Capital Ezequiel Zamora
+
+Code: VE160601, Coordinates: 9.714, -63.642
+
+#### El Tejero
+
+Code: VE160602, Coordinates: 9.602, -63.703
+
+### Libertador
+
+Code: VE1607, Coordinates: 8.934, -62.69
+Parishs: 4
+
+#### Capital Libertador
+
+Code: VE160701, Coordinates: 9.001, -62.655
+
+#### Chaguaramas
+
+Code: VE160702, Coordinates: 8.654, -62.866
+
+#### Las Alhuacas
+
+Code: VE160703, Coordinates: 9.217, -62.479
+
+#### Tabasca
+
+Code: VE160704, Coordinates: 9.181, -62.366
+
+### Maturín (Maturin)
+
+Code: VE1608, Coordinates: 9.507, -62.947
+Parishs: 11
+
+#### Alto de los Godos
+
+Code: VE160802, Coordinates: 9.716, -63.196
+
+#### Boquerón (Boqueron)
+
+Code: VE160803, Coordinates: 9.8, -63.217
+
+#### Capital Maturín (Capital Maturin)
+
+Code: VE160801, Coordinates: 9.341, -62.938
+
+#### El Corozo
+
+Code: VE160807, Coordinates: 9.669, -63.37
+
+#### El Furrial
+
+Code: VE160808, Coordinates: 9.684, -63.463
+
+#### Jusepín (Jusepin)
+
+Code: VE160809, Coordinates: 9.753, -63.44
+
+#### La Pica
+
+Code: VE160810, Coordinates: 9.956, -62.657
+
+#### Las Cocuizas
+
+Code: VE160804, Coordinates: 9.729, -63.13
+
+#### San Simón (San Simon)
+
+Code: VE160805, Coordinates: 9.748, -63.194
+
+#### San Vicente
+
+Code: VE160811, Coordinates: 9.724, -63.293
+
+#### Santa Cruz
+
+Code: VE160806, Coordinates: 9.673, -63.248
+
+### Piar
+
+Code: VE1609, Coordinates: 9.962, -63.427
+Parishs: 7
+
+#### Aparicio
+
+Code: VE160902, Coordinates: 10.017, -63.538
+
+#### Capital Piar
+
+Code: VE160901, Coordinates: 10.026, -63.405
+
+#### Chaguaramal
+
+Code: VE160903, Coordinates: 9.881, -63.436
+
+#### El Pinto
+
+Code: VE160904, Coordinates: 9.961, -63.34
+
+#### Guanaguana
+
+Code: VE160905, Coordinates: 10.076, -63.549
+
+#### La Toscana
+
+Code: VE160906, Coordinates: 9.859, -63.312
+
+#### Taguaya
+
+Code: VE160907, Coordinates: 9.936, -63.472
+
+### Punceres
+
+Code: VE1610, Coordinates: 10.003, -63.133
+Parishs: 2
+
+#### Cachipo
+
+Code: VE161002, Coordinates: 9.989, -63.039
+
+#### Capital Punceres
+
+Code: VE161001, Coordinates: 10.009, -63.178
+
+### Santa Babara
+
+Code: VE1611, Coordinates: 9.576, -63.545
+Parishs: 1
+
+#### Santa Barbará (Santa Barbara)
+
+Code: VE161101, Coordinates: 9.576, -63.545
+
+### Sotillo
+
+Code: VE1612, Coordinates: 8.636, -62.459
+Parishs: 2
+
+#### Capital Sotillo
+
+Code: VE161201, Coordinates: 8.701, -62.331
+
+#### Los Barrancos de Fajardo
+
+Code: VE161202, Coordinates: 8.583, -62.594
+
+### Uracoa
+
+Code: VE1613, Coordinates: 8.899, -62.344
+Parishs: 1
+
+#### Uracoa
+
+Code: VE161301, Coordinates: 8.899, -62.344
+

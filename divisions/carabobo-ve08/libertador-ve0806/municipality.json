@@ -1,0 +1,47 @@
+{
+  "id": "VE0806",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Libertador",
+    "en": "Libertador",
+    "slug": "libertador-ve0806"
+  },
+  "code": {
+    "id": "VE0806",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE08",
+    "level": 1,
+    "name": {
+      "local": "Carabobo",
+      "en": "Carabobo",
+      "slug": "carabobo-ve08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.056",
+    "lon": "-68.132"
+  },
+  "metadata": {},
+  "source": {}
+}

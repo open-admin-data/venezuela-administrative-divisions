@@ -1,0 +1,434 @@
+[
+  {
+    "id": "VE150102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Araguita",
+      "en": "Araguita",
+      "slug": "araguita-ve150102"
+    },
+    "code": {
+      "id": "VE150102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.163",
+      "lon": "-66.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arévalo González",
+      "en": "Arevalo Gonzalez",
+      "slug": "arevalo-gonzalez-ve150103"
+    },
+    "code": {
+      "id": "VE150103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.266",
+      "lon": "-66.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capaya",
+      "en": "Capaya",
+      "slug": "capaya-ve150104"
+    },
+    "code": {
+      "id": "VE150104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.457",
+      "lon": "-66.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caucagua",
+      "en": "Caucagua",
+      "slug": "caucagua-ve150101"
+    },
+    "code": {
+      "id": "VE150101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.315",
+      "lon": "-66.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Café",
+      "en": "El Cafe",
+      "slug": "el-cafe-ve150105"
+    },
+    "code": {
+      "id": "VE150105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.362",
+      "lon": "-66.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Marizapa",
+      "en": "Marizapa",
+      "slug": "marizapa-ve150106"
+    },
+    "code": {
+      "id": "VE150106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.278",
+      "lon": "-66.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150107",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Panaquire",
+      "en": "Panaquire",
+      "slug": "panaquire-ve150107"
+    },
+    "code": {
+      "id": "VE150107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.159",
+      "lon": "-66.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150108",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ribas",
+      "en": "Ribas",
+      "slug": "ribas-ve150108"
+    },
+    "code": {
+      "id": "VE150108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1501",
+      "level": 2,
+      "name": {
+        "local": "Acevedo",
+        "en": "Acevedo",
+        "slug": "acevedo-ve1501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1501",
+        "level": 2,
+        "name": {
+          "local": "Acevedo",
+          "en": "Acevedo",
+          "slug": "acevedo-ve1501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.105",
+      "lon": "-66.287"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

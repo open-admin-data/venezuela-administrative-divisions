@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE141702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cacute",
+      "en": "Cacute",
+      "slug": "cacute-ve141702"
+    },
+    "code": {
+      "id": "VE141702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1417",
+      "level": 2,
+      "name": {
+        "local": "Rangel",
+        "en": "Rangel",
+        "slug": "rangel-ve1417"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1417",
+        "level": 2,
+        "name": {
+          "local": "Rangel",
+          "en": "Rangel",
+          "slug": "rangel-ve1417"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.691",
+      "lon": "-71.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Rangel",
+      "en": "Capital Rangel",
+      "slug": "capital-rangel-ve141701"
+    },
+    "code": {
+      "id": "VE141701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1417",
+      "level": 2,
+      "name": {
+        "local": "Rangel",
+        "en": "Rangel",
+        "slug": "rangel-ve1417"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1417",
+        "level": 2,
+        "name": {
+          "local": "Rangel",
+          "en": "Rangel",
+          "slug": "rangel-ve1417"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.716",
+      "lon": "-70.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Toma",
+      "en": "La Toma",
+      "slug": "la-toma-ve141703"
+    },
+    "code": {
+      "id": "VE141703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1417",
+      "level": 2,
+      "name": {
+        "local": "Rangel",
+        "en": "Rangel",
+        "slug": "rangel-ve1417"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1417",
+        "level": 2,
+        "name": {
+          "local": "Rangel",
+          "en": "Rangel",
+          "slug": "rangel-ve1417"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.804",
+      "lon": "-70.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mucuruba",
+      "en": "Mucuruba",
+      "slug": "mucuruba-ve141704"
+    },
+    "code": {
+      "id": "VE141704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1417",
+      "level": 2,
+      "name": {
+        "local": "Rangel",
+        "en": "Rangel",
+        "slug": "rangel-ve1417"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1417",
+        "level": 2,
+        "name": {
+          "local": "Rangel",
+          "en": "Rangel",
+          "slug": "rangel-ve1417"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.721",
+      "lon": "-70.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141705",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-ve141705"
+    },
+    "code": {
+      "id": "VE141705",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1417",
+      "level": 2,
+      "name": {
+        "local": "Rangel",
+        "en": "Rangel",
+        "slug": "rangel-ve1417"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1417",
+        "level": 2,
+        "name": {
+          "local": "Rangel",
+          "en": "Rangel",
+          "slug": "rangel-ve1417"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.797",
+      "lon": "-70.843"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

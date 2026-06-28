@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE231602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Donaldo García",
+      "en": "Donaldo Garcia",
+      "slug": "donaldo-garcia-ve231602"
+    },
+    "code": {
+      "id": "VE231602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2316",
+      "level": 2,
+      "name": {
+        "local": "Rosario de Perija",
+        "en": "Rosario de Perija",
+        "slug": "rosario-de-perija-ve2316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2316",
+        "level": 2,
+        "name": {
+          "local": "Rosario de Perija",
+          "en": "Rosario de Perija",
+          "slug": "rosario-de-perija-ve2316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.978",
+      "lon": "-72.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Rosario",
+      "en": "El Rosario",
+      "slug": "el-rosario-ve231601"
+    },
+    "code": {
+      "id": "VE231601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2316",
+      "level": 2,
+      "name": {
+        "local": "Rosario de Perija",
+        "en": "Rosario de Perija",
+        "slug": "rosario-de-perija-ve2316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2316",
+        "level": 2,
+        "name": {
+          "local": "Rosario de Perija",
+          "en": "Rosario de Perija",
+          "slug": "rosario-de-perija-ve2316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.353",
+      "lon": "-72.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sixto Zambrano",
+      "en": "Sixto Zambrano",
+      "slug": "sixto-zambrano-ve231603"
+    },
+    "code": {
+      "id": "VE231603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2316",
+      "level": 2,
+      "name": {
+        "local": "Rosario de Perija",
+        "en": "Rosario de Perija",
+        "slug": "rosario-de-perija-ve2316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2316",
+        "level": 2,
+        "name": {
+          "local": "Rosario de Perija",
+          "en": "Rosario de Perija",
+          "slug": "rosario-de-perija-ve2316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.156",
+      "lon": "-72.299"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

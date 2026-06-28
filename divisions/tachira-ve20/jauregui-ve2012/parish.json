@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE201202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Emilio Constantino Guerrero",
+      "en": "Emilio Constantino Guerrero",
+      "slug": "emilio-constantino-guerrero-ve201202"
+    },
+    "code": {
+      "id": "VE201202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2012",
+      "level": 2,
+      "name": {
+        "local": "Jáuregui",
+        "en": "Jauregui",
+        "slug": "jauregui-ve2012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2012",
+        "level": 2,
+        "name": {
+          "local": "Jáuregui",
+          "en": "Jauregui",
+          "slug": "jauregui-ve2012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.297",
+      "lon": "-71.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jáuregui",
+      "en": "Jauregui",
+      "slug": "jauregui-ve201201"
+    },
+    "code": {
+      "id": "VE201201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2012",
+      "level": 2,
+      "name": {
+        "local": "Jáuregui",
+        "en": "Jauregui",
+        "slug": "jauregui-ve2012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2012",
+        "level": 2,
+        "name": {
+          "local": "Jáuregui",
+          "en": "Jauregui",
+          "slug": "jauregui-ve2012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.096",
+      "lon": "-71.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monseñor Miguel Antonio Salas",
+      "en": "Monsenor Miguel Antonio Salas",
+      "slug": "monsenor-miguel-antonio-salas-ve201203"
+    },
+    "code": {
+      "id": "VE201203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2012",
+      "level": 2,
+      "name": {
+        "local": "Jáuregui",
+        "en": "Jauregui",
+        "slug": "jauregui-ve2012"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2012",
+        "level": 2,
+        "name": {
+          "local": "Jáuregui",
+          "en": "Jauregui",
+          "slug": "jauregui-ve2012"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.194",
+      "lon": "-71.954"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

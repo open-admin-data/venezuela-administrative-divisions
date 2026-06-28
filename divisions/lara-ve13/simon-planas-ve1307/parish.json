@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE130702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Buria",
+      "en": "Buria",
+      "slug": "buria-ve130702"
+    },
+    "code": {
+      "id": "VE130702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1307",
+      "level": 2,
+      "name": {
+        "local": "Simón Planas",
+        "en": "Simon Planas",
+        "slug": "simon-planas-ve1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1307",
+        "level": 2,
+        "name": {
+          "local": "Simón Planas",
+          "en": "Simon Planas",
+          "slug": "simon-planas-ve1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.898",
+      "lon": "-69.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Gustavo Vegas León",
+      "en": "Gustavo Vegas Leon",
+      "slug": "gustavo-vegas-leon-ve130703"
+    },
+    "code": {
+      "id": "VE130703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1307",
+      "level": 2,
+      "name": {
+        "local": "Simón Planas",
+        "en": "Simon Planas",
+        "slug": "simon-planas-ve1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1307",
+        "level": 2,
+        "name": {
+          "local": "Simón Planas",
+          "en": "Simon Planas",
+          "slug": "simon-planas-ve1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "-69.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sarare",
+      "en": "Sarare",
+      "slug": "sarare-ve130701"
+    },
+    "code": {
+      "id": "VE130701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1307",
+      "level": 2,
+      "name": {
+        "local": "Simón Planas",
+        "en": "Simon Planas",
+        "slug": "simon-planas-ve1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1307",
+        "level": 2,
+        "name": {
+          "local": "Simón Planas",
+          "en": "Simon Planas",
+          "slug": "simon-planas-ve1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.816",
+      "lon": "-69.128"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

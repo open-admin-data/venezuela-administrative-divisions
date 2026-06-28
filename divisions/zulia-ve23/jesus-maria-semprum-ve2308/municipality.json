@@ -1,0 +1,47 @@
+{
+  "id": "VE2308",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Jesús María Semprum",
+    "en": "Jesus Maria Semprum",
+    "slug": "jesus-maria-semprum-ve2308"
+  },
+  "code": {
+    "id": "VE2308",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.996",
+    "lon": "-72.53"
+  },
+  "metadata": {},
+  "source": {}
+}

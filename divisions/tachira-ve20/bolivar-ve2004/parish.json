@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE200401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve200401"
+    },
+    "code": {
+      "id": "VE200401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2004",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2004",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.784",
+      "lon": "-72.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Isaías Medina Angarita",
+      "en": "Isaias Medina Angarita",
+      "slug": "isaias-medina-angarita-ve200404"
+    },
+    "code": {
+      "id": "VE200404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2004",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2004",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.699",
+      "lon": "-72.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Vicente Gómez",
+      "en": "Juan Vicente Gomez",
+      "slug": "juan-vicente-gomez-ve200403"
+    },
+    "code": {
+      "id": "VE200403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2004",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2004",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.788",
+      "lon": "-72.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Palotal",
+      "en": "Palotal",
+      "slug": "palotal-ve200402"
+    },
+    "code": {
+      "id": "VE200402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2004",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2004",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.845",
+      "lon": "-72.426"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

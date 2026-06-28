@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE070602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Andrés Eloy Blanco",
+      "en": "Andres Eloy Blanco",
+      "slug": "andres-eloy-blanco-ve070602"
+    },
+    "code": {
+      "id": "VE070602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0706",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0706",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.038",
+      "lon": "-62.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedro Cova",
+      "en": "Pedro Cova",
+      "slug": "pedro-cova-ve070603"
+    },
+    "code": {
+      "id": "VE070603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0706",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0706",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.973",
+      "lon": "-62.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Piar",
+      "en": "Seccion Capital Piar",
+      "slug": "seccion-capital-piar-ve070601"
+    },
+    "code": {
+      "id": "VE070601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0706",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0706",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.972",
+      "lon": "-62.575"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

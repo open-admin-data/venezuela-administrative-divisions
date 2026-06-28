@@ -1,0 +1,47 @@
+{
+  "id": "VE2120",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Valera",
+    "en": "Valera",
+    "slug": "valera-ve2120"
+  },
+  "code": {
+    "id": "VE2120",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.207",
+    "lon": "-70.664"
+  },
+  "metadata": {},
+  "source": {}
+}

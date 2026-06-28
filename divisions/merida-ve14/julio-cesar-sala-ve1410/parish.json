@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE141002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Palmira",
+      "en": "Palmira",
+      "slug": "palmira-ve141002"
+    },
+    "code": {
+      "id": "VE141002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1410",
+      "level": 2,
+      "name": {
+        "local": "Julio Cesar Sala",
+        "en": "Julio Cesar Sala",
+        "slug": "julio-cesar-sala-ve1410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1410",
+        "level": 2,
+        "name": {
+          "local": "Julio Cesar Sala",
+          "en": "Julio Cesar Sala",
+          "slug": "julio-cesar-sala-ve1410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.123",
+      "lon": "-70.877"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

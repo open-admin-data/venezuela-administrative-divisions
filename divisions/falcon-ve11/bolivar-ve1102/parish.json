@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE110202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aracua",
+      "en": "Aracua",
+      "slug": "aracua-ve110202"
+    },
+    "code": {
+      "id": "VE110202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1102",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1102",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.007",
+      "lon": "-69.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Peña",
+      "en": "La Pena",
+      "slug": "la-pena-ve110203"
+    },
+    "code": {
+      "id": "VE110203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1102",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1102",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.158",
+      "lon": "-69.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ve110201"
+    },
+    "code": {
+      "id": "VE110201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1102",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1102",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.115",
+      "lon": "-69.678"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

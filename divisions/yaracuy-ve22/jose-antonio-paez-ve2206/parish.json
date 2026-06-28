@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE220601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Antonio Páez",
+      "en": "Jose Antonio Paez",
+      "slug": "jose-antonio-paez-ve220601"
+    },
+    "code": {
+      "id": "VE220601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2206",
+      "level": 2,
+      "name": {
+        "local": "José Antonio Páez",
+        "en": "Jose Antonio Paez",
+        "slug": "jose-antonio-paez-ve2206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2206",
+        "level": 2,
+        "name": {
+          "local": "José Antonio Páez",
+          "en": "Jose Antonio Paez",
+          "slug": "jose-antonio-paez-ve2206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.075",
+      "lon": "-68.978"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

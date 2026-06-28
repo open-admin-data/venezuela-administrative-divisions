@@ -1,0 +1,47 @@
+{
+  "id": "VE0312",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Manuel Ezequiel Bruzual",
+    "en": "Manuel Ezequiel Bruzual",
+    "slug": "manuel-ezequiel-bruzual-ve0312"
+  },
+  "code": {
+    "id": "VE0312",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.869",
+    "lon": "-65.366"
+  },
+  "metadata": {},
+  "source": {}
+}

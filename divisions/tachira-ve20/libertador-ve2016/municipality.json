@@ -1,0 +1,47 @@
+{
+  "id": "VE2016",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Libertador",
+    "en": "Libertador",
+    "slug": "libertador-ve2016"
+  },
+  "code": {
+    "id": "VE2016",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.659",
+    "lon": "-71.65"
+  },
+  "metadata": {},
+  "source": {}
+}

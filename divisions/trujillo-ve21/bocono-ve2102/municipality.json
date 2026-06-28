@@ -1,0 +1,47 @@
+{
+  "id": "VE2102",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bocono",
+    "en": "Bocono",
+    "slug": "bocono-ve2102"
+  },
+  "code": {
+    "id": "VE2102",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.238",
+    "lon": "-70.233"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE221201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve221201"
+    },
+    "code": {
+      "id": "VE221201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2212",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2212",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.255",
+      "lon": "-68.819"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

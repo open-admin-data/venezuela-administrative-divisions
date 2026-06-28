@@ -1,0 +1,282 @@
+# Lara — Venezuela Administrative Divisions
+
+> 9 municipalitys, 57 parishs
+> Code: VE13
+> Coordinates: 10.073, -70.025
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Andrés Eloy Blanco
+
+Code: VE1301, Coordinates: 9.671, -69.544
+Parishs: 3
+
+#### Pio Tamayo
+
+Code: VE130101, Coordinates: 9.687, -69.619
+
+#### Quebrada Honda de Guache
+
+Code: VE130102, Coordinates: 9.607, -69.466
+
+#### Yacambu
+
+Code: VE130103, Coordinates: 9.696, -69.441
+
+### Crespo
+
+Code: VE1302, Coordinates: 10.312, -69.17
+Parishs: 2
+
+#### Freitez
+
+Code: VE130201, Coordinates: 10.309, -69.109
+
+#### José María Blanco (Jose Maria Blanco)
+
+Code: VE130202, Coordinates: 10.345, -69.227
+
+### Iribarren
+
+Code: VE1303, Coordinates: 10.116, -69.394
+Parishs: 10
+
+#### Aguedo Felipe Alvarado
+
+Code: VE130308, Coordinates: 10.313, -69.486
+
+#### Buena Vista
+
+Code: VE130309, Coordinates: 9.838, -69.456
+
+#### Catedral
+
+Code: VE130301, Coordinates: 10.081, -69.299
+
+#### Concepción (Concepcion)
+
+Code: VE130302, Coordinates: 10.054, -69.335
+
+#### El Cují (El Cuji)
+
+Code: VE130303, Coordinates: 10.192, -69.376
+
+#### Juan de Villegas
+
+Code: VE130304, Coordinates: 10.032, -69.448
+
+#### Juárez (Juarez)
+
+Code: VE130310, Coordinates: 9.88, -69.339
+
+#### Santa Rosa
+
+Code: VE130305, Coordinates: 10.104, -69.243
+
+#### Tamaca
+
+Code: VE130306, Coordinates: 10.275, -69.336
+
+#### Unión (Union)
+
+Code: VE130307, Coordinates: 10.136, -69.394
+
+### Jiménez (Jimenez)
+
+Code: VE1304, Coordinates: 9.935, -69.623
+Parishs: 8
+
+#### Cabo José Dorante (Cabo Jose Dorante)
+
+Code: VE130407, Coordinates: 9.884, -69.703
+
+#### Coronel Mariano Peraza
+
+Code: VE130408, Coordinates: 9.993, -69.62
+
+#### Cuara
+
+Code: VE130402, Coordinates: 9.865, -69.6
+
+#### Diego de Lozada
+
+Code: VE130403, Coordinates: 9.8, -69.571
+
+#### Juan Bautista Rodríguez (Juan Bautista Rodriguez)
+
+Code: VE130401, Coordinates: 9.97, -69.676
+
+#### Paraíso de San José (Paraiso de San Jose)
+
+Code: VE130404, Coordinates: 9.801, -69.511
+
+#### San Miguel
+
+Code: VE130405, Coordinates: 9.848, -69.518
+
+#### Tintorero
+
+Code: VE130406, Coordinates: 10.024, -69.582
+
+### Moran
+
+Code: VE1305, Coordinates: 9.708, -69.875
+Parishs: 8
+
+#### Anzoátegui (Anzoategui)
+
+Code: VE130502, Coordinates: 9.611, -69.885
+
+#### Bolívar (Bolivar)
+
+Code: VE130501, Coordinates: 9.833, -69.787
+
+#### Guárico (Guarico)
+
+Code: VE130503, Coordinates: 9.599, -69.774
+
+#### Hilario Luna y Luna
+
+Code: VE130504, Coordinates: 9.481, -69.766
+
+#### Humocaro Alto
+
+Code: VE130505, Coordinates: 9.575, -70.029
+
+#### Humocaro Bajo
+
+Code: VE130506, Coordinates: 9.681, -69.951
+
+#### La Candelaria
+
+Code: VE130507, Coordinates: 9.453, -70.036
+
+#### Moran
+
+Code: VE130508, Coordinates: 9.829, -69.975
+
+### Palavecino
+
+Code: VE1306, Coordinates: 9.994, -69.235
+Parishs: 3
+
+#### Agua Viva
+
+Code: VE130603, Coordinates: 9.973, -69.299
+
+#### Cabudare
+
+Code: VE130601, Coordinates: 10.02, -69.268
+
+#### José Gregorio Bastidas (Jose Gregorio Bastidas)
+
+Code: VE130602, Coordinates: 9.971, -69.208
+
+### Simón Planas (Simon Planas)
+
+Code: VE1307, Coordinates: 9.847, -69.127
+Parishs: 3
+
+#### Buria
+
+Code: VE130702, Coordinates: 9.898, -69.018
+
+#### Gustavo Vegas León (Gustavo Vegas Leon)
+
+Code: VE130703, Coordinates: 9.75, -69.225
+
+#### Sarare
+
+Code: VE130701, Coordinates: 9.816, -69.128
+
+### Torres
+
+Code: VE1308, Coordinates: 10.164, -70.188
+Parishs: 16
+
+#### Altagracia
+
+Code: VE130817, Coordinates: 10.413, -70.24
+
+#### Antonio Díaz (Antonio Diaz)
+
+Code: VE130802, Coordinates: 9.986, -69.927
+
+#### Camacaro
+
+Code: VE130816, Coordinates: 10.272, -69.927
+
+#### Castañeda (Castaneda)
+
+Code: VE130804, Coordinates: 10.123, -69.75
+
+#### Cecilio Zubillaga
+
+Code: VE130805, Coordinates: 9.846, -70.173
+
+#### Chiquinquira
+
+Code: VE130806, Coordinates: 10.321, -70.036
+
+#### El Blanco
+
+Code: VE130807, Coordinates: 10.294, -70.552
+
+#### Espinoza de los Monteros
+
+Code: VE130808, Coordinates: 10.144, -69.906
+
+#### Lara
+
+Code: VE130809, Coordinates: 9.902, -70.06
+
+#### Las Mercedes
+
+Code: VE130810, Coordinates: 10.067, -70.419
+
+#### Manuel Morillo
+
+Code: VE130811, Coordinates: 9.895, -70.283
+
+#### Montaña Verde (Montana Verde)
+
+Code: VE130812, Coordinates: 10.104, -70.721
+
+#### Montes de Oca
+
+Code: VE130813, Coordinates: 10.337, -70.353
+
+#### Reyes Vargas
+
+Code: VE130803, Coordinates: 10.341, -69.799
+
+#### Torres
+
+Code: VE130814, Coordinates: 9.804, -70.12
+
+#### Trinidad Samuel
+
+Code: VE130801, Coordinates: 10.19, -70.123
+
+### Urdaneta
+
+Code: VE1309, Coordinates: 10.562, -69.553
+Parishs: 4
+
+#### Moroturo
+
+Code: VE130902, Coordinates: 10.579, -69.125
+
+#### San Miguel
+
+Code: VE130903, Coordinates: 10.593, -69.44
+
+#### Siquisique
+
+Code: VE130901, Coordinates: 10.562, -69.73
+
+#### Xaguas
+
+Code: VE130904, Coordinates: 10.587, -70.068
+

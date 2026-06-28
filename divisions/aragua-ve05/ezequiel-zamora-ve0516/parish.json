@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE051601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ezequiel Zamora",
+      "en": "Ezequiel Zamora",
+      "slug": "ezequiel-zamora-ve051601"
+    },
+    "code": {
+      "id": "VE051601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0516",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0516",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.031",
+      "lon": "-67.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051605",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Augusto Mijares",
+      "en": "No Urbana Augusto Mijares",
+      "slug": "no-urbana-augusto-mijares-ve051605"
+    },
+    "code": {
+      "id": "VE051605",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0516",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0516",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.074",
+      "lon": "-67.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Magdaleno",
+      "en": "No Urbana Magdaleno",
+      "slug": "no-urbana-magdaleno-ve051602"
+    },
+    "code": {
+      "id": "VE051602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0516",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0516",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.085",
+      "lon": "-67.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana San Francisco de Asís",
+      "en": "No Urbana San Francisco de Asis",
+      "slug": "no-urbana-san-francisco-de-asis-ve051603"
+    },
+    "code": {
+      "id": "VE051603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0516",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0516",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.069",
+      "lon": "-67.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051604",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Valles de Tucutunemo",
+      "en": "No Urbana Valles de Tucutunemo",
+      "slug": "no-urbana-valles-de-tucutunemo-ve051604"
+    },
+    "code": {
+      "id": "VE051604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0516",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0516",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.088",
+      "lon": "-67.383"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

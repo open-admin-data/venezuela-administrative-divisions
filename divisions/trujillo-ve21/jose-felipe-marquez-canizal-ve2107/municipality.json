@@ -1,0 +1,47 @@
+{
+  "id": "VE2107",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "José Felipe Márquez Cañizal",
+    "en": "Jose Felipe Marquez Canizal",
+    "slug": "jose-felipe-marquez-canizal-ve2107"
+  },
+  "code": {
+    "id": "VE2107",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.867",
+    "lon": "-70.579"
+  },
+  "metadata": {},
+  "source": {}
+}

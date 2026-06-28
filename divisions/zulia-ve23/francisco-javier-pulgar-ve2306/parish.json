@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE230602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carlos Quevedo",
+      "en": "Carlos Quevedo",
+      "slug": "carlos-quevedo-ve230602"
+    },
+    "code": {
+      "id": "VE230602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2306",
+      "level": 2,
+      "name": {
+        "local": "Francisco Javier Pulgar",
+        "en": "Francisco Javier Pulgar",
+        "slug": "francisco-javier-pulgar-ve2306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2306",
+        "level": 2,
+        "name": {
+          "local": "Francisco Javier Pulgar",
+          "en": "Francisco Javier Pulgar",
+          "slug": "francisco-javier-pulgar-ve2306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.874",
+      "lon": "-71.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco Javier Pulgar",
+      "en": "Francisco Javier Pulgar",
+      "slug": "francisco-javier-pulgar-ve230603"
+    },
+    "code": {
+      "id": "VE230603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2306",
+      "level": 2,
+      "name": {
+        "local": "Francisco Javier Pulgar",
+        "en": "Francisco Javier Pulgar",
+        "slug": "francisco-javier-pulgar-ve2306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2306",
+        "level": 2,
+        "name": {
+          "local": "Francisco Javier Pulgar",
+          "en": "Francisco Javier Pulgar",
+          "slug": "francisco-javier-pulgar-ve2306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.762",
+      "lon": "-71.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Simón Rodríguez",
+      "en": "Simon Rodriguez",
+      "slug": "simon-rodriguez-ve230601"
+    },
+    "code": {
+      "id": "VE230601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2306",
+      "level": 2,
+      "name": {
+        "local": "Francisco Javier Pulgar",
+        "en": "Francisco Javier Pulgar",
+        "slug": "francisco-javier-pulgar-ve2306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2306",
+        "level": 2,
+        "name": {
+          "local": "Francisco Javier Pulgar",
+          "en": "Francisco Javier Pulgar",
+          "slug": "francisco-javier-pulgar-ve2306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.987",
+      "lon": "-71.54"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

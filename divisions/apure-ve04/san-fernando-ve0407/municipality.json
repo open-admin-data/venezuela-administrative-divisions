@@ -1,0 +1,47 @@
+{
+  "id": "VE0407",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Fernando",
+    "en": "San Fernando",
+    "slug": "san-fernando-ve0407"
+  },
+  "code": {
+    "id": "VE0407",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE04",
+    "level": 1,
+    "name": {
+      "local": "Apure",
+      "en": "Apure",
+      "slug": "apure-ve04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.544",
+    "lon": "-66.945"
+  },
+  "metadata": {},
+  "source": {}
+}

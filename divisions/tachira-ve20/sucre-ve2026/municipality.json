@@ -1,0 +1,47 @@
+{
+  "id": "VE2026",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sucre",
+    "en": "Sucre",
+    "slug": "sucre-ve2026"
+  },
+  "code": {
+    "id": "VE2026",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.883",
+    "lon": "-72.043"
+  },
+  "metadata": {},
+  "source": {}
+}

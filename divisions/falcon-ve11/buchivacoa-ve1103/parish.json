@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE110302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bariro",
+      "en": "Bariro",
+      "slug": "bariro-ve110302"
+    },
+    "code": {
+      "id": "VE110302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1103",
+      "level": 2,
+      "name": {
+        "local": "Buchivacoa",
+        "en": "Buchivacoa",
+        "slug": "buchivacoa-ve1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1103",
+        "level": 2,
+        "name": {
+          "local": "Buchivacoa",
+          "en": "Buchivacoa",
+          "slug": "buchivacoa-ve1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.708",
+      "lon": "-70.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Borojo",
+      "en": "Borojo",
+      "slug": "borojo-ve110303"
+    },
+    "code": {
+      "id": "VE110303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1103",
+      "level": 2,
+      "name": {
+        "local": "Buchivacoa",
+        "en": "Buchivacoa",
+        "slug": "buchivacoa-ve1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1103",
+        "level": 2,
+        "name": {
+          "local": "Buchivacoa",
+          "en": "Buchivacoa",
+          "slug": "buchivacoa-ve1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.006",
+      "lon": "-70.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capatarida",
+      "en": "Capatarida",
+      "slug": "capatarida-ve110301"
+    },
+    "code": {
+      "id": "VE110301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1103",
+      "level": 2,
+      "name": {
+        "local": "Buchivacoa",
+        "en": "Buchivacoa",
+        "slug": "buchivacoa-ve1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1103",
+        "level": 2,
+        "name": {
+          "local": "Buchivacoa",
+          "en": "Buchivacoa",
+          "slug": "buchivacoa-ve1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.838",
+      "lon": "-70.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guajiro",
+      "en": "Guajiro",
+      "slug": "guajiro-ve110304"
+    },
+    "code": {
+      "id": "VE110304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1103",
+      "level": 2,
+      "name": {
+        "local": "Buchivacoa",
+        "en": "Buchivacoa",
+        "slug": "buchivacoa-ve1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1103",
+        "level": 2,
+        "name": {
+          "local": "Buchivacoa",
+          "en": "Buchivacoa",
+          "slug": "buchivacoa-ve1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.492",
+      "lon": "-70.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Seque",
+      "en": "Seque",
+      "slug": "seque-ve110305"
+    },
+    "code": {
+      "id": "VE110305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1103",
+      "level": 2,
+      "name": {
+        "local": "Buchivacoa",
+        "en": "Buchivacoa",
+        "slug": "buchivacoa-ve1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1103",
+        "level": 2,
+        "name": {
+          "local": "Buchivacoa",
+          "en": "Buchivacoa",
+          "slug": "buchivacoa-ve1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.936",
+      "lon": "-70.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110306",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Zazarida",
+      "en": "Zazarida",
+      "slug": "zazarida-ve110306"
+    },
+    "code": {
+      "id": "VE110306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1103",
+      "level": 2,
+      "name": {
+        "local": "Buchivacoa",
+        "en": "Buchivacoa",
+        "slug": "buchivacoa-ve1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1103",
+        "level": 2,
+        "name": {
+          "local": "Buchivacoa",
+          "en": "Buchivacoa",
+          "slug": "buchivacoa-ve1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.115",
+      "lon": "-70.45"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

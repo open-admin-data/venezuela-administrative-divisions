@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE152001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cua",
+      "en": "Cua",
+      "slug": "cua-ve152001"
+    },
+    "code": {
+      "id": "VE152001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1520",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve1520"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1520",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve1520"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.118",
+      "lon": "-66.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE152002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Nueva Cua",
+      "en": "Nueva Cua",
+      "slug": "nueva-cua-ve152002"
+    },
+    "code": {
+      "id": "VE152002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1520",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve1520"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1520",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve1520"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.113",
+      "lon": "-66.874"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

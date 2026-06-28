@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE161002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cachipo",
+      "en": "Cachipo",
+      "slug": "cachipo-ve161002"
+    },
+    "code": {
+      "id": "VE161002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1610",
+      "level": 2,
+      "name": {
+        "local": "Punceres",
+        "en": "Punceres",
+        "slug": "punceres-ve1610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1610",
+        "level": 2,
+        "name": {
+          "local": "Punceres",
+          "en": "Punceres",
+          "slug": "punceres-ve1610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.989",
+      "lon": "-63.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE161001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Punceres",
+      "en": "Capital Punceres",
+      "slug": "capital-punceres-ve161001"
+    },
+    "code": {
+      "id": "VE161001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1610",
+      "level": 2,
+      "name": {
+        "local": "Punceres",
+        "en": "Punceres",
+        "slug": "punceres-ve1610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1610",
+        "level": 2,
+        "name": {
+          "local": "Punceres",
+          "en": "Punceres",
+          "slug": "punceres-ve1610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.009",
+      "lon": "-63.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

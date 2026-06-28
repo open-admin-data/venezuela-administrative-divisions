@@ -1,0 +1,47 @@
+{
+  "id": "VE1409",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guaraque",
+    "en": "Guaraque",
+    "slug": "guaraque-ve1409"
+  },
+  "code": {
+    "id": "VE1409",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.152",
+    "lon": "-71.722"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE110602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Acurigua",
+      "en": "Acurigua",
+      "slug": "acurigua-ve110602"
+    },
+    "code": {
+      "id": "VE110602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1106",
+      "level": 2,
+      "name": {
+        "local": "Colina",
+        "en": "Colina",
+        "slug": "colina-ve1106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1106",
+        "level": 2,
+        "name": {
+          "local": "Colina",
+          "en": "Colina",
+          "slug": "colina-ve1106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.284",
+      "lon": "-69.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guaibacoa",
+      "en": "Guaibacoa",
+      "slug": "guaibacoa-ve110603"
+    },
+    "code": {
+      "id": "VE110603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1106",
+      "level": 2,
+      "name": {
+        "local": "Colina",
+        "en": "Colina",
+        "slug": "colina-ve1106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1106",
+        "level": 2,
+        "name": {
+          "local": "Colina",
+          "en": "Colina",
+          "slug": "colina-ve1106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.412",
+      "lon": "-69.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Vela de Coro",
+      "en": "La Vela de Coro",
+      "slug": "la-vela-de-coro-ve110601"
+    },
+    "code": {
+      "id": "VE110601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1106",
+      "level": 2,
+      "name": {
+        "local": "Colina",
+        "en": "Colina",
+        "slug": "colina-ve1106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1106",
+        "level": 2,
+        "name": {
+          "local": "Colina",
+          "en": "Colina",
+          "slug": "colina-ve1106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.445",
+      "lon": "-69.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110604",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Calderas",
+      "en": "Las Calderas",
+      "slug": "las-calderas-ve110604"
+    },
+    "code": {
+      "id": "VE110604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1106",
+      "level": 2,
+      "name": {
+        "local": "Colina",
+        "en": "Colina",
+        "slug": "colina-ve1106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1106",
+        "level": 2,
+        "name": {
+          "local": "Colina",
+          "en": "Colina",
+          "slug": "colina-ve1106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.408",
+      "lon": "-69.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110605",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Macoruca",
+      "en": "Macoruca",
+      "slug": "macoruca-ve110605"
+    },
+    "code": {
+      "id": "VE110605",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1106",
+      "level": 2,
+      "name": {
+        "local": "Colina",
+        "en": "Colina",
+        "slug": "colina-ve1106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1106",
+        "level": 2,
+        "name": {
+          "local": "Colina",
+          "en": "Colina",
+          "slug": "colina-ve1106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.213",
+      "lon": "-69.454"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE090402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Aguadita",
+      "en": "La Aguadita",
+      "slug": "la-aguadita-ve090402"
+    },
+    "code": {
+      "id": "VE090402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0904",
+      "level": 2,
+      "name": {
+        "local": "Lima Blanco",
+        "en": "Lima Blanco",
+        "slug": "lima-blanco-ve0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0904",
+        "level": 2,
+        "name": {
+          "local": "Lima Blanco",
+          "en": "Lima Blanco",
+          "slug": "lima-blanco-ve0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.806",
+      "lon": "-68.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE090401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Macapo",
+      "en": "Macapo",
+      "slug": "macapo-ve090401"
+    },
+    "code": {
+      "id": "VE090401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0904",
+      "level": 2,
+      "name": {
+        "local": "Lima Blanco",
+        "en": "Lima Blanco",
+        "slug": "lima-blanco-ve0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0904",
+        "level": 2,
+        "name": {
+          "local": "Lima Blanco",
+          "en": "Lima Blanco",
+          "slug": "lima-blanco-ve0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.835",
+      "lon": "-68.45"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

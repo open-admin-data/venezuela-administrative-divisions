@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE051701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco Linares Alcántara",
+      "en": "Francisco Linares Alcantara",
+      "slug": "francisco-linares-alcantara-ve051701"
+    },
+    "code": {
+      "id": "VE051701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0517",
+      "level": 2,
+      "name": {
+        "local": "Francisco Linares Alcántara",
+        "en": "Francisco Linares Alcantara",
+        "slug": "francisco-linares-alcantara-ve0517"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0517",
+        "level": 2,
+        "name": {
+          "local": "Francisco Linares Alcántara",
+          "en": "Francisco Linares Alcantara",
+          "slug": "francisco-linares-alcantara-ve0517"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.201",
+      "lon": "-67.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Francisco de Miranda",
+      "en": "No Urbana Francisco de Miranda",
+      "slug": "no-urbana-francisco-de-miranda-ve051702"
+    },
+    "code": {
+      "id": "VE051702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0517",
+      "level": 2,
+      "name": {
+        "local": "Francisco Linares Alcántara",
+        "en": "Francisco Linares Alcantara",
+        "slug": "francisco-linares-alcantara-ve0517"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0517",
+        "level": 2,
+        "name": {
+          "local": "Francisco Linares Alcántara",
+          "en": "Francisco Linares Alcantara",
+          "slug": "francisco-linares-alcantara-ve0517"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.203",
+      "lon": "-67.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Monseñor Feliciano González",
+      "en": "No Urbana Monsenor Feliciano Gonzalez",
+      "slug": "no-urbana-monsenor-feliciano-gonzalez-ve051703"
+    },
+    "code": {
+      "id": "VE051703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0517",
+      "level": 2,
+      "name": {
+        "local": "Francisco Linares Alcántara",
+        "en": "Francisco Linares Alcantara",
+        "slug": "francisco-linares-alcantara-ve0517"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0517",
+        "level": 2,
+        "name": {
+          "local": "Francisco Linares Alcántara",
+          "en": "Francisco Linares Alcantara",
+          "slug": "francisco-linares-alcantara-ve0517"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.201",
+      "lon": "-67.592"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

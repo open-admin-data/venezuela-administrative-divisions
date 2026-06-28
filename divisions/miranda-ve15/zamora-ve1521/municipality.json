@@ -1,0 +1,47 @@
+{
+  "id": "VE1521",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Zamora",
+    "en": "Zamora",
+    "slug": "zamora-ve1521"
+  },
+  "code": {
+    "id": "VE1521",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.437",
+    "lon": "-66.499"
+  },
+  "metadata": {},
+  "source": {}
+}

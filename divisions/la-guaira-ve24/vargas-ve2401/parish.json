@@ -1,0 +1,596 @@
+[
+  {
+    "id": "VE240101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caraballeda",
+      "en": "Caraballeda",
+      "slug": "caraballeda-ve240101"
+    },
+    "code": {
+      "id": "VE240101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.58",
+      "lon": "-66.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carayaca",
+      "en": "Carayaca",
+      "slug": "carayaca-ve240102"
+    },
+    "code": {
+      "id": "VE240102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.484",
+      "lon": "-67.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240111",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carlos Soublette",
+      "en": "Carlos Soublette",
+      "slug": "carlos-soublette-ve240111"
+    },
+    "code": {
+      "id": "VE240111",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.576",
+      "lon": "-66.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caruao",
+      "en": "Caruao",
+      "slug": "caruao-ve240103"
+    },
+    "code": {
+      "id": "VE240103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.578",
+      "lon": "-66.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Catia la Mar",
+      "en": "Catia la Mar",
+      "slug": "catia-la-mar-ve240104"
+    },
+    "code": {
+      "id": "VE240104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.579",
+      "lon": "-67.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Junko",
+      "en": "El Junko",
+      "slug": "el-junko-ve240105"
+    },
+    "code": {
+      "id": "VE240105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.482",
+      "lon": "-67.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Guaira",
+      "en": "La Guaira",
+      "slug": "la-guaira-ve240106"
+    },
+    "code": {
+      "id": "VE240106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.584",
+      "lon": "-66.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240107",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Macuto",
+      "en": "Macuto",
+      "slug": "macuto-ve240107"
+    },
+    "code": {
+      "id": "VE240107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.577",
+      "lon": "-66.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240108",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Maiquetía",
+      "en": "Maiquetia",
+      "slug": "maiquetia-ve240108"
+    },
+    "code": {
+      "id": "VE240108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.577",
+      "lon": "-66.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240109",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Naiguata",
+      "en": "Naiguata",
+      "slug": "naiguata-ve240109"
+    },
+    "code": {
+      "id": "VE240109",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.583",
+      "lon": "-66.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE240110",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urimare",
+      "en": "Urimare",
+      "slug": "urimare-ve240110"
+    },
+    "code": {
+      "id": "VE240110",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2401",
+      "level": 2,
+      "name": {
+        "local": "Vargas",
+        "en": "Vargas",
+        "slug": "vargas-ve2401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE24",
+        "level": 1,
+        "name": {
+          "local": "La Guaira",
+          "en": "La Guaira",
+          "slug": "la-guaira-ve24"
+        }
+      },
+      {
+        "id": "VE2401",
+        "level": 2,
+        "name": {
+          "local": "Vargas",
+          "en": "Vargas",
+          "slug": "vargas-ve2401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.584",
+      "lon": "-66.998"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

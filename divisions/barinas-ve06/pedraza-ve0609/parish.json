@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE060901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ciudad Bolivia",
+      "en": "Ciudad Bolivia",
+      "slug": "ciudad-bolivia-ve060901"
+    },
+    "code": {
+      "id": "VE060901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0609",
+      "level": 2,
+      "name": {
+        "local": "Pedraza",
+        "en": "Pedraza",
+        "slug": "pedraza-ve0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0609",
+        "level": 2,
+        "name": {
+          "local": "Pedraza",
+          "en": "Pedraza",
+          "slug": "pedraza-ve0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.197",
+      "lon": "-70.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ignacio Briceño",
+      "en": "Ignacio Briceno",
+      "slug": "ignacio-briceno-ve060902"
+    },
+    "code": {
+      "id": "VE060902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0609",
+      "level": 2,
+      "name": {
+        "local": "Pedraza",
+        "en": "Pedraza",
+        "slug": "pedraza-ve0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0609",
+        "level": 2,
+        "name": {
+          "local": "Pedraza",
+          "en": "Pedraza",
+          "slug": "pedraza-ve0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.607",
+      "lon": "-70.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Félix Ribas",
+      "en": "Jose Felix Ribas",
+      "slug": "jose-felix-ribas-ve060903"
+    },
+    "code": {
+      "id": "VE060903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0609",
+      "level": 2,
+      "name": {
+        "local": "Pedraza",
+        "en": "Pedraza",
+        "slug": "pedraza-ve0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0609",
+        "level": 2,
+        "name": {
+          "local": "Pedraza",
+          "en": "Pedraza",
+          "slug": "pedraza-ve0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.474",
+      "lon": "-70.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Páez",
+      "en": "Paez",
+      "slug": "paez-ve060904"
+    },
+    "code": {
+      "id": "VE060904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0609",
+      "level": 2,
+      "name": {
+        "local": "Pedraza",
+        "en": "Pedraza",
+        "slug": "pedraza-ve0609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0609",
+        "level": 2,
+        "name": {
+          "local": "Pedraza",
+          "en": "Pedraza",
+          "slug": "pedraza-ve0609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.938",
+      "lon": "-69.852"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

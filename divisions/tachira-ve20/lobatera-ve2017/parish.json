@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE201702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Constitución",
+      "en": "Constitucion",
+      "slug": "constitucion-ve201702"
+    },
+    "code": {
+      "id": "VE201702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2017",
+      "level": 2,
+      "name": {
+        "local": "Lobatera",
+        "en": "Lobatera",
+        "slug": "lobatera-ve2017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2017",
+        "level": 2,
+        "name": {
+          "local": "Lobatera",
+          "en": "Lobatera",
+          "slug": "lobatera-ve2017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.902",
+      "lon": "-72.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Lobatera",
+      "en": "Lobatera",
+      "slug": "lobatera-ve201701"
+    },
+    "code": {
+      "id": "VE201701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2017",
+      "level": 2,
+      "name": {
+        "local": "Lobatera",
+        "en": "Lobatera",
+        "slug": "lobatera-ve2017"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2017",
+        "level": 2,
+        "name": {
+          "local": "Lobatera",
+          "en": "Lobatera",
+          "slug": "lobatera-ve2017"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.957",
+      "lon": "-72.317"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

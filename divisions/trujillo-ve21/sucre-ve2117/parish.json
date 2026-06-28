@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE211702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Paraíso",
+      "en": "El Paraiso",
+      "slug": "el-paraiso-ve211702"
+    },
+    "code": {
+      "id": "VE211702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2117",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2117",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.557",
+      "lon": "-70.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-ve211703"
+    },
+    "code": {
+      "id": "VE211703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2117",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2117",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.496",
+      "lon": "-70.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabana de Mendoza",
+      "en": "Sabana de Mendoza",
+      "slug": "sabana-de-mendoza-ve211701"
+    },
+    "code": {
+      "id": "VE211701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2117",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2117",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.429",
+      "lon": "-70.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Valmore Rodríguez",
+      "en": "Valmore Rodriguez",
+      "slug": "valmore-rodriguez-ve211704"
+    },
+    "code": {
+      "id": "VE211704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2117",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2117",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.47",
+      "lon": "-70.79"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

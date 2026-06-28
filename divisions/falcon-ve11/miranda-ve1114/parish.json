@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE111404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guzmán Guillermo",
+      "en": "Guzman Guillermo",
+      "slug": "guzman-guillermo-ve111404"
+    },
+    "code": {
+      "id": "VE111404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.284",
+      "lon": "-69.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mitare",
+      "en": "Mitare",
+      "slug": "mitare-ve111405"
+    },
+    "code": {
+      "id": "VE111405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.417",
+      "lon": "-70.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rio Seco",
+      "en": "Rio Seco",
+      "slug": "rio-seco-ve111406"
+    },
+    "code": {
+      "id": "VE111406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.299",
+      "lon": "-70.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabaneta",
+      "en": "Sabaneta",
+      "slug": "sabaneta-ve111407"
+    },
+    "code": {
+      "id": "VE111407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.226",
+      "lon": "-69.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-ve111401"
+    },
+    "code": {
+      "id": "VE111401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.323",
+      "lon": "-69.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Gabriel",
+      "en": "San Gabriel",
+      "slug": "san-gabriel-ve111402"
+    },
+    "code": {
+      "id": "VE111402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.473",
+      "lon": "-69.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-ve111403"
+    },
+    "code": {
+      "id": "VE111403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1114",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1114",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.407",
+      "lon": "-69.771"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

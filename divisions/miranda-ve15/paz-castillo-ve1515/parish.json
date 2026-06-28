@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE151501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Lucia",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-ve151501"
+    },
+    "code": {
+      "id": "VE151501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1515",
+      "level": 2,
+      "name": {
+        "local": "Paz Castillo",
+        "en": "Paz Castillo",
+        "slug": "paz-castillo-ve1515"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1515",
+        "level": 2,
+        "name": {
+          "local": "Paz Castillo",
+          "en": "Paz Castillo",
+          "slug": "paz-castillo-ve1515"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.317",
+      "lon": "-66.658"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

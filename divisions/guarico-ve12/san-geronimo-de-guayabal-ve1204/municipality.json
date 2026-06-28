@@ -1,0 +1,47 @@
+{
+  "id": "VE1204",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Gerónimo de Guayabal",
+    "en": "San Geronimo de Guayabal",
+    "slug": "san-geronimo-de-guayabal-ve1204"
+  },
+  "code": {
+    "id": "VE1204",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE12",
+    "level": 1,
+    "name": {
+      "local": "Guárico",
+      "en": "Guarico",
+      "slug": "guarico-ve12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE12",
+      "level": 1,
+      "name": {
+        "local": "Guárico",
+        "en": "Guarico",
+        "slug": "guarico-ve12"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.071",
+    "lon": "-67.184"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,418 @@
+# Tachira — Venezuela Administrative Divisions
+
+> 29 municipalitys, 66 parishs
+> Code: VE20
+> Coordinates: 8.005, -72.01
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Andrés Bello (Andres Bello)
+
+Code: VE2001, Coordinates: 7.882, -72.148
+Parishs: 1
+
+#### Capital Andrés Bello (Capital Andres Bello)
+
+Code: VE200101, Coordinates: 7.882, -72.148
+
+### Antonio Rómulo Costa (Antonio Romulo Costa)
+
+Code: VE2002, Coordinates: 8.168, -72.165
+Parishs: 1
+
+#### Antonio Rómulo Acosta (Antonio Romulo Acosta)
+
+Code: VE200201, Coordinates: 8.168, -72.165
+
+### Ayacucho
+
+Code: VE2003, Coordinates: 8.147, -72.286
+Parishs: 3
+
+#### Ayacucho
+
+Code: VE200301, Coordinates: 8.04, -72.235
+
+#### Rivas Berti
+
+Code: VE200302, Coordinates: 8.198, -72.335
+
+#### San Pedro del Rio
+
+Code: VE200303, Coordinates: 8.04, -72.323
+
+### Bolívar (Bolivar)
+
+Code: VE2004, Coordinates: 7.754, -72.431
+Parishs: 4
+
+#### Bolívar (Bolivar)
+
+Code: VE200401, Coordinates: 7.784, -72.44
+
+#### Isaías Medina Angarita (Isaias Medina Angarita)
+
+Code: VE200404, Coordinates: 7.699, -72.438
+
+#### Juan Vicente Gómez (Juan Vicente Gomez)
+
+Code: VE200403, Coordinates: 7.788, -72.382
+
+#### Palotal
+
+Code: VE200402, Coordinates: 7.845, -72.426
+
+### Cárdenas (Cardenas)
+
+Code: VE2005, Coordinates: 7.784, -72.058
+Parishs: 3
+
+#### Amenodoro Rangel Lamus
+
+Code: VE200502, Coordinates: 7.804, -72.154
+
+#### Cárdenas (Cardenas)
+
+Code: VE200501, Coordinates: 7.824, -72.203
+
+#### La Florida
+
+Code: VE200503, Coordinates: 7.774, -72.052
+
+### Córdoba (Cordoba)
+
+Code: VE2006, Coordinates: 7.553, -72.206
+Parishs: 1
+
+#### Capital Córdoba (Capital Cordoba)
+
+Code: VE200601, Coordinates: 7.553, -72.206
+
+### Fernández Feo (Fernandez Feo)
+
+Code: VE2007, Coordinates: 7.548, -71.953
+Parishs: 3
+
+#### Alberto Adriani
+
+Code: VE200702, Coordinates: 7.452, -72.01
+
+#### Fernández Feo (Fernandez Feo)
+
+Code: VE200701, Coordinates: 7.596, -71.919
+
+#### Santo Domingo
+
+Code: VE200703, Coordinates: 7.631, -72.07
+
+### Francisco de Miranda
+
+Code: VE2008, Coordinates: 7.927, -71.895
+Parishs: 1
+
+#### San José de Bolívar (San Jose de Bolivar)
+
+Code: VE200801, Coordinates: 7.927, -71.895
+
+### García de Hevia (Garcia de Hevia)
+
+Code: VE2009, Coordinates: 8.332, -72.262
+Parishs: 3
+
+#### Boca de Grita
+
+Code: VE200902, Coordinates: 8.359, -72.371
+
+#### García de Hevia (Garcia de Hevia)
+
+Code: VE200901, Coordinates: 8.251, -72.234
+
+#### José Antonio Páez (Jose Antonio Paez)
+
+Code: VE200903, Coordinates: 8.416, -72.199
+
+### Guasimos
+
+Code: VE2010, Coordinates: 7.855, -72.232
+Parishs: 1
+
+#### Capital Guasimos
+
+Code: VE201001, Coordinates: 7.855, -72.232
+
+### Independencia
+
+Code: VE2011, Coordinates: 7.816, -72.291
+Parishs: 3
+
+#### Independencia
+
+Code: VE201101, Coordinates: 7.829, -72.296
+
+#### Juan Germán Roscio (Juan German Roscio)
+
+Code: VE201102, Coordinates: 7.774, -72.272
+
+#### Román Cárdenas (Roman Cardenas)
+
+Code: VE201103, Coordinates: 7.854, -72.284
+
+### Jáuregui (Jauregui)
+
+Code: VE2012, Coordinates: 8.194, -71.954
+Parishs: 3
+
+#### Emilio Constantino Guerrero
+
+Code: VE201202, Coordinates: 8.297, -71.932
+
+#### Jáuregui (Jauregui)
+
+Code: VE201201, Coordinates: 8.096, -71.969
+
+#### Monseñor Miguel Antonio Salas (Monsenor Miguel Antonio Salas)
+
+Code: VE201203, Coordinates: 8.194, -71.954
+
+### José María Vargas (Jose Maria Vargas)
+
+Code: VE2013, Coordinates: 8.02, -72.078
+Parishs: 1
+
+#### Vargas
+
+Code: VE201301, Coordinates: 8.02, -72.078
+
+### Junín (Junin)
+
+Code: VE2014, Coordinates: 7.601, -72.385
+Parishs: 4
+
+#### Bramon
+
+Code: VE201404, Coordinates: 7.631, -72.413
+
+#### Junín (Junin)
+
+Code: VE201401, Coordinates: 7.678, -72.35
+
+#### La Petrolea
+
+Code: VE201402, Coordinates: 7.597, -72.348
+
+#### Quinimari
+
+Code: VE201403, Coordinates: 7.479, -72.373
+
+### Libertad
+
+Code: VE2015, Coordinates: 7.798, -72.329
+Parishs: 3
+
+#### Cipriano Castro
+
+Code: VE201502, Coordinates: 7.857, -72.359
+
+#### Libertad
+
+Code: VE201501, Coordinates: 7.804, -72.33
+
+#### Manuel Felipe Rugeles
+
+Code: VE201503, Coordinates: 7.745, -72.3
+
+### Libertador
+
+Code: VE2016, Coordinates: 7.659, -71.65
+Parishs: 4
+
+#### Doradas
+
+Code: VE201603, Coordinates: 7.571, -71.729
+
+#### Emeterio Ochoa
+
+Code: VE201602, Coordinates: 7.542, -71.523
+
+#### Libertador
+
+Code: VE201601, Coordinates: 7.684, -71.566
+
+#### San Joaquín de Navay (San Joaquin de Navay)
+
+Code: VE201604, Coordinates: 7.712, -71.718
+
+### Lobatera
+
+Code: VE2017, Coordinates: 7.943, -72.313
+Parishs: 2
+
+#### Constitución (Constitucion)
+
+Code: VE201702, Coordinates: 7.902, -72.26
+
+#### Lobatera
+
+Code: VE201701, Coordinates: 7.957, -72.317
+
+### Michelena
+
+Code: VE2018, Coordinates: 8.01, -72.162
+Parishs: 1
+
+#### Capital Michelena
+
+Code: VE201801, Coordinates: 8.01, -72.162
+
+### Panamericano
+
+Code: VE2019, Coordinates: 8.402, -72.05
+Parishs: 2
+
+#### La Palmita
+
+Code: VE201902, Coordinates: 8.429, -72.009
+
+#### Panamericano
+
+Code: VE201901, Coordinates: 8.36, -72.099
+
+### Pedro María Ureña (Pedro Maria Urena)
+
+Code: VE2020, Coordinates: 7.947, -72.428
+Parishs: 2
+
+#### Nueva Arcadia
+
+Code: VE202002, Coordinates: 7.91, -72.404
+
+#### Pedro María Ureña (Pedro Maria Urena)
+
+Code: VE202001, Coordinates: 7.947, -72.451
+
+### Rafael Urdaneta
+
+Code: VE2021, Coordinates: 7.552, -72.424
+Parishs: 1
+
+#### Delicias
+
+Code: VE202101, Coordinates: 7.552, -72.424
+
+### Samuel Darío Maldonado (Samuel Dario Maldonado)
+
+Code: VE2022, Coordinates: 8.497, -71.868
+Parishs: 3
+
+#### Boconó (Bocono)
+
+Code: VE202202, Coordinates: 8.473, -71.921
+
+#### Hernández (Hernandez)
+
+Code: VE202203, Coordinates: 8.385, -71.841
+
+#### Samuel Darío Maldonado (Samuel Dario Maldonado)
+
+Code: VE202201, Coordinates: 8.528, -71.862
+
+### San Cristóbal (San Cristobal)
+
+Code: VE2023, Coordinates: 7.739, -72.179
+Parishs: 5
+
+#### Dr. Francisco Romero Lobo
+
+Code: VE202305, Coordinates: 7.725, -72.114
+
+#### La Concordia
+
+Code: VE202301, Coordinates: 7.723, -72.194
+
+#### Pedro María Morantes (Pedro Maria Morantes)
+
+Code: VE202302, Coordinates: 7.76, -72.173
+
+#### San Juan Bautista
+
+Code: VE202303, Coordinates: 7.79, -72.193
+
+#### San Sebastián (San Sebastian)
+
+Code: VE202304, Coordinates: 7.735, -72.257
+
+### San Judas Tadeo
+
+Code: VE2029, Coordinates: 8.263, -72.055
+Parishs: 1
+
+#### San Judas Tadeo
+
+Code: VE202901, Coordinates: 8.263, -72.055
+
+### Seboruco
+
+Code: VE2024, Coordinates: 8.142, -72.077
+Parishs: 1
+
+#### Capital Seboruco
+
+Code: VE202401, Coordinates: 8.142, -72.077
+
+### Simón Rodríguez
+
+Code: VE2025, Coordinates: 8.319, -71.844
+Parishs: 1
+
+#### Simón Rodríguez (Simon Rodriguez)
+
+Code: VE202501, Coordinates: 8.319, -71.844
+
+### Sucre
+
+Code: VE2026, Coordinates: 7.883, -72.043
+Parishs: 3
+
+#### Eleazar López Contreras (Eleazar Lopez Contreras)
+
+Code: VE202602, Coordinates: 7.876, -72.072
+
+#### San Pablo
+
+Code: VE202603, Coordinates: 7.809, -71.928
+
+#### Sucre
+
+Code: VE202601, Coordinates: 7.914, -72.017
+
+### Torbes
+
+Code: VE2027, Coordinates: 7.66, -72.149
+Parishs: 1
+
+#### Torbes
+
+Code: VE202701, Coordinates: 7.66, -72.149
+
+### Uribante
+
+Code: VE2028, Coordinates: 7.905, -71.651
+Parishs: 4
+
+#### Cárdenas (Cardenas)
+
+Code: VE202802, Coordinates: 7.755, -71.852
+
+#### Juan Pablo Peñaloza (Juan Pablo Penaloza)
+
+Code: VE202803, Coordinates: 8.059, -71.881
+
+#### Potosí (Potosi)
+
+Code: VE202804, Coordinates: 7.915, -71.62
+
+#### Uribante
+
+Code: VE202801, Coordinates: 8.013, -71.754
+

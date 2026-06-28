@@ -1,0 +1,47 @@
+{
+  "id": "VE0401",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Achaguas",
+    "en": "Achaguas",
+    "slug": "achaguas-ve0401"
+  },
+  "code": {
+    "id": "VE0401",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE04",
+    "level": 1,
+    "name": {
+      "local": "Apure",
+      "en": "Apure",
+      "slug": "apure-ve04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.229",
+    "lon": "-68.513"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE220101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arístides Bastidas",
+      "en": "Aristides Bastidas",
+      "slug": "aristides-bastidas-ve220101"
+    },
+    "code": {
+      "id": "VE220101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2201",
+      "level": 2,
+      "name": {
+        "local": "Arístides Bastidas",
+        "en": "Aristides Bastidas",
+        "slug": "aristides-bastidas-ve2201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2201",
+        "level": 2,
+        "name": {
+          "local": "Arístides Bastidas",
+          "en": "Aristides Bastidas",
+          "slug": "aristides-bastidas-ve2201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.256",
+      "lon": "-68.862"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

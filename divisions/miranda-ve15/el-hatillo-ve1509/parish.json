@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE150901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Hatillo",
+      "en": "El Hatillo",
+      "slug": "el-hatillo-ve150901"
+    },
+    "code": {
+      "id": "VE150901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1509",
+      "level": 2,
+      "name": {
+        "local": "El Hatillo",
+        "en": "El Hatillo",
+        "slug": "el-hatillo-ve1509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1509",
+        "level": 2,
+        "name": {
+          "local": "El Hatillo",
+          "en": "El Hatillo",
+          "slug": "el-hatillo-ve1509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.407",
+      "lon": "-66.797"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

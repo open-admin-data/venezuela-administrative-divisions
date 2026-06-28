@@ -1,0 +1,30 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE2001,Andrés Bello,Andres Bello,andres-bello-ve2001,VE2001,1,7.882,-72.148
+VE2002,Antonio Rómulo Costa,Antonio Romulo Costa,antonio-romulo-costa-ve2002,VE2002,1,8.168,-72.165
+VE2003,Ayacucho,Ayacucho,ayacucho-ve2003,VE2003,3,8.147,-72.286
+VE2004,Bolívar,Bolivar,bolivar-ve2004,VE2004,4,7.754,-72.431
+VE2005,Cárdenas,Cardenas,cardenas-ve2005,VE2005,3,7.784,-72.058
+VE2006,Córdoba,Cordoba,cordoba-ve2006,VE2006,1,7.553,-72.206
+VE2007,Fernández Feo,Fernandez Feo,fernandez-feo-ve2007,VE2007,3,7.548,-71.953
+VE2008,Francisco de Miranda,Francisco de Miranda,francisco-de-miranda-ve2008,VE2008,1,7.927,-71.895
+VE2009,García de Hevia,Garcia de Hevia,garcia-de-hevia-ve2009,VE2009,3,8.332,-72.262
+VE2010,Guasimos,Guasimos,guasimos-ve2010,VE2010,1,7.855,-72.232
+VE2011,Independencia,Independencia,independencia-ve2011,VE2011,3,7.816,-72.291
+VE2012,Jáuregui,Jauregui,jauregui-ve2012,VE2012,3,8.194,-71.954
+VE2013,José María Vargas,Jose Maria Vargas,jose-maria-vargas-ve2013,VE2013,1,8.02,-72.078
+VE2014,Junín,Junin,junin-ve2014,VE2014,4,7.601,-72.385
+VE2015,Libertad,Libertad,libertad-ve2015,VE2015,3,7.798,-72.329
+VE2016,Libertador,Libertador,libertador-ve2016,VE2016,4,7.659,-71.65
+VE2017,Lobatera,Lobatera,lobatera-ve2017,VE2017,2,7.943,-72.313
+VE2018,Michelena,Michelena,michelena-ve2018,VE2018,1,8.01,-72.162
+VE2019,Panamericano,Panamericano,panamericano-ve2019,VE2019,2,8.402,-72.05
+VE2020,Pedro María Ureña,Pedro Maria Urena,pedro-maria-urena-ve2020,VE2020,2,7.947,-72.428
+VE2021,Rafael Urdaneta,Rafael Urdaneta,rafael-urdaneta-ve2021,VE2021,1,7.552,-72.424
+VE2022,Samuel Darío Maldonado,Samuel Dario Maldonado,samuel-dario-maldonado-ve2022,VE2022,3,8.497,-71.868
+VE2023,San Cristóbal,San Cristobal,san-cristobal-ve2023,VE2023,5,7.739,-72.179
+VE2029,San Judas Tadeo,San Judas Tadeo,san-judas-tadeo-ve2029,VE2029,1,8.263,-72.055
+VE2024,Seboruco,Seboruco,seboruco-ve2024,VE2024,1,8.142,-72.077
+VE2025,Simón Rodríguez,Simón Rodríguez,simn-rodrguez-ve2025,VE2025,1,8.319,-71.844
+VE2026,Sucre,Sucre,sucre-ve2026,VE2026,3,7.883,-72.043
+VE2027,Torbes,Torbes,torbes-ve2027,VE2027,1,7.66,-72.149
+VE2028,Uribante,Uribante,uribante-ve2028,VE2028,4,7.905,-71.651

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "VE160802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alto de los Godos",
+      "en": "Alto de los Godos",
+      "slug": "alto-de-los-godos-ve160802"
+    },
+    "code": {
+      "id": "VE160802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.716",
+      "lon": "-63.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boquerón",
+      "en": "Boqueron",
+      "slug": "boqueron-ve160803"
+    },
+    "code": {
+      "id": "VE160803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.8",
+      "lon": "-63.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Maturín",
+      "en": "Capital Maturin",
+      "slug": "capital-maturin-ve160801"
+    },
+    "code": {
+      "id": "VE160801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.341",
+      "lon": "-62.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160807",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Corozo",
+      "en": "El Corozo",
+      "slug": "el-corozo-ve160807"
+    },
+    "code": {
+      "id": "VE160807",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.669",
+      "lon": "-63.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160808",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Furrial",
+      "en": "El Furrial",
+      "slug": "el-furrial-ve160808"
+    },
+    "code": {
+      "id": "VE160808",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.684",
+      "lon": "-63.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160809",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jusepín",
+      "en": "Jusepin",
+      "slug": "jusepin-ve160809"
+    },
+    "code": {
+      "id": "VE160809",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.753",
+      "lon": "-63.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160810",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Pica",
+      "en": "La Pica",
+      "slug": "la-pica-ve160810"
+    },
+    "code": {
+      "id": "VE160810",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.956",
+      "lon": "-62.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Cocuizas",
+      "en": "Las Cocuizas",
+      "slug": "las-cocuizas-ve160804"
+    },
+    "code": {
+      "id": "VE160804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.729",
+      "lon": "-63.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160805",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Simón",
+      "en": "San Simon",
+      "slug": "san-simon-ve160805"
+    },
+    "code": {
+      "id": "VE160805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.748",
+      "lon": "-63.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160811",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Vicente",
+      "en": "San Vicente",
+      "slug": "san-vicente-ve160811"
+    },
+    "code": {
+      "id": "VE160811",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.724",
+      "lon": "-63.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160806",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ve160806"
+    },
+    "code": {
+      "id": "VE160806",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1608",
+      "level": 2,
+      "name": {
+        "local": "Maturín",
+        "en": "Maturin",
+        "slug": "maturin-ve1608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1608",
+        "level": 2,
+        "name": {
+          "local": "Maturín",
+          "en": "Maturin",
+          "slug": "maturin-ve1608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.673",
+      "lon": "-63.248"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

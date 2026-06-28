@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE120501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Valle de la Pascua",
+      "en": "Capital Valle de la Pascua",
+      "slug": "capital-valle-de-la-pascua-ve120501"
+    },
+    "code": {
+      "id": "VE120501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1205",
+      "level": 2,
+      "name": {
+        "local": "Leonardo Infante",
+        "en": "Leonardo Infante",
+        "slug": "leonardo-infante-ve1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1205",
+        "level": 2,
+        "name": {
+          "local": "Leonardo Infante",
+          "en": "Leonardo Infante",
+          "slug": "leonardo-infante-ve1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.165",
+      "lon": "-66.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Espino",
+      "en": "Espino",
+      "slug": "espino-ve120502"
+    },
+    "code": {
+      "id": "VE120502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1205",
+      "level": 2,
+      "name": {
+        "local": "Leonardo Infante",
+        "en": "Leonardo Infante",
+        "slug": "leonardo-infante-ve1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1205",
+        "level": 2,
+        "name": {
+          "local": "Leonardo Infante",
+          "en": "Leonardo Infante",
+          "slug": "leonardo-infante-ve1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.321",
+      "lon": "-65.945"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

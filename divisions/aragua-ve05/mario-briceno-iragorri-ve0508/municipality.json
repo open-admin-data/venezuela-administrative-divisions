@@ -1,0 +1,47 @@
+{
+  "id": "VE0508",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mario Briceño Iragorri",
+    "en": "Mario Briceno Iragorri",
+    "slug": "mario-briceno-iragorri-ve0508"
+  },
+  "code": {
+    "id": "VE0508",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.314",
+    "lon": "-67.637"
+  },
+  "metadata": {},
+  "source": {}
+}

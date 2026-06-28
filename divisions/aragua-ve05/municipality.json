@@ -1,0 +1,848 @@
+[
+  {
+    "id": "VE0501",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve0501"
+    },
+    "code": {
+      "id": "VE0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.25",
+      "lon": "-67.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0502",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Camatagua",
+      "en": "Camatagua",
+      "slug": "camatagua-ve0502"
+    },
+    "code": {
+      "id": "VE0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.823",
+      "lon": "-66.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0516",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ezequiel Zamora",
+      "en": "Ezequiel Zamora",
+      "slug": "ezequiel-zamora-ve0516"
+    },
+    "code": {
+      "id": "VE0516",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.036",
+      "lon": "-67.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0517",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Francisco Linares Alcántara",
+      "en": "Francisco Linares Alcantara",
+      "slug": "francisco-linares-alcantara-ve0517"
+    },
+    "code": {
+      "id": "VE0517",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.201",
+      "lon": "-67.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0503",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Girardot",
+      "en": "Girardot",
+      "slug": "girardot-ve0503"
+    },
+    "code": {
+      "id": "VE0503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.359",
+      "lon": "-67.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0504",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "José Ángel Lamas",
+      "en": "Jose Angel Lamas",
+      "slug": "jose-angel-lamas-ve0504"
+    },
+    "code": {
+      "id": "VE0504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.16",
+      "lon": "-67.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "José Félix Ribas",
+      "en": "Jose Felix Ribas",
+      "slug": "jose-felix-ribas-ve0505"
+    },
+    "code": {
+      "id": "VE0505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.214",
+      "lon": "-67.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0506",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "José Rafael Revenga",
+      "en": "Jose Rafael Revenga",
+      "slug": "jose-rafael-revenga-ve0506"
+    },
+    "code": {
+      "id": "VE0506",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.264",
+      "lon": "-67.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0507",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve0507"
+    },
+    "code": {
+      "id": "VE0507",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.17",
+      "lon": "-67.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0508",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mario Briceño Iragorri",
+      "en": "Mario Briceno Iragorri",
+      "slug": "mario-briceno-iragorri-ve0508"
+    },
+    "code": {
+      "id": "VE0508",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.314",
+      "lon": "-67.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0518",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ocumare de la Costa de Oro",
+      "en": "Ocumare de la Costa de Oro",
+      "slug": "ocumare-de-la-costa-de-oro-ve0518"
+    },
+    "code": {
+      "id": "VE0518",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.416",
+      "lon": "-67.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0509",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Casimiro",
+      "en": "San Casimiro",
+      "slug": "san-casimiro-ve0509"
+    },
+    "code": {
+      "id": "VE0509",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.978",
+      "lon": "-66.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Sebastián",
+      "en": "San Sebastian",
+      "slug": "san-sebastian-ve0510"
+    },
+    "code": {
+      "id": "VE0510",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.966",
+      "lon": "-67.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0511",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santiago Mariño",
+      "en": "Santiago Marino",
+      "slug": "santiago-marino-ve0511"
+    },
+    "code": {
+      "id": "VE0511",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.361",
+      "lon": "-67.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0512",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santos Michelena",
+      "en": "Santos Michelena",
+      "slug": "santos-michelena-ve0512"
+    },
+    "code": {
+      "id": "VE0512",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.192",
+      "lon": "-67.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0513",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve0513"
+    },
+    "code": {
+      "id": "VE0513",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.16",
+      "lon": "-67.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0514",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tovar",
+      "en": "Tovar",
+      "slug": "tovar-ve0514"
+    },
+    "code": {
+      "id": "VE0514",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.425",
+      "lon": "-67.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urdaneta",
+      "en": "Urdaneta",
+      "slug": "urdaneta-ve0515"
+    },
+    "code": {
+      "id": "VE0515",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.617",
+      "lon": "-66.694"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

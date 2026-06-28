@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE200101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Andrés Bello",
+      "en": "Capital Andres Bello",
+      "slug": "capital-andres-bello-ve200101"
+    },
+    "code": {
+      "id": "VE200101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2001",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve2001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2001",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve2001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.882",
+      "lon": "-72.148"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

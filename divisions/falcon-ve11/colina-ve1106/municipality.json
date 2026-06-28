@@ -1,0 +1,47 @@
+{
+  "id": "VE1106",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Colina",
+    "en": "Colina",
+    "slug": "colina-ve1106"
+  },
+  "code": {
+    "id": "VE1106",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE11",
+    "level": 1,
+    "name": {
+      "local": "Falcón",
+      "en": "Falcon",
+      "slug": "falcon-ve11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.314",
+    "lon": "-69.452"
+  },
+  "metadata": {},
+  "source": {}
+}

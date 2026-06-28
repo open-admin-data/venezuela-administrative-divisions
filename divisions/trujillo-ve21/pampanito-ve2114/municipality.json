@@ -1,0 +1,47 @@
+{
+  "id": "VE2114",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pampanito",
+    "en": "Pampanito",
+    "slug": "pampanito-ve2114"
+  },
+  "code": {
+    "id": "VE2114",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.431",
+    "lon": "-70.519"
+  },
+  "metadata": {},
+  "source": {}
+}

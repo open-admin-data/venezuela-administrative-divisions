@@ -1,0 +1,331 @@
+[
+  {
+    "id": "VE0401",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Achaguas",
+      "en": "Achaguas",
+      "slug": "achaguas-ve0401"
+    },
+    "code": {
+      "id": "VE0401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.229",
+      "lon": "-68.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0402",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Biruaca",
+      "en": "Biruaca",
+      "slug": "biruaca-ve0402"
+    },
+    "code": {
+      "id": "VE0402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.812",
+      "lon": "-67.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0403",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Muñoz",
+      "en": "Munoz",
+      "slug": "munoz-ve0403"
+    },
+    "code": {
+      "id": "VE0403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.596",
+      "lon": "-69.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0404",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Páez",
+      "en": "Paez",
+      "slug": "paez-ve0404"
+    },
+    "code": {
+      "id": "VE0404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.362",
+      "lon": "-70.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0405",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pedro Camejo",
+      "en": "Pedro Camejo",
+      "slug": "pedro-camejo-ve0405"
+    },
+    "code": {
+      "id": "VE0405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.902",
+      "lon": "-67.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0406",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rómulo Gallegos",
+      "en": "Romulo Gallegos",
+      "slug": "romulo-gallegos-ve0406"
+    },
+    "code": {
+      "id": "VE0406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.798",
+      "lon": "-69.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0407",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-ve0407"
+    },
+    "code": {
+      "id": "VE0407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.544",
+      "lon": "-66.945"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

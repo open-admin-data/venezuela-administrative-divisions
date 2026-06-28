@@ -1,0 +1,47 @@
+{
+  "id": "VE0802",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Carlos Arvelo",
+    "en": "Carlos Arvelo",
+    "slug": "carlos-arvelo-ve0802"
+  },
+  "code": {
+    "id": "VE0802",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE08",
+    "level": 1,
+    "name": {
+      "local": "Carabobo",
+      "en": "Carabobo",
+      "slug": "carabobo-ve08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.983",
+    "lon": "-67.729"
+  },
+  "metadata": {},
+  "source": {}
+}

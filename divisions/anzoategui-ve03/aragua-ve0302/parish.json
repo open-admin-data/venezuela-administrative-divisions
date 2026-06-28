@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve030201"
+    },
+    "code": {
+      "id": "VE030201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0302",
+      "level": 2,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0302",
+        "level": 2,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.443",
+      "lon": "-64.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cachipo",
+      "en": "Cachipo",
+      "slug": "cachipo-ve030202"
+    },
+    "code": {
+      "id": "VE030202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0302",
+      "level": 2,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0302",
+        "level": 2,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.996",
+      "lon": "-64.602"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

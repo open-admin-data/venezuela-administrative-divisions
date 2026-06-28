@@ -1,0 +1,47 @@
+{
+  "id": "VE2309",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Cañada de Urdaneta",
+    "en": "La Canada de Urdaneta",
+    "slug": "la-canada-de-urdaneta-ve2309"
+  },
+  "code": {
+    "id": "VE2309",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.297",
+    "lon": "-71.959"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "VE0101",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Libertador",
+    "en": "Libertador",
+    "slug": "libertador-ve0101"
+  },
+  "code": {
+    "id": "VE0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE01",
+    "level": 1,
+    "name": {
+      "local": "Distrito Capital",
+      "en": "Distrito Capital",
+      "slug": "distrito-capital-ve01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE01",
+      "level": 1,
+      "name": {
+        "local": "Distrito Capital",
+        "en": "Distrito Capital",
+        "slug": "distrito-capital-ve01"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.473",
+    "lon": "-66.969"
+  },
+  "metadata": {},
+  "source": {}
+}

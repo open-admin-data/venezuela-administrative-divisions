@@ -1,0 +1,47 @@
+{
+  "id": "VE2108",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Juan Vicente Campo Elías",
+    "en": "Juan Vicente Campo Elias",
+    "slug": "juan-vicente-campo-elias-ve2108"
+  },
+  "code": {
+    "id": "VE2108",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.431",
+    "lon": "-70.097"
+  },
+  "metadata": {},
+  "source": {}
+}

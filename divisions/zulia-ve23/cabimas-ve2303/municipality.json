@@ -1,0 +1,47 @@
+{
+  "id": "VE2303",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cabimas",
+    "en": "Cabimas",
+    "slug": "cabimas-ve2303"
+  },
+  "code": {
+    "id": "VE2303",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.4",
+    "lon": "-71.217"
+  },
+  "metadata": {},
+  "source": {}
+}

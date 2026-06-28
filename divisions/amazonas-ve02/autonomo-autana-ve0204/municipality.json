@@ -1,0 +1,47 @@
+{
+  "id": "VE0204",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Autónomo Autana",
+    "en": "Autonomo Autana",
+    "slug": "autonomo-autana-ve0204"
+  },
+  "code": {
+    "id": "VE0204",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "4.945",
+    "lon": "-67.431"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,22 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE0301,Anaco,Anaco,anaco-ve0301,VE0301,2,9.303,-64.492
+VE0302,Aragua,Aragua,aragua-ve0302,VE0302,2,9.286,-64.87
+VE0321,Diego Bautista Urbaneja,Diego Bautista Urbaneja,diego-bautista-urbaneja-ve0321,VE0321,2,10.291,-64.745
+VE0303,Fernando de Peñalver,Fernando de Penalver,fernando-de-penalver-ve0303,VE0303,3,9.962,-64.984
+VE0305,Francisco de Miranda,Francisco de Miranda,francisco-de-miranda-ve0305,VE0305,4,8.446,-64.207
+VE0304,Francisco del Carmen Carvajal,Francisco del Carmen Carvajal,francisco-del-carmen-carvajal-ve0304,VE0304,2,9.88,-65.67
+VE0306,Guanta,Guanta,guanta-ve0306,VE0306,2,10.217,-64.548
+VE0307,Independencia,Independencia,independencia-ve0307,VE0307,2,8.527,-63.453
+VE0310,José Gregorio Monagas,Jose Gregorio Monagas,jose-gregorio-monagas-ve0310,VE0310,6,8.212,-64.843
+VE0308,Juan Antonio Sotillo,Juan Antonio Sotillo,juan-antonio-sotillo-ve0308,VE0308,2,10.169,-64.535
+VE0309,Juan Manuel Cajigal,Juan Manuel Cajigal,juan-manuel-cajigal-ve0309,VE0309,2,9.622,-65.223
+VE0311,Libertad,Libertad,libertad-ve0311,VE0311,3,9.806,-64.552
+VE0312,Manuel Ezequiel Bruzual,Manuel Ezequiel Bruzual,manuel-ezequiel-bruzual-ve0312,VE0312,3,9.869,-65.366
+VE0313,Pedro María Freites,Pedro Maria Freites,pedro-maria-freites-ve0313,VE0313,4,9.464,-64.136
+VE0314,Piritu,Piritu,piritu-ve0314,VE0314,2,9.932,-65.069
+VE0315,San José de Guanipa,San Jose de Guanipa,san-jose-de-guanipa-ve0315,VE0315,1,8.745,-63.874
+VE0316,San Juan de Capistrano,San Juan de Capistrano,san-juan-de-capistrano-ve0316,VE0316,2,10.083,-65.417
+VE0317,Santa Ana,Santa Ana,santa-ana-ve0317,VE0317,2,9.256,-64.654
+VE0318,Simón Bolívar,Simon Bolivar,simon-bolivar-ve0318,VE0318,6,9.953,-64.688
+VE0319,Simón Rodríguez,Simon Rodriguez,simon-rodriguez-ve0319,VE0319,2,8.757,-64.147
+VE0320,Sir Arthur Mc Gregor,Sir Arthur Mc Gregor,sir-arthur-mc-gregor-ve0320,VE0320,2,9.181,-64.993

@@ -1,0 +1,47 @@
+{
+  "id": "VE2029",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Judas Tadeo",
+    "en": "San Judas Tadeo",
+    "slug": "san-judas-tadeo-ve2029"
+  },
+  "code": {
+    "id": "VE2029",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.263",
+    "lon": "-72.055"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,338 @@
+# Anzoategui — Venezuela Administrative Divisions
+
+> 21 municipalitys, 56 parishs
+> Code: VE03
+> Coordinates: 8.958, -64.128
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Anaco
+
+Code: VE0301, Coordinates: 9.303, -64.492
+Parishs: 2
+
+#### Anaco
+
+Code: VE030101, Coordinates: 9.469, -64.439
+
+#### San Joaquín (San Joaquin)
+
+Code: VE030102, Coordinates: 9.302, -64.492
+
+### Aragua
+
+Code: VE0302, Coordinates: 9.286, -64.87
+Parishs: 2
+
+#### Aragua
+
+Code: VE030201, Coordinates: 9.443, -64.819
+
+#### Cachipo
+
+Code: VE030202, Coordinates: 8.996, -64.602
+
+### Diego Bautista Urbaneja
+
+Code: VE0321, Coordinates: 10.291, -64.745
+Parishs: 2
+
+#### Capital Diego Bautista Urbaneja
+
+Code: VE032101, Coordinates: 10.189, -64.692
+
+#### El Morro
+
+Code: VE032102, Coordinates: 10.291, -64.745
+
+### Fernando de Peñalver (Fernando de Penalver)
+
+Code: VE0303, Coordinates: 9.962, -64.984
+Parishs: 3
+
+#### Fernando de Peñalver (Fernando de Penalver)
+
+Code: VE030301, Coordinates: 9.97, -65.099
+
+#### San Miguel
+
+Code: VE030302, Coordinates: 9.89, -64.981
+
+#### Sucre
+
+Code: VE030303, Coordinates: 10.064, -65.269
+
+### Francisco de Miranda
+
+Code: VE0305, Coordinates: 8.446, -64.207
+Parishs: 4
+
+#### Atapirire
+
+Code: VE030502, Coordinates: 8.526, -64.255
+
+#### Boca del Pao
+
+Code: VE030503, Coordinates: 8.104, -64.099
+
+#### El Pao
+
+Code: VE030504, Coordinates: 8.749, -64.542
+
+#### Francisco de Miranda
+
+Code: VE030501, Coordinates: 8.811, -64.728
+
+### Francisco del Carmen Carvajal
+
+Code: VE0304, Coordinates: 9.88, -65.67
+Parishs: 2
+
+#### Capital Francisco del Carmen Carvajal
+
+Code: VE030401, Coordinates: 9.87, -65.671
+
+#### Santa Barbará (Santa Barbara)
+
+Code: VE030402, Coordinates: 9.952, -65.704
+
+### Guanta
+
+Code: VE0306, Coordinates: 10.217, -64.548
+Parishs: 2
+
+#### Chorrerón (Chorreron)
+
+Code: VE030602, Coordinates: 10.215, -64.545
+
+#### Guanta
+
+Code: VE030601, Coordinates: 10.292, -64.642
+
+### Independencia
+
+Code: VE0307, Coordinates: 8.527, -63.453
+Parishs: 2
+
+#### Independencia
+
+Code: VE030701, Coordinates: 8.49, -63.694
+
+#### Mamo
+
+Code: VE030702, Coordinates: 8.498, -63.101
+
+### José Gregorio Monagas (Jose Gregorio Monagas)
+
+Code: VE0310, Coordinates: 8.212, -64.843
+Parishs: 6
+
+#### José Gregorio Monagas (Jose Gregorio Monagas)
+
+Code: VE031001, Coordinates: 7.827, -64.771
+
+#### Piar
+
+Code: VE031002, Coordinates: 8.108, -64.497
+
+#### San Diego de Cabrutica
+
+Code: VE031003, Coordinates: 8.463, -64.979
+
+#### Santa Clara
+
+Code: VE031004, Coordinates: 8.346, -64.539
+
+#### Uverito
+
+Code: VE031005, Coordinates: 8.085, -64.82
+
+#### Zuata
+
+Code: VE031006, Coordinates: 8.128, -65.219
+
+### Juan Antonio Sotillo
+
+Code: VE0308, Coordinates: 10.169, -64.535
+Parishs: 2
+
+#### Pozuelos
+
+Code: VE030802, Coordinates: 10.157, -64.527
+
+#### Puerto la Cruz
+
+Code: VE030801, Coordinates: 10.215, -64.63
+
+### Juan Manuel Cajigal
+
+Code: VE0309, Coordinates: 9.622, -65.223
+Parishs: 2
+
+#### Capital Juan Manuel Cajigal
+
+Code: VE030901, Coordinates: 9.599, -65.222
+
+#### San Pablo
+
+Code: VE030902, Coordinates: 9.75, -65.059
+
+### Libertad
+
+Code: VE0311, Coordinates: 9.806, -64.552
+Parishs: 3
+
+#### Capital Libertad
+
+Code: VE031101, Coordinates: 9.751, -64.509
+
+#### El Carito
+
+Code: VE031102, Coordinates: 9.789, -64.764
+
+#### Santa Inés (Santa Ines)
+
+Code: VE031103, Coordinates: 9.921, -64.327
+
+### Manuel Ezequiel Bruzual
+
+Code: VE0312, Coordinates: 9.869, -65.366
+Parishs: 3
+
+#### Capital Manuel Ezequiel Bruzual
+
+Code: VE031201, Coordinates: 9.883, -65.199
+
+#### Guanape
+
+Code: VE031202, Coordinates: 9.867, -65.457
+
+#### Sabana de Uchire
+
+Code: VE031203, Coordinates: 10.001, -65.506
+
+### Pedro María Freites (Pedro Maria Freites)
+
+Code: VE0313, Coordinates: 9.464, -64.136
+Parishs: 4
+
+#### Capital Pedro María Freites (Capital Pedro Maria Freites)
+
+Code: VE031301, Coordinates: 9.152, -64.036
+
+#### Libertador
+
+Code: VE031302, Coordinates: 9.989, -64.102
+
+#### Santa Rosa
+
+Code: VE031303, Coordinates: 9.652, -64.255
+
+#### Úrica (Urica)
+
+Code: VE031304, Coordinates: 9.725, -64.065
+
+### Piritu
+
+Code: VE0314, Coordinates: 9.932, -65.069
+Parishs: 2
+
+#### Capital Piritu
+
+Code: VE031401, Coordinates: 9.951, -65.059
+
+#### San Francisco
+
+Code: VE031402, Coordinates: 9.839, -65.062
+
+### San José de Guanipa (San Jose de Guanipa)
+
+Code: VE0315, Coordinates: 8.745, -63.874
+Parishs: 1
+
+#### Capital San José de Guanipa (Capital San Jose de Guanipa)
+
+Code: VE031501, Coordinates: 8.745, -63.874
+
+### San Juan de Capistrano
+
+Code: VE0316, Coordinates: 10.083, -65.417
+Parishs: 2
+
+#### Boca de Chávez (Boca de Chavez)
+
+Code: VE031602, Coordinates: 10.078, -65.375
+
+#### Capital San Juan de Capistrano
+
+Code: VE031601, Coordinates: 10.091, -65.449
+
+### Santa Ana
+
+Code: VE0317, Coordinates: 9.256, -64.654
+Parishs: 2
+
+#### Pueblo Nuevo
+
+Code: VE031702, Coordinates: 9.182, -64.535
+
+#### Santa Ana
+
+Code: VE031701, Coordinates: 9.274, -64.686
+
+### Simón Bolívar (Simon Bolivar)
+
+Code: VE0318, Coordinates: 9.953, -64.688
+Parishs: 6
+
+#### Bergantín (Bergantin)
+
+Code: VE031803, Coordinates: 10.019, -64.384
+
+#### Caigua
+
+Code: VE031804, Coordinates: 9.884, -64.863
+
+#### El Carmen
+
+Code: VE031801, Coordinates: 10.133, -64.65
+
+#### El Pilar
+
+Code: VE031805, Coordinates: 9.944, -64.786
+
+#### Naricual
+
+Code: VE031806, Coordinates: 10.024, -64.554
+
+#### San Cristóbal (San Cristobal)
+
+Code: VE031802, Coordinates: 10.029, -64.701
+
+### Simón Rodríguez (Simon Rodriguez)
+
+Code: VE0319, Coordinates: 8.757, -64.147
+Parishs: 2
+
+#### Edmundo Barrios
+
+Code: VE031901, Coordinates: 8.914, -64.234
+
+#### Miguel Otero Silva
+
+Code: VE031902, Coordinates: 8.757, -64.147
+
+### Sir Arthur Mc Gregor
+
+Code: VE0320, Coordinates: 9.181, -64.993
+Parishs: 2
+
+#### Capital Sir Arthur Mc Gregor
+
+Code: VE032001, Coordinates: 9.144, -64.929
+
+#### Tomas Alfaro Calatrava
+
+Code: VE032002, Coordinates: 9.39, -65.169
+

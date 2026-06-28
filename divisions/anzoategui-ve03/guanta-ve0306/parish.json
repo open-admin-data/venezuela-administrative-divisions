@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chorrerón",
+      "en": "Chorreron",
+      "slug": "chorreron-ve030602"
+    },
+    "code": {
+      "id": "VE030602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0306",
+      "level": 2,
+      "name": {
+        "local": "Guanta",
+        "en": "Guanta",
+        "slug": "guanta-ve0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0306",
+        "level": 2,
+        "name": {
+          "local": "Guanta",
+          "en": "Guanta",
+          "slug": "guanta-ve0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "-64.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guanta",
+      "en": "Guanta",
+      "slug": "guanta-ve030601"
+    },
+    "code": {
+      "id": "VE030601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0306",
+      "level": 2,
+      "name": {
+        "local": "Guanta",
+        "en": "Guanta",
+        "slug": "guanta-ve0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0306",
+        "level": 2,
+        "name": {
+          "local": "Guanta",
+          "en": "Guanta",
+          "slug": "guanta-ve0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.292",
+      "lon": "-64.642"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

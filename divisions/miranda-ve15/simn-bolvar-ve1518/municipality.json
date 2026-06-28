@@ -1,0 +1,47 @@
+{
+  "id": "VE1518",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Simón Bolívar",
+    "en": "Simón Bolívar",
+    "slug": "simn-bolvar-ve1518"
+  },
+  "code": {
+    "id": "VE1518",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.178",
+    "lon": "-66.729"
+  },
+  "metadata": {},
+  "source": {}
+}

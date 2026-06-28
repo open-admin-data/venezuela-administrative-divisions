@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE202501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Simón Rodríguez",
+      "en": "Simon Rodriguez",
+      "slug": "simon-rodriguez-ve202501"
+    },
+    "code": {
+      "id": "VE202501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2025",
+      "level": 2,
+      "name": {
+        "local": "Simón Rodríguez",
+        "en": "Simón Rodríguez",
+        "slug": "simn-rodrguez-ve2025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2025",
+        "level": 2,
+        "name": {
+          "local": "Simón Rodríguez",
+          "en": "Simón Rodríguez",
+          "slug": "simn-rodrguez-ve2025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.319",
+      "lon": "-71.844"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

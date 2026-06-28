@@ -1,0 +1,47 @@
+{
+  "id": "VE0206",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Manapiare",
+    "en": "Manapiare",
+    "slug": "manapiare-ve0206"
+  },
+  "code": {
+    "id": "VE0206",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.034",
+    "lon": "-66.156"
+  },
+  "metadata": {},
+  "source": {}
+}

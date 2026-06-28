@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE191101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Mejía",
+      "en": "Capital Mejia",
+      "slug": "capital-mejia-ve191101"
+    },
+    "code": {
+      "id": "VE191101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1911",
+      "level": 2,
+      "name": {
+        "local": "Mejía",
+        "en": "Mejia",
+        "slug": "mejia-ve1911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1911",
+        "level": 2,
+        "name": {
+          "local": "Mejía",
+          "en": "Mejia",
+          "slug": "mejia-ve1911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.384",
+      "lon": "-63.778"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

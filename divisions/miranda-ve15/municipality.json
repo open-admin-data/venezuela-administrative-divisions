@@ -1,0 +1,989 @@
+[
+  {
+    "id": "VE1501",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acevedo",
+      "en": "Acevedo",
+      "slug": "acevedo-ve1501"
+    },
+    "code": {
+      "id": "VE1501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.237",
+      "lon": "-66.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1502",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrés Bello",
+      "en": "Andres Bello",
+      "slug": "andres-bello-ve1502"
+    },
+    "code": {
+      "id": "VE1502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.294",
+      "lon": "-66.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1503",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Baruta",
+      "en": "Baruta",
+      "slug": "baruta-ve1503"
+    },
+    "code": {
+      "id": "VE1503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.416",
+      "lon": "-66.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1510",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolivariano Guaicaipuro",
+      "en": "Bolivariano Guaicaipuro",
+      "slug": "bolivariano-guaicaipuro-ve1510"
+    },
+    "code": {
+      "id": "VE1510",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.248",
+      "lon": "-67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1504",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Brión",
+      "en": "Brion",
+      "slug": "brion-ve1504"
+    },
+    "code": {
+      "id": "VE1504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.51",
+      "lon": "-66.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1505",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buroz",
+      "en": "Buroz",
+      "slug": "buroz-ve1505"
+    },
+    "code": {
+      "id": "VE1505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.325",
+      "lon": "-66.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1506",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carrizal",
+      "en": "Carrizal",
+      "slug": "carrizal-ve1506"
+    },
+    "code": {
+      "id": "VE1506",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.351",
+      "lon": "-66.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1507",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chacao",
+      "en": "Chacao",
+      "slug": "chacao-ve1507"
+    },
+    "code": {
+      "id": "VE1507",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.516",
+      "lon": "-66.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1508",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cristóbal Rojas",
+      "en": "Cristobal Rojas",
+      "slug": "cristobal-rojas-ve1508"
+    },
+    "code": {
+      "id": "VE1508",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.249",
+      "lon": "-66.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1509",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Hatillo",
+      "en": "El Hatillo",
+      "slug": "el-hatillo-ve1509"
+    },
+    "code": {
+      "id": "VE1509",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.407",
+      "lon": "-66.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1511",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve1511"
+    },
+    "code": {
+      "id": "VE1511",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.177",
+      "lon": "-66.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1512",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lander",
+      "en": "Lander",
+      "slug": "lander-ve1512"
+    },
+    "code": {
+      "id": "VE1512",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.079",
+      "lon": "-66.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1513",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Salías",
+      "en": "Los Salias",
+      "slug": "los-salias-ve1513"
+    },
+    "code": {
+      "id": "VE1513",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.385",
+      "lon": "-66.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1514",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Páez",
+      "en": "Paez",
+      "slug": "paez-ve1514"
+    },
+    "code": {
+      "id": "VE1514",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.163",
+      "lon": "-65.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1515",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paz Castillo",
+      "en": "Paz Castillo",
+      "slug": "paz-castillo-ve1515"
+    },
+    "code": {
+      "id": "VE1515",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.317",
+      "lon": "-66.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1516",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pedro Gual",
+      "en": "Pedro Gual",
+      "slug": "pedro-gual-ve1516"
+    },
+    "code": {
+      "id": "VE1516",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.08",
+      "lon": "-65.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1517",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Plaza",
+      "en": "Plaza",
+      "slug": "plaza-ve1517"
+    },
+    "code": {
+      "id": "VE1517",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.473",
+      "lon": "-66.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1518",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simón Bolívar",
+      "en": "Simón Bolívar",
+      "slug": "simn-bolvar-ve1518"
+    },
+    "code": {
+      "id": "VE1518",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.178",
+      "lon": "-66.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1519",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve1519"
+    },
+    "code": {
+      "id": "VE1519",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.471",
+      "lon": "-66.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1520",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urdaneta",
+      "en": "Urdaneta",
+      "slug": "urdaneta-ve1520"
+    },
+    "code": {
+      "id": "VE1520",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.118",
+      "lon": "-66.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1521",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zamora",
+      "en": "Zamora",
+      "slug": "zamora-ve1521"
+    },
+    "code": {
+      "id": "VE1521",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.437",
+      "lon": "-66.499"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

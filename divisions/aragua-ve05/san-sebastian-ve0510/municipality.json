@@ -1,0 +1,47 @@
+{
+  "id": "VE0510",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Sebastián",
+    "en": "San Sebastian",
+    "slug": "san-sebastian-ve0510"
+  },
+  "code": {
+    "id": "VE0510",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.966",
+    "lon": "-67.201"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,163 @@
+# Yaracuy — Venezuela Administrative Divisions
+
+> 14 municipalitys, 21 parishs
+> Code: VE22
+> Coordinates: 10.304, -68.7
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Arístides Bastidas (Aristides Bastidas)
+
+Code: VE2201, Coordinates: 10.256, -68.862
+Parishs: 1
+
+#### Arístides Bastidas (Aristides Bastidas)
+
+Code: VE220101, Coordinates: 10.256, -68.862
+
+### Bolívar (Bolivar)
+
+Code: VE2202, Coordinates: 10.469, -68.893
+Parishs: 1
+
+#### Bolívar (Bolivar)
+
+Code: VE220201, Coordinates: 10.469, -68.893
+
+### Bruzual
+
+Code: VE2203, Coordinates: 10.196, -68.894
+Parishs: 2
+
+#### Bruzual
+
+Code: VE220301, Coordinates: 10.147, -68.837
+
+#### Campo Elías (Campo Elias)
+
+Code: VE220302, Coordinates: 10.246, -68.93
+
+### Cocorote
+
+Code: VE2204, Coordinates: 10.296, -68.784
+Parishs: 1
+
+#### Cocorote
+
+Code: VE220401, Coordinates: 10.296, -68.784
+
+### Independencia
+
+Code: VE2205, Coordinates: 10.312, -68.732
+Parishs: 1
+
+#### Independencia
+
+Code: VE220501, Coordinates: 10.312, -68.732
+
+### José Antonio Páez (Jose Antonio Paez)
+
+Code: VE2206, Coordinates: 10.075, -68.978
+Parishs: 1
+
+#### José Antonio Páez (Jose Antonio Paez)
+
+Code: VE220601, Coordinates: 10.075, -68.978
+
+### La Trinidad
+
+Code: VE2207, Coordinates: 10.235, -68.746
+Parishs: 1
+
+#### La Trinidad
+
+Code: VE220701, Coordinates: 10.235, -68.746
+
+### Manuel Monge
+
+Code: VE2208, Coordinates: 10.613, -68.747
+Parishs: 1
+
+#### Manuel Monge
+
+Code: VE220801, Coordinates: 10.613, -68.747
+
+### Nirgua
+
+Code: VE2209, Coordinates: 10.101, -68.584
+Parishs: 3
+
+#### Nirgua
+
+Code: VE220901, Coordinates: 10.034, -68.674
+
+#### Salom
+
+Code: VE220902, Coordinates: 10.147, -68.466
+
+#### Temerla
+
+Code: VE220903, Coordinates: 10.284, -68.43
+
+### Peña (Pena)
+
+Code: VE2210, Coordinates: 10.053, -69.11
+Parishs: 2
+
+#### Capital Peña (Capital Pena)
+
+Code: VE221001, Coordinates: 10.053, -69.11
+
+#### San Andrés (San Andres)
+
+Code: VE221002, Coordinates: 10.11, -69.18
+
+### San Felipe
+
+Code: VE2211, Coordinates: 10.409, -68.703
+Parishs: 3
+
+#### Albarico
+
+Code: VE221102, Coordinates: 10.488, -68.659
+
+#### Capital San Felipe
+
+Code: VE221101, Coordinates: 10.356, -68.732
+
+#### San Javier
+
+Code: VE221103, Coordinates: 10.302, -68.653
+
+### Sucre
+
+Code: VE2212, Coordinates: 10.255, -68.819
+Parishs: 1
+
+#### Sucre
+
+Code: VE221201, Coordinates: 10.255, -68.819
+
+### Urachiche
+
+Code: VE2213, Coordinates: 10.209, -69.016
+Parishs: 1
+
+#### Urachiche
+
+Code: VE221301, Coordinates: 10.209, -69.016
+
+### Veroes
+
+Code: VE2214, Coordinates: 10.408, -68.514
+Parishs: 2
+
+#### Capital Veroes
+
+Code: VE221401, Coordinates: 10.5, -68.549
+
+#### El Guayabo
+
+Code: VE221402, Coordinates: 10.371, -68.514
+

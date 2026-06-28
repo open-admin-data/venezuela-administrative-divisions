@@ -1,0 +1,47 @@
+{
+  "id": "VE1703",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Díaz",
+    "en": "Diaz",
+    "slug": "diaz-ve1703"
+  },
+  "code": {
+    "id": "VE1703",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE17",
+    "level": 1,
+    "name": {
+      "local": "Nueva Esparta",
+      "en": "Nueva Esparta",
+      "slug": "nueva-esparta-ve17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.971",
+    "lon": "-63.985"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "VE0908",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ezequiel Zamora",
+    "en": "Ezequiel Zamora",
+    "slug": "ezequiel-zamora-ve0908"
+  },
+  "code": {
+    "id": "VE0908",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.748",
+    "lon": "-68.658"
+  },
+  "metadata": {},
+  "source": {}
+}

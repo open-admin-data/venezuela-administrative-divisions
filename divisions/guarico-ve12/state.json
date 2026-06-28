@@ -1,0 +1,34 @@
+{
+  "id": "VE12",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Guárico",
+    "en": "Guarico",
+    "slug": "guarico-ve12"
+  },
+  "code": {
+    "id": "VE12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 15,
+    "parish": 39
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.831",
+    "lon": "-66.381"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/guarico-ve12/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE200601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Córdoba",
+      "en": "Capital Cordoba",
+      "slug": "capital-cordoba-ve200601"
+    },
+    "code": {
+      "id": "VE200601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2006",
+      "level": 2,
+      "name": {
+        "local": "Córdoba",
+        "en": "Cordoba",
+        "slug": "cordoba-ve2006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2006",
+        "level": 2,
+        "name": {
+          "local": "Córdoba",
+          "en": "Cordoba",
+          "slug": "cordoba-ve2006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.553",
+      "lon": "-72.206"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

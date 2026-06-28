@@ -1,0 +1,34 @@
+{
+  "id": "VE05",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Aragua",
+    "en": "Aragua",
+    "slug": "aragua-ve05"
+  },
+  "code": {
+    "id": "VE05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 18,
+    "parish": 50
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.894",
+    "lon": "-66.879"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/aragua-ve05/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

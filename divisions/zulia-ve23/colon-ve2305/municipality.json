@@ -1,0 +1,47 @@
+{
+  "id": "VE2305",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Colon",
+    "en": "Colon",
+    "slug": "colon-ve2305"
+  },
+  "code": {
+    "id": "VE2305",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.832",
+    "lon": "-71.913"
+  },
+  "metadata": {},
+  "source": {}
+}

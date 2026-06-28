@@ -1,0 +1,47 @@
+{
+  "id": "VE2021",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Rafael Urdaneta",
+    "en": "Rafael Urdaneta",
+    "slug": "rafael-urdaneta-ve2021"
+  },
+  "code": {
+    "id": "VE2021",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.552",
+    "lon": "-72.424"
+  },
+  "metadata": {},
+  "source": {}
+}

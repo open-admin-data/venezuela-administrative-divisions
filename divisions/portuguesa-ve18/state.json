@@ -1,0 +1,34 @@
+{
+  "id": "VE18",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Portuguesa",
+    "en": "Portuguesa",
+    "slug": "portuguesa-ve18"
+  },
+  "code": {
+    "id": "VE18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 14,
+    "parish": 41
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.969",
+    "lon": "-69.391"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/portuguesa-ve18/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

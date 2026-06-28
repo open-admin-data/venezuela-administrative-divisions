@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE140104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Gabriel Picón González",
+      "en": "Gabriel Picon Gonzalez",
+      "slug": "gabriel-picon-gonzalez-ve140104"
+    },
+    "code": {
+      "id": "VE140104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.551",
+      "lon": "-71.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Héctor Amable Mora",
+      "en": "Hector Amable Mora",
+      "slug": "hector-amable-mora-ve140105"
+    },
+    "code": {
+      "id": "VE140105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.691",
+      "lon": "-71.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Nucete Sardi",
+      "en": "Jose Nucete Sardi",
+      "slug": "jose-nucete-sardi-ve140106"
+    },
+    "code": {
+      "id": "VE140106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.687",
+      "lon": "-71.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Presidente Betancourt",
+      "en": "Presidente Betancourt",
+      "slug": "presidente-betancourt-ve140101"
+    },
+    "code": {
+      "id": "VE140101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.658",
+      "lon": "-71.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Presidente Páez",
+      "en": "Presidente Paez",
+      "slug": "presidente-paez-ve140102"
+    },
+    "code": {
+      "id": "VE140102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.594",
+      "lon": "-71.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Presidente Rómulo Gallegos",
+      "en": "Presidente Romulo Gallegos",
+      "slug": "presidente-romulo-gallegos-ve140103"
+    },
+    "code": {
+      "id": "VE140103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.554",
+      "lon": "-71.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140107",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pulido Méndez",
+      "en": "Pulido Mendez",
+      "slug": "pulido-mendez-ve140107"
+    },
+    "code": {
+      "id": "VE140107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1401",
+      "level": 2,
+      "name": {
+        "local": "Alberto Adriani",
+        "en": "Alberto Adriani",
+        "slug": "alberto-adriani-ve1401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1401",
+        "level": 2,
+        "name": {
+          "local": "Alberto Adriani",
+          "en": "Alberto Adriani",
+          "slug": "alberto-adriani-ve1401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.602",
+      "lon": "-71.598"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,59 @@
+# Venezuela Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Per-State Data Files
+
+- [Amazonas](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/amazonas-ve02.txt) — 7 municipalitys, 22 parishs
+- [Anzoategui](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/anzoategui-ve03.txt) — 21 municipalitys, 56 parishs
+- [Apure](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/apure-ve04.txt) — 7 municipalitys, 26 parishs
+- [Aragua](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/aragua-ve05.txt) — 18 municipalitys, 50 parishs
+- [Barinas](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/barinas-ve06.txt) — 12 municipalitys, 54 parishs
+- [Bolivar](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/bolivar-ve07.txt) — 11 municipalitys, 47 parishs
+- [Carabobo](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/carabobo-ve08.txt) — 14 municipalitys, 38 parishs
+- [Cojedes](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/cojedes-ve09.txt) — 9 municipalitys, 15 parishs
+- [Delta Amacuro](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/delta-amacuro-ve10.txt) — 4 municipalitys, 21 parishs
+- [Distrito Capital](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/distrito-capital-ve01.txt) — 1 municipalitys, 22 parishs
+- [Falcon](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/falcon-ve11.txt) — 25 municipalitys, 83 parishs
+- [Guarico](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/guarico-ve12.txt) — 15 municipalitys, 39 parishs
+- [La Guaira](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/la-guaira-ve24.txt) — 1 municipalitys, 11 parishs
+- [Lara](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/lara-ve13.txt) — 9 municipalitys, 57 parishs
+- [Merida](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/merida-ve14.txt) — 23 municipalitys, 85 parishs
+- [Miranda](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/miranda-ve15.txt) — 21 municipalitys, 55 parishs
+- [Monagas](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/monagas-ve16.txt) — 13 municipalitys, 44 parishs
+- [Nueva Esparta](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/nueva-esparta-ve17.txt) — 11 municipalitys, 22 parishs
+- [Portuguesa](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/portuguesa-ve18.txt) — 14 municipalitys, 41 parishs
+- [Sucre](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/sucre-ve19.txt) — 15 municipalitys, 57 parishs
+- [Tachira](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/tachira-ve20.txt) — 29 municipalitys, 66 parishs
+- [Trujillo](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/trujillo-ve21.txt) — 20 municipalitys, 93 parishs
+- [Yaracuy](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/yaracuy-ve22.txt) — 14 municipalitys, 21 parishs
+- [Zulia](https://github.com/open-admin-data/venezuela-administrative-divisions/blob/main/docs/llms-full/zulia-ve23.txt) — 21 municipalitys, 109 parishs
+
+## Summary
+
+| State | Municipalitys | Parishs | 
+|---|---|---|
+| Amazonas | 7 | 22 | 
+| Anzoategui | 21 | 56 | 
+| Apure | 7 | 26 | 
+| Aragua | 18 | 50 | 
+| Barinas | 12 | 54 | 
+| Bolivar | 11 | 47 | 
+| Carabobo | 14 | 38 | 
+| Cojedes | 9 | 15 | 
+| Delta Amacuro | 4 | 21 | 
+| Distrito Capital | 1 | 22 | 
+| Falcon | 25 | 83 | 
+| Guarico | 15 | 39 | 
+| La Guaira | 1 | 11 | 
+| Lara | 9 | 57 | 
+| Merida | 23 | 85 | 
+| Miranda | 21 | 55 | 
+| Monagas | 13 | 44 | 
+| Nueva Esparta | 11 | 22 | 
+| Portuguesa | 14 | 41 | 
+| Sucre | 15 | 57 | 
+| Tachira | 29 | 66 | 
+| Trujillo | 20 | 93 | 
+| Yaracuy | 14 | 21 | 
+| Zulia | 21 | 109 | 

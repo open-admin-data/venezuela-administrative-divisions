@@ -1,0 +1,47 @@
+{
+  "id": "VE1913",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ribero",
+    "en": "Ribero",
+    "slug": "ribero-ve1913"
+  },
+  "code": {
+    "id": "VE1913",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE19",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.423",
+    "lon": "-63.537"
+  },
+  "metadata": {},
+  "source": {}
+}

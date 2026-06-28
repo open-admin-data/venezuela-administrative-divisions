@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE201404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bramon",
+      "en": "Bramon",
+      "slug": "bramon-ve201404"
+    },
+    "code": {
+      "id": "VE201404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2014",
+      "level": 2,
+      "name": {
+        "local": "Junín",
+        "en": "Junin",
+        "slug": "junin-ve2014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2014",
+        "level": 2,
+        "name": {
+          "local": "Junín",
+          "en": "Junin",
+          "slug": "junin-ve2014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.631",
+      "lon": "-72.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-ve201401"
+    },
+    "code": {
+      "id": "VE201401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2014",
+      "level": 2,
+      "name": {
+        "local": "Junín",
+        "en": "Junin",
+        "slug": "junin-ve2014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2014",
+        "level": 2,
+        "name": {
+          "local": "Junín",
+          "en": "Junin",
+          "slug": "junin-ve2014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.678",
+      "lon": "-72.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Petrolea",
+      "en": "La Petrolea",
+      "slug": "la-petrolea-ve201402"
+    },
+    "code": {
+      "id": "VE201402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2014",
+      "level": 2,
+      "name": {
+        "local": "Junín",
+        "en": "Junin",
+        "slug": "junin-ve2014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2014",
+        "level": 2,
+        "name": {
+          "local": "Junín",
+          "en": "Junin",
+          "slug": "junin-ve2014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.597",
+      "lon": "-72.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Quinimari",
+      "en": "Quinimari",
+      "slug": "quinimari-ve201403"
+    },
+    "code": {
+      "id": "VE201403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2014",
+      "level": 2,
+      "name": {
+        "local": "Junín",
+        "en": "Junin",
+        "slug": "junin-ve2014"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2014",
+        "level": 2,
+        "name": {
+          "local": "Junín",
+          "en": "Junin",
+          "slug": "junin-ve2014"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.479",
+      "lon": "-72.373"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

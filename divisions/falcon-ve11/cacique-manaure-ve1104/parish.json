@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE110401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cacique Manaure",
+      "en": "Cacique Manaure",
+      "slug": "cacique-manaure-ve110401"
+    },
+    "code": {
+      "id": "VE110401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1104",
+      "level": 2,
+      "name": {
+        "local": "Cacique Manaure",
+        "en": "Cacique Manaure",
+        "slug": "cacique-manaure-ve1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1104",
+        "level": 2,
+        "name": {
+          "local": "Cacique Manaure",
+          "en": "Cacique Manaure",
+          "slug": "cacique-manaure-ve1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.998",
+      "lon": "-68.549"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

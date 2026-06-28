@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE141601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pueblo Llano",
+      "en": "Pueblo Llano",
+      "slug": "pueblo-llano-ve141601"
+    },
+    "code": {
+      "id": "VE141601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1416",
+      "level": 2,
+      "name": {
+        "local": "Pueblo Llano",
+        "en": "Pueblo Llano",
+        "slug": "pueblo-llano-ve1416"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1416",
+        "level": 2,
+        "name": {
+          "local": "Pueblo Llano",
+          "en": "Pueblo Llano",
+          "slug": "pueblo-llano-ve1416"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.961",
+      "lon": "-70.649"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE201001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Guasimos",
+      "en": "Capital Guasimos",
+      "slug": "capital-guasimos-ve201001"
+    },
+    "code": {
+      "id": "VE201001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2010",
+      "level": 2,
+      "name": {
+        "local": "Guasimos",
+        "en": "Guasimos",
+        "slug": "guasimos-ve2010"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2010",
+        "level": 2,
+        "name": {
+          "local": "Guasimos",
+          "en": "Guasimos",
+          "slug": "guasimos-ve2010"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.855",
+      "lon": "-72.232"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

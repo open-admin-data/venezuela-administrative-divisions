@@ -1,0 +1,231 @@
+# Carabobo — Venezuela Administrative Divisions
+
+> 14 municipalitys, 38 parishs
+> Code: VE08
+> Coordinates: 10.197, -68.126
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Bejuma
+
+Code: VE0801, Coordinates: 10.225, -68.202
+Parishs: 3
+
+#### No Urbana Canoabo
+
+Code: VE080102, Coordinates: 10.334, -68.315
+
+#### No Urbana Simón Bolívar (No Urbana Simon Bolivar)
+
+Code: VE080103, Coordinates: 10.216, -68.185
+
+#### Urbana Bejuma
+
+Code: VE080101, Coordinates: 10.141, -68.253
+
+### Carlos Arvelo
+
+Code: VE0802, Coordinates: 9.983, -67.729
+Parishs: 3
+
+#### No Urbana Belen
+
+Code: VE080202, Coordinates: 9.926, -67.664
+
+#### No Urbana Guigue
+
+Code: VE080201, Coordinates: 10.066, -67.765
+
+#### No Urbana Tacarigua Central
+
+Code: VE080203, Coordinates: 10.043, -67.9
+
+### Diego Ibarra
+
+Code: VE0803, Coordinates: 10.29, -67.698
+Parishs: 2
+
+#### Urbana Aguas Calientes
+
+Code: VE080301, Coordinates: 10.289, -67.671
+
+#### Urbana Mariara
+
+Code: VE080302, Coordinates: 10.301, -67.716
+
+### Guacara
+
+Code: VE0804, Coordinates: 10.263, -67.892
+Parishs: 3
+
+#### No Urbana Yagua
+
+Code: VE080403, Coordinates: 10.27, -67.916
+
+#### Urbana Ciudad Alianza
+
+Code: VE080401, Coordinates: 10.19, -67.893
+
+#### Urbana Guacara
+
+Code: VE080402, Coordinates: 10.265, -67.877
+
+### Juan José Mora (Juan Jose Mora)
+
+Code: VE0805, Coordinates: 10.44, -68.278
+Parishs: 2
+
+#### No Urbana Urama
+
+Code: VE080502, Coordinates: 10.475, -68.338
+
+#### Urbana Morón (Urbana Moron)
+
+Code: VE080501, Coordinates: 10.44, -68.22
+
+### Libertador
+
+Code: VE0806, Coordinates: 10.056, -68.132
+Parishs: 2
+
+#### Urbana Independencia
+
+Code: VE080602, Coordinates: 9.975, -68.13
+
+#### Urbana Tocuyito
+
+Code: VE080601, Coordinates: 10.114, -68.125
+
+### Los Guayos
+
+Code: VE0807, Coordinates: 10.152, -67.895
+Parishs: 1
+
+#### Urbana los Guayos
+
+Code: VE080701, Coordinates: 10.152, -67.895
+
+### Miranda
+
+Code: VE0808, Coordinates: 10.108, -68.353
+Parishs: 1
+
+#### Urbana Miranda
+
+Code: VE080801, Coordinates: 10.108, -68.353
+
+### Montalbán (Montalban)
+
+Code: VE0809, Coordinates: 10.212, -68.321
+Parishs: 1
+
+#### Urbana Montalbán (Urbana Montalban)
+
+Code: VE080901, Coordinates: 10.212, -68.321
+
+### Naguanagua
+
+Code: VE0810, Coordinates: 10.285, -68.069
+Parishs: 1
+
+#### Urbana Naguanagua
+
+Code: VE081001, Coordinates: 10.285, -68.069
+
+### Puerto Cabello
+
+Code: VE0811, Coordinates: 10.409, -68.02
+Parishs: 8
+
+#### No Urbana Borburata
+
+Code: VE081107, Coordinates: 10.414, -67.968
+
+#### No Urbana Patanemo
+
+Code: VE081108, Coordinates: 10.419, -67.914
+
+#### Urbana Bartolomé Salom (Urbana Bartolome Salom)
+
+Code: VE081101, Coordinates: 10.401, -68.004
+
+#### Urbana Democracia
+
+Code: VE081102, Coordinates: 10.396, -68.117
+
+#### Urbana Goaigoaza
+
+Code: VE081104, Coordinates: 10.399, -68.049
+
+#### Urbana Juan José Flores (Urbana Juan Jose Flores)
+
+Code: VE081105, Coordinates: 10.48, -68.071
+
+#### Urbana Unión (Urbana Union)
+
+Code: VE081106, Coordinates: 10.477, -68.008
+
+#### Urbanafraternidad
+
+Code: VE081103, Coordinates: 10.475, -67.983
+
+### San Diego
+
+Code: VE0812, Coordinates: 10.271, -67.962
+Parishs: 1
+
+#### Urbana San Diego
+
+Code: VE081201, Coordinates: 10.271, -67.962
+
+### San Joaquín (San Joaquin)
+
+Code: VE0813, Coordinates: 10.277, -67.798
+Parishs: 1
+
+#### Urbana San Joaquín (Urbana San Joaquin)
+
+Code: VE081301, Coordinates: 10.277, -67.798
+
+### Valencia
+
+Code: VE0814, Coordinates: 10.023, -68.003
+Parishs: 9
+
+#### No Urbana Negro Primero
+
+Code: VE081409, Coordinates: 9.914, -67.933
+
+#### Urbana Candelaria
+
+Code: VE081401, Coordinates: 10.176, -68.016
+
+#### Urbana Catedral
+
+Code: VE081402, Coordinates: 10.185, -68.001
+
+#### Urbana el Socorro
+
+Code: VE081403, Coordinates: 10.184, -68.009
+
+#### Urbana Miguel Peña (Urbana Miguel Pena)
+
+Code: VE081404, Coordinates: 10.061, -68.02
+
+#### Urbana Rafael Urdaneta
+
+Code: VE081405, Coordinates: 10.141, -67.947
+
+#### Urbana San Blas
+
+Code: VE081406, Coordinates: 10.18, -67.993
+
+#### Urbana San José (Urbana San Jose)
+
+Code: VE081407, Coordinates: 10.199, -68.05
+
+#### Urbana Santa Rosa
+
+Code: VE081408, Coordinates: 10.123, -67.985
+

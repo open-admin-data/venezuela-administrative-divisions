@@ -1,0 +1,47 @@
+{
+  "id": "VE2314",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Miranda",
+    "en": "Miranda",
+    "slug": "miranda-ve2314"
+  },
+  "code": {
+    "id": "VE2314",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.713",
+    "lon": "-71.312"
+  },
+  "metadata": {},
+  "source": {}
+}

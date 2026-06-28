@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE140401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Aricagua",
+      "en": "Capital Aricagua",
+      "slug": "capital-aricagua-ve140401"
+    },
+    "code": {
+      "id": "VE140401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1404",
+      "level": 2,
+      "name": {
+        "local": "Aricagua",
+        "en": "Aricagua",
+        "slug": "aricagua-ve1404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1404",
+        "level": 2,
+        "name": {
+          "local": "Aricagua",
+          "en": "Aricagua",
+          "slug": "aricagua-ve1404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.21",
+      "lon": "-71.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-ve140402"
+    },
+    "code": {
+      "id": "VE140402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1404",
+      "level": 2,
+      "name": {
+        "local": "Aricagua",
+        "en": "Aricagua",
+        "slug": "aricagua-ve1404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1404",
+        "level": 2,
+        "name": {
+          "local": "Aricagua",
+          "en": "Aricagua",
+          "slug": "aricagua-ve1404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.064",
+      "lon": "-71.188"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

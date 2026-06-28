@@ -1,0 +1,974 @@
+[
+  {
+    "id": "VE231301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antonio Borjas Romero",
+      "en": "Antonio Borjas Romero",
+      "slug": "antonio-borjas-romero-ve231301"
+    },
+    "code": {
+      "id": "VE231301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.69",
+      "lon": "-71.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve231302"
+    },
+    "code": {
+      "id": "VE231302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.651",
+      "lon": "-71.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cacique Mara",
+      "en": "Cacique Mara",
+      "slug": "cacique-mara-ve231303"
+    },
+    "code": {
+      "id": "VE231303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.654",
+      "lon": "-71.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caracciolo Parra Perez",
+      "en": "Caracciolo Parra Perez",
+      "slug": "caracciolo-parra-perez-ve231304"
+    },
+    "code": {
+      "id": "VE231304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.686",
+      "lon": "-71.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cecilio Acosta",
+      "en": "Cecilio Acosta",
+      "slug": "cecilio-acosta-ve231305"
+    },
+    "code": {
+      "id": "VE231305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.633",
+      "lon": "-71.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231308",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chiquinquira",
+      "en": "Chiquinquira",
+      "slug": "chiquinquira-ve231308"
+    },
+    "code": {
+      "id": "VE231308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.665",
+      "lon": "-71.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231307",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Coquivacoa",
+      "en": "Coquivacoa",
+      "slug": "coquivacoa-ve231307"
+    },
+    "code": {
+      "id": "VE231307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.712",
+      "lon": "-71.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231306",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cristo de Aranza",
+      "en": "Cristo de Aranza",
+      "slug": "cristo-de-aranza-ve231306"
+    },
+    "code": {
+      "id": "VE231306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.616",
+      "lon": "-71.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231309",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco Eugenio Bustamante",
+      "en": "Francisco Eugenio Bustamante",
+      "slug": "francisco-eugenio-bustamante-ve231309"
+    },
+    "code": {
+      "id": "VE231309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.632",
+      "lon": "-71.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231310",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Idelfonso Vásquez",
+      "en": "Idelfonso Vasquez",
+      "slug": "idelfonso-vasquez-ve231310"
+    },
+    "code": {
+      "id": "VE231310",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.725",
+      "lon": "-71.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231311",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juana de Ávila",
+      "en": "Juana de Avila",
+      "slug": "juana-de-avila-ve231311"
+    },
+    "code": {
+      "id": "VE231311",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.703",
+      "lon": "-71.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231312",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Luis Hurtado Higuera",
+      "en": "Luis Hurtado Higuera",
+      "slug": "luis-hurtado-higuera-ve231312"
+    },
+    "code": {
+      "id": "VE231312",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.603",
+      "lon": "-71.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231313",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Dagnino",
+      "en": "Manuel Dagnino",
+      "slug": "manuel-dagnino-ve231313"
+    },
+    "code": {
+      "id": "VE231313",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.612",
+      "lon": "-71.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231314",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Olegario Villalobos",
+      "en": "Olegario Villalobos",
+      "slug": "olegario-villalobos-ve231314"
+    },
+    "code": {
+      "id": "VE231314",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.678",
+      "lon": "-71.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231315",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Raúl Leoni",
+      "en": "Raul Leoni",
+      "slug": "raul-leoni-ve231315"
+    },
+    "code": {
+      "id": "VE231315",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.671",
+      "lon": "-71.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231318",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Isidro",
+      "en": "San Isidro",
+      "slug": "san-isidro-ve231318"
+    },
+    "code": {
+      "id": "VE231318",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.659",
+      "lon": "-71.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231316",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Lucia",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-ve231316"
+    },
+    "code": {
+      "id": "VE231316",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.655",
+      "lon": "-71.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231317",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Venancio Pulgar",
+      "en": "Venancio Pulgar",
+      "slug": "venancio-pulgar-ve231317"
+    },
+    "code": {
+      "id": "VE231317",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2313",
+      "level": 2,
+      "name": {
+        "local": "Maracaibo",
+        "en": "Maracaibo",
+        "slug": "maracaibo-ve2313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2313",
+        "level": 2,
+        "name": {
+          "local": "Maracaibo",
+          "en": "Maracaibo",
+          "slug": "maracaibo-ve2313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.728",
+      "lon": "-71.736"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

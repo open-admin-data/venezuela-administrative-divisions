@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE160502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Areo",
+      "en": "Areo",
+      "slug": "areo-ve160502"
+    },
+    "code": {
+      "id": "VE160502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1605",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1605",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.816",
+      "lon": "-63.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Cedeño",
+      "en": "Capital Cedeno",
+      "slug": "capital-cedeno-ve160501"
+    },
+    "code": {
+      "id": "VE160501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1605",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1605",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.816",
+      "lon": "-63.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Félix",
+      "en": "San Felix",
+      "slug": "san-felix-ve160503"
+    },
+    "code": {
+      "id": "VE160503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1605",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1605",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.961",
+      "lon": "-63.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Viento Fresco",
+      "en": "Viento Fresco",
+      "slug": "viento-fresco-ve160504"
+    },
+    "code": {
+      "id": "VE160504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1605",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve1605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1605",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve1605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.801",
+      "lon": "-63.673"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE060601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Barrancas",
+      "en": "Barrancas",
+      "slug": "barrancas-ve060601"
+    },
+    "code": {
+      "id": "VE060601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0606",
+      "level": 2,
+      "name": {
+        "local": "Cruz Paredes",
+        "en": "Cruz Paredes",
+        "slug": "cruz-paredes-ve0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0606",
+        "level": 2,
+        "name": {
+          "local": "Cruz Paredes",
+          "en": "Cruz Paredes",
+          "slug": "cruz-paredes-ve0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.819",
+      "lon": "-70.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Socorro",
+      "en": "El Socorro",
+      "slug": "el-socorro-ve060602"
+    },
+    "code": {
+      "id": "VE060602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0606",
+      "level": 2,
+      "name": {
+        "local": "Cruz Paredes",
+        "en": "Cruz Paredes",
+        "slug": "cruz-paredes-ve0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0606",
+        "level": 2,
+        "name": {
+          "local": "Cruz Paredes",
+          "en": "Cruz Paredes",
+          "slug": "cruz-paredes-ve0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.814",
+      "lon": "-70.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Masparrito",
+      "en": "Masparrito",
+      "slug": "masparrito-ve060603"
+    },
+    "code": {
+      "id": "VE060603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0606",
+      "level": 2,
+      "name": {
+        "local": "Cruz Paredes",
+        "en": "Cruz Paredes",
+        "slug": "cruz-paredes-ve0606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0606",
+        "level": 2,
+        "name": {
+          "local": "Cruz Paredes",
+          "en": "Cruz Paredes",
+          "slug": "cruz-paredes-ve0606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.99",
+      "lon": "-70.323"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE110701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Dabajuro",
+      "en": "Dabajuro",
+      "slug": "dabajuro-ve110701"
+    },
+    "code": {
+      "id": "VE110701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1107",
+      "level": 2,
+      "name": {
+        "local": "Dabajuro",
+        "en": "Dabajuro",
+        "slug": "dabajuro-ve1107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1107",
+        "level": 2,
+        "name": {
+          "local": "Dabajuro",
+          "en": "Dabajuro",
+          "slug": "dabajuro-ve1107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.708",
+      "lon": "-70.619"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

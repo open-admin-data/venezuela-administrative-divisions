@@ -1,0 +1,47 @@
+{
+  "id": "VE2306",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Francisco Javier Pulgar",
+    "en": "Francisco Javier Pulgar",
+    "slug": "francisco-javier-pulgar-ve2306"
+  },
+  "code": {
+    "id": "VE2306",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.888",
+    "lon": "-71.551"
+  },
+  "metadata": {},
+  "source": {}
+}

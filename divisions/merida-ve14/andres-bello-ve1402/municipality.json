@@ -1,0 +1,47 @@
+{
+  "id": "VE1402",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Andrés Bello",
+    "en": "Andres Bello",
+    "slug": "andres-bello-ve1402"
+  },
+  "code": {
+    "id": "VE1402",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.704",
+    "lon": "-71.37"
+  },
+  "metadata": {},
+  "source": {}
+}

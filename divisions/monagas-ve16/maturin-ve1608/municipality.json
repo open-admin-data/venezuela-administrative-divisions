@@ -1,0 +1,47 @@
+{
+  "id": "VE1608",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Maturín",
+    "en": "Maturin",
+    "slug": "maturin-ve1608"
+  },
+  "code": {
+    "id": "VE1608",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE16",
+    "level": 1,
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.507",
+    "lon": "-62.947"
+  },
+  "metadata": {},
+  "source": {}
+}

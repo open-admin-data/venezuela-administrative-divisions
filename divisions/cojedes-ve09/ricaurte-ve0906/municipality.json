@@ -1,0 +1,47 @@
+{
+  "id": "VE0906",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ricaurte",
+    "en": "Ricaurte",
+    "slug": "ricaurte-ve0906"
+  },
+  "code": {
+    "id": "VE0906",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.307",
+    "lon": "-68.654"
+  },
+  "metadata": {},
+  "source": {}
+}

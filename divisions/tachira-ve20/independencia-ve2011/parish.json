@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE201101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve201101"
+    },
+    "code": {
+      "id": "VE201101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2011",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve2011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2011",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve2011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.829",
+      "lon": "-72.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Germán Roscio",
+      "en": "Juan German Roscio",
+      "slug": "juan-german-roscio-ve201102"
+    },
+    "code": {
+      "id": "VE201102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2011",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve2011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2011",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve2011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.774",
+      "lon": "-72.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Román Cárdenas",
+      "en": "Roman Cardenas",
+      "slug": "roman-cardenas-ve201103"
+    },
+    "code": {
+      "id": "VE201103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2011",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve2011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2011",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve2011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.854",
+      "lon": "-72.284"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

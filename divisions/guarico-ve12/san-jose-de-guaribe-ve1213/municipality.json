@@ -1,0 +1,47 @@
+{
+  "id": "VE1213",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José de Guaribe",
+    "en": "San Jose de Guaribe",
+    "slug": "san-jose-de-guaribe-ve1213"
+  },
+  "code": {
+    "id": "VE1213",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE12",
+    "level": 1,
+    "name": {
+      "local": "Guárico",
+      "en": "Guarico",
+      "slug": "guarico-ve12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE12",
+      "level": 1,
+      "name": {
+        "local": "Guárico",
+        "en": "Guarico",
+        "slug": "guarico-ve12"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.78",
+    "lon": "-65.828"
+  },
+  "metadata": {},
+  "source": {}
+}

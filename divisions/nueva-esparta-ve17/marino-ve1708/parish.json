@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE170801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Mariño",
+      "en": "Capital Marino",
+      "slug": "capital-marino-ve170801"
+    },
+    "code": {
+      "id": "VE170801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1708",
+      "level": 2,
+      "name": {
+        "local": "Mariño",
+        "en": "Marino",
+        "slug": "marino-ve1708"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1708",
+        "level": 2,
+        "name": {
+          "local": "Mariño",
+          "en": "Marino",
+          "slug": "marino-ve1708"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.934",
+      "lon": "-63.891"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE080502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Urama",
+      "en": "No Urbana Urama",
+      "slug": "no-urbana-urama-ve080502"
+    },
+    "code": {
+      "id": "VE080502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0805",
+      "level": 2,
+      "name": {
+        "local": "Juan José Mora",
+        "en": "Juan Jose Mora",
+        "slug": "juan-jose-mora-ve0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0805",
+        "level": 2,
+        "name": {
+          "local": "Juan José Mora",
+          "en": "Juan Jose Mora",
+          "slug": "juan-jose-mora-ve0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.475",
+      "lon": "-68.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Morón",
+      "en": "Urbana Moron",
+      "slug": "urbana-moron-ve080501"
+    },
+    "code": {
+      "id": "VE080501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0805",
+      "level": 2,
+      "name": {
+        "local": "Juan José Mora",
+        "en": "Juan Jose Mora",
+        "slug": "juan-jose-mora-ve0805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0805",
+        "level": 2,
+        "name": {
+          "local": "Juan José Mora",
+          "en": "Juan Jose Mora",
+          "slug": "juan-jose-mora-ve0805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.44",
+      "lon": "-68.22"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

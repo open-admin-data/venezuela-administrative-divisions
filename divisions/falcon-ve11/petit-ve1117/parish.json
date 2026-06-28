@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE111701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cabure",
+      "en": "Cabure",
+      "slug": "cabure-ve111701"
+    },
+    "code": {
+      "id": "VE111701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1117",
+      "level": 2,
+      "name": {
+        "local": "Petit",
+        "en": "Petit",
+        "slug": "petit-ve1117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1117",
+        "level": 2,
+        "name": {
+          "local": "Petit",
+          "en": "Petit",
+          "slug": "petit-ve1117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.068",
+      "lon": "-69.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Colina",
+      "en": "Colina",
+      "slug": "colina-ve111702"
+    },
+    "code": {
+      "id": "VE111702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1117",
+      "level": 2,
+      "name": {
+        "local": "Petit",
+        "en": "Petit",
+        "slug": "petit-ve1117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1117",
+        "level": 2,
+        "name": {
+          "local": "Petit",
+          "en": "Petit",
+          "slug": "petit-ve1117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.134",
+      "lon": "-69.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Curimagua",
+      "en": "Curimagua",
+      "slug": "curimagua-ve111703"
+    },
+    "code": {
+      "id": "VE111703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1117",
+      "level": 2,
+      "name": {
+        "local": "Petit",
+        "en": "Petit",
+        "slug": "petit-ve1117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1117",
+        "level": 2,
+        "name": {
+          "local": "Petit",
+          "en": "Petit",
+          "slug": "petit-ve1117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.188",
+      "lon": "-69.66"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

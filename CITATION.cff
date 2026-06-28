@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Venezuela Administrative Divisions Dataset"
+version: "2026.06"
+date-released: "2026-06-28"
+url: "https://github.com/open-admin-data/venezuela-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/venezuela-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - venezuela
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Venezuela's administrative hierarchy:
+  24 states, 335 municipalitys, 1,134 parishs.
+  Bilingual with coordinates and postal codes where available.

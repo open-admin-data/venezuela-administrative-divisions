@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE170702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Adrian",
+      "en": "Adrian",
+      "slug": "adrian-ve170702"
+    },
+    "code": {
+      "id": "VE170702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1707",
+      "level": 2,
+      "name": {
+        "local": "Marcano",
+        "en": "Marcano",
+        "slug": "marcano-ve1707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1707",
+        "level": 2,
+        "name": {
+          "local": "Marcano",
+          "en": "Marcano",
+          "slug": "marcano-ve1707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.046",
+      "lon": "-63.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Marcano",
+      "en": "Capital Marcano",
+      "slug": "capital-marcano-ve170701"
+    },
+    "code": {
+      "id": "VE170701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1707",
+      "level": 2,
+      "name": {
+        "local": "Marcano",
+        "en": "Marcano",
+        "slug": "marcano-ve1707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1707",
+        "level": 2,
+        "name": {
+          "local": "Marcano",
+          "en": "Marcano",
+          "slug": "marcano-ve1707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.084",
+      "lon": "-63.968"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

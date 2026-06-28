@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE160301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve160301"
+    },
+    "code": {
+      "id": "VE160301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1603",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve1603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1603",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve1603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.117",
+      "lon": "-63.129"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

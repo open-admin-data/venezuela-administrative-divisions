@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE181402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Canelones",
+      "en": "Canelones",
+      "slug": "canelones-ve181402"
+    },
+    "code": {
+      "id": "VE181402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1814",
+      "level": 2,
+      "name": {
+        "local": "Turen",
+        "en": "Turen",
+        "slug": "turen-ve1814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1814",
+        "level": 2,
+        "name": {
+          "local": "Turen",
+          "en": "Turen",
+          "slug": "turen-ve1814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.403",
+      "lon": "-69.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Turén",
+      "en": "Capital Turen",
+      "slug": "capital-turen-ve181401"
+    },
+    "code": {
+      "id": "VE181401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1814",
+      "level": 2,
+      "name": {
+        "local": "Turen",
+        "en": "Turen",
+        "slug": "turen-ve1814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1814",
+        "level": 2,
+        "name": {
+          "local": "Turen",
+          "en": "Turen",
+          "slug": "turen-ve1814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.188",
+      "lon": "-68.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Isidro Labrador",
+      "en": "San Isidro Labrador",
+      "slug": "san-isidro-labrador-ve181404"
+    },
+    "code": {
+      "id": "VE181404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1814",
+      "level": 2,
+      "name": {
+        "local": "Turen",
+        "en": "Turen",
+        "slug": "turen-ve1814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1814",
+        "level": 2,
+        "name": {
+          "local": "Turen",
+          "en": "Turen",
+          "slug": "turen-ve1814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.222",
+      "lon": "-69.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ve181403"
+    },
+    "code": {
+      "id": "VE181403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1814",
+      "level": 2,
+      "name": {
+        "local": "Turen",
+        "en": "Turen",
+        "slug": "turen-ve1814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1814",
+        "level": 2,
+        "name": {
+          "local": "Turen",
+          "en": "Turen",
+          "slug": "turen-ve1814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.299",
+      "lon": "-68.86"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

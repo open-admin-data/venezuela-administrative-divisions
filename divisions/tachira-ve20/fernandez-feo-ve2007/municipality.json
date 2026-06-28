@@ -1,0 +1,47 @@
+{
+  "id": "VE2007",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Fernández Feo",
+    "en": "Fernandez Feo",
+    "slug": "fernandez-feo-ve2007"
+  },
+  "code": {
+    "id": "VE2007",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.548",
+    "lon": "-71.953"
+  },
+  "metadata": {},
+  "source": {}
+}

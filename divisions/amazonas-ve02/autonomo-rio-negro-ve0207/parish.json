@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE020702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Casiquiare",
+      "en": "Casiquiare",
+      "slug": "casiquiare-ve020702"
+    },
+    "code": {
+      "id": "VE020702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0207",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Rio Negro",
+        "en": "Autonomo Rio Negro",
+        "slug": "autonomo-rio-negro-ve0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0207",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Rio Negro",
+          "en": "Autonomo Rio Negro",
+          "slug": "autonomo-rio-negro-ve0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.354",
+      "lon": "-66.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cocuy",
+      "en": "Cocuy",
+      "slug": "cocuy-ve020703"
+    },
+    "code": {
+      "id": "VE020703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0207",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Rio Negro",
+        "en": "Autonomo Rio Negro",
+        "slug": "autonomo-rio-negro-ve0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0207",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Rio Negro",
+          "en": "Autonomo Rio Negro",
+          "slug": "autonomo-rio-negro-ve0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.243",
+      "lon": "-66.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Solano",
+      "en": "Solano",
+      "slug": "solano-ve020701"
+    },
+    "code": {
+      "id": "VE020701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0207",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Rio Negro",
+        "en": "Autonomo Rio Negro",
+        "slug": "autonomo-rio-negro-ve0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0207",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Rio Negro",
+          "en": "Autonomo Rio Negro",
+          "slug": "autonomo-rio-negro-ve0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.721",
+      "lon": "-66.252"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

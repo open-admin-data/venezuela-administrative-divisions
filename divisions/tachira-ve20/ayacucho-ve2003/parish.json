@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE200301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-ve200301"
+    },
+    "code": {
+      "id": "VE200301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2003",
+      "level": 2,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-ve2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2003",
+        "level": 2,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-ve2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.04",
+      "lon": "-72.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rivas Berti",
+      "en": "Rivas Berti",
+      "slug": "rivas-berti-ve200302"
+    },
+    "code": {
+      "id": "VE200302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2003",
+      "level": 2,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-ve2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2003",
+        "level": 2,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-ve2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.198",
+      "lon": "-72.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Pedro del Rio",
+      "en": "San Pedro del Rio",
+      "slug": "san-pedro-del-rio-ve200303"
+    },
+    "code": {
+      "id": "VE200303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2003",
+      "level": 2,
+      "name": {
+        "local": "Ayacucho",
+        "en": "Ayacucho",
+        "slug": "ayacucho-ve2003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2003",
+        "level": 2,
+        "name": {
+          "local": "Ayacucho",
+          "en": "Ayacucho",
+          "slug": "ayacucho-ve2003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.04",
+      "lon": "-72.323"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

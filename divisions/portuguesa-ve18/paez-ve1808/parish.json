@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE180801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Páez",
+      "en": "Capital Paez",
+      "slug": "capital-paez-ve180801"
+    },
+    "code": {
+      "id": "VE180801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1808",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1808",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.53",
+      "lon": "-69.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Payara",
+      "en": "Payara",
+      "slug": "payara-ve180802"
+    },
+    "code": {
+      "id": "VE180802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1808",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1808",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.452",
+      "lon": "-69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pimpinela",
+      "en": "Pimpinela",
+      "slug": "pimpinela-ve180803"
+    },
+    "code": {
+      "id": "VE180803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1808",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1808",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.467",
+      "lon": "-68.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ramón Peraza",
+      "en": "Ramon Peraza",
+      "slug": "ramon-peraza-ve180804"
+    },
+    "code": {
+      "id": "VE180804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1808",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1808",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.479",
+      "lon": "-69.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

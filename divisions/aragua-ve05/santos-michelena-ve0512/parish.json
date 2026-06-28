@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE051202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Tiara",
+      "en": "No Urbana Tiara",
+      "slug": "no-urbana-tiara-ve051202"
+    },
+    "code": {
+      "id": "VE051202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0512",
+      "level": 2,
+      "name": {
+        "local": "Santos Michelena",
+        "en": "Santos Michelena",
+        "slug": "santos-michelena-ve0512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0512",
+        "level": 2,
+        "name": {
+          "local": "Santos Michelena",
+          "en": "Santos Michelena",
+          "slug": "santos-michelena-ve0512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.144",
+      "lon": "-67.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santos Michelena",
+      "en": "Santos Michelena",
+      "slug": "santos-michelena-ve051201"
+    },
+    "code": {
+      "id": "VE051201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0512",
+      "level": 2,
+      "name": {
+        "local": "Santos Michelena",
+        "en": "Santos Michelena",
+        "slug": "santos-michelena-ve0512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0512",
+        "level": 2,
+        "name": {
+          "local": "Santos Michelena",
+          "en": "Santos Michelena",
+          "slug": "santos-michelena-ve0512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.243",
+      "lon": "-67.149"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

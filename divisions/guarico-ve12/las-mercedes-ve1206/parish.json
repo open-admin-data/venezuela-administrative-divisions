@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE120602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cabruta",
+      "en": "Cabruta",
+      "slug": "cabruta-ve120602"
+    },
+    "code": {
+      "id": "VE120602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1206",
+      "level": 2,
+      "name": {
+        "local": "Las Mercedes",
+        "en": "Las Mercedes",
+        "slug": "las-mercedes-ve1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1206",
+        "level": 2,
+        "name": {
+          "local": "Las Mercedes",
+          "en": "Las Mercedes",
+          "slug": "las-mercedes-ve1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.938",
+      "lon": "-66.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital las Mercedes",
+      "en": "Capital las Mercedes",
+      "slug": "capital-las-mercedes-ve120601"
+    },
+    "code": {
+      "id": "VE120601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1206",
+      "level": 2,
+      "name": {
+        "local": "Las Mercedes",
+        "en": "Las Mercedes",
+        "slug": "las-mercedes-ve1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1206",
+        "level": 2,
+        "name": {
+          "local": "Las Mercedes",
+          "en": "Las Mercedes",
+          "slug": "las-mercedes-ve1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.906",
+      "lon": "-66.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rita de Manapire",
+      "en": "Santa Rita de Manapire",
+      "slug": "santa-rita-de-manapire-ve120603"
+    },
+    "code": {
+      "id": "VE120603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1206",
+      "level": 2,
+      "name": {
+        "local": "Las Mercedes",
+        "en": "Las Mercedes",
+        "slug": "las-mercedes-ve1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1206",
+        "level": 2,
+        "name": {
+          "local": "Las Mercedes",
+          "en": "Las Mercedes",
+          "slug": "las-mercedes-ve1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.344",
+      "lon": "-66.505"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

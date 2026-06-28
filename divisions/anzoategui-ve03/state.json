@@ -1,0 +1,34 @@
+{
+  "id": "VE03",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Anzoátegui",
+    "en": "Anzoategui",
+    "slug": "anzoategui-ve03"
+  },
+  "code": {
+    "id": "VE03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 21,
+    "parish": 56
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.958",
+    "lon": "-64.128"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/anzoategui-ve03/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

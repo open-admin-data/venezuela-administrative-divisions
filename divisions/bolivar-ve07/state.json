@@ -1,0 +1,34 @@
+{
+  "id": "VE07",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Bolívar",
+    "en": "Bolivar",
+    "slug": "bolivar-ve07"
+  },
+  "code": {
+    "id": "VE07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 11,
+    "parish": 47
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.997",
+    "lon": "-63.472"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/bolivar-ve07/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

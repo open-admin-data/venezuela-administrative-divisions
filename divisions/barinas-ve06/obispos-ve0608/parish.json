@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE060803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Real",
+      "en": "El Real",
+      "slug": "el-real-ve060803"
+    },
+    "code": {
+      "id": "VE060803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0608",
+      "level": 2,
+      "name": {
+        "local": "Obispos",
+        "en": "Obispos",
+        "slug": "obispos-ve0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0608",
+        "level": 2,
+        "name": {
+          "local": "Obispos",
+          "en": "Obispos",
+          "slug": "obispos-ve0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.437",
+      "lon": "-69.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guasimitos",
+      "en": "Guasimitos",
+      "slug": "guasimitos-ve060804"
+    },
+    "code": {
+      "id": "VE060804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0608",
+      "level": 2,
+      "name": {
+        "local": "Obispos",
+        "en": "Obispos",
+        "slug": "obispos-ve0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0608",
+        "level": 2,
+        "name": {
+          "local": "Obispos",
+          "en": "Obispos",
+          "slug": "obispos-ve0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.706",
+      "lon": "-70.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Luz",
+      "en": "La Luz",
+      "slug": "la-luz-ve060802"
+    },
+    "code": {
+      "id": "VE060802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0608",
+      "level": 2,
+      "name": {
+        "local": "Obispos",
+        "en": "Obispos",
+        "slug": "obispos-ve0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0608",
+        "level": 2,
+        "name": {
+          "local": "Obispos",
+          "en": "Obispos",
+          "slug": "obispos-ve0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.264",
+      "lon": "-69.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Obispos",
+      "en": "Obispos",
+      "slug": "obispos-ve060801"
+    },
+    "code": {
+      "id": "VE060801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0608",
+      "level": 2,
+      "name": {
+        "local": "Obispos",
+        "en": "Obispos",
+        "slug": "obispos-ve0608"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0608",
+        "level": 2,
+        "name": {
+          "local": "Obispos",
+          "en": "Obispos",
+          "slug": "obispos-ve0608"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.569",
+      "lon": "-69.999"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

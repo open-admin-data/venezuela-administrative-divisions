@@ -1,0 +1,707 @@
+[
+  {
+    "id": "VE1901",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrés Eloy Blanco",
+      "en": "Andrés Eloy Blanco",
+      "slug": "andrs-eloy-blanco-ve1901"
+    },
+    "code": {
+      "id": "VE1901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.394",
+      "lon": "-63.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1902",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrés Mata",
+      "en": "Andres Mata",
+      "slug": "andres-mata-ve1902"
+    },
+    "code": {
+      "id": "VE1902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.502",
+      "lon": "-63.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1903",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arismendi",
+      "en": "Arismendi",
+      "slug": "arismendi-ve1903"
+    },
+    "code": {
+      "id": "VE1903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.68",
+      "lon": "-63.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1904",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Benítez",
+      "en": "Benitez",
+      "slug": "benitez-ve1904"
+    },
+    "code": {
+      "id": "VE1904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.33",
+      "lon": "-62.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1905",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bermúdez",
+      "en": "Bermudez",
+      "slug": "bermudez-ve1905"
+    },
+    "code": {
+      "id": "VE1905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.613",
+      "lon": "-63.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1906",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve1906"
+    },
+    "code": {
+      "id": "VE1906",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.398",
+      "lon": "-63.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1907",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cajigal",
+      "en": "Cajigal",
+      "slug": "cajigal-ve1907"
+    },
+    "code": {
+      "id": "VE1907",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.609",
+      "lon": "-62.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1908",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cruz Salmerón Acosta",
+      "en": "Cruz Salmeron Acosta",
+      "slug": "cruz-salmeron-acosta-ve1908"
+    },
+    "code": {
+      "id": "VE1908",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.606",
+      "lon": "-64.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1909",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve1909"
+    },
+    "code": {
+      "id": "VE1909",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.542",
+      "lon": "-62.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1910",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mariño",
+      "en": "Marino",
+      "slug": "marino-ve1910"
+    },
+    "code": {
+      "id": "VE1910",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.624",
+      "lon": "-62.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1911",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mejía",
+      "en": "Mejia",
+      "slug": "mejia-ve1911"
+    },
+    "code": {
+      "id": "VE1911",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.384",
+      "lon": "-63.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1912",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montes",
+      "en": "Montes",
+      "slug": "montes-ve1912"
+    },
+    "code": {
+      "id": "VE1912",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.227",
+      "lon": "-63.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1913",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ribero",
+      "en": "Ribero",
+      "slug": "ribero-ve1913"
+    },
+    "code": {
+      "id": "VE1913",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.423",
+      "lon": "-63.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1914",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve1914"
+    },
+    "code": {
+      "id": "VE1914",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.271",
+      "lon": "-64.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1915",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valdez",
+      "en": "Valdez",
+      "slug": "valdez-ve1915"
+    },
+    "code": {
+      "id": "VE1915",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.635",
+      "lon": "-62.356"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

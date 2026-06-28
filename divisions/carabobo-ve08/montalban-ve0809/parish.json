@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE080901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Montalbán",
+      "en": "Urbana Montalban",
+      "slug": "urbana-montalban-ve080901"
+    },
+    "code": {
+      "id": "VE080901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0809",
+      "level": 2,
+      "name": {
+        "local": "Montalbán",
+        "en": "Montalban",
+        "slug": "montalban-ve0809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0809",
+        "level": 2,
+        "name": {
+          "local": "Montalbán",
+          "en": "Montalban",
+          "slug": "montalban-ve0809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.212",
+      "lon": "-68.321"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

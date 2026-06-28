@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE020102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Huachamacare",
+      "en": "Huachamacare",
+      "slug": "huachamacare-ve020102"
+    },
+    "code": {
+      "id": "VE020102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0201",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Alto Orinoco",
+        "en": "Autonomo Alto Orinoco",
+        "slug": "autonomo-alto-orinoco-ve0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0201",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Alto Orinoco",
+          "en": "Autonomo Alto Orinoco",
+          "slug": "autonomo-alto-orinoco-ve0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.278",
+      "lon": "-65.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Marawaka",
+      "en": "Marawaka",
+      "slug": "marawaka-ve020103"
+    },
+    "code": {
+      "id": "VE020103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0201",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Alto Orinoco",
+        "en": "Autonomo Alto Orinoco",
+        "slug": "autonomo-alto-orinoco-ve0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0201",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Alto Orinoco",
+          "en": "Autonomo Alto Orinoco",
+          "slug": "autonomo-alto-orinoco-ve0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.6",
+      "lon": "-65.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mavaca",
+      "en": "Mavaca",
+      "slug": "mavaca-ve020104"
+    },
+    "code": {
+      "id": "VE020104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0201",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Alto Orinoco",
+        "en": "Autonomo Alto Orinoco",
+        "slug": "autonomo-alto-orinoco-ve0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0201",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Alto Orinoco",
+          "en": "Autonomo Alto Orinoco",
+          "slug": "autonomo-alto-orinoco-ve0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.776",
+      "lon": "-64.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sierra Parima",
+      "en": "Sierra Parima",
+      "slug": "sierra-parima-ve020105"
+    },
+    "code": {
+      "id": "VE020105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0201",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Alto Orinoco",
+        "en": "Autonomo Alto Orinoco",
+        "slug": "autonomo-alto-orinoco-ve0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0201",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Alto Orinoco",
+          "en": "Autonomo Alto Orinoco",
+          "slug": "autonomo-alto-orinoco-ve0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.546",
+      "lon": "-64.147"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

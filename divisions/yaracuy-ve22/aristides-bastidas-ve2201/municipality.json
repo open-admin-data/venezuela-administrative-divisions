@@ -1,0 +1,47 @@
+{
+  "id": "VE2201",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arístides Bastidas",
+    "en": "Aristides Bastidas",
+    "slug": "aristides-bastidas-ve2201"
+  },
+  "code": {
+    "id": "VE2201",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE22",
+    "level": 1,
+    "name": {
+      "local": "Yaracuy",
+      "en": "Yaracuy",
+      "slug": "yaracuy-ve22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE22",
+      "level": 1,
+      "name": {
+        "local": "Yaracuy",
+        "en": "Yaracuy",
+        "slug": "yaracuy-ve22"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.256",
+    "lon": "-68.862"
+  },
+  "metadata": {},
+  "source": {}
+}

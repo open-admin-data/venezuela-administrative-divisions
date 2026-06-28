@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE150701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chacao",
+      "en": "Chacao",
+      "slug": "chacao-ve150701"
+    },
+    "code": {
+      "id": "VE150701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1507",
+      "level": 2,
+      "name": {
+        "local": "Chacao",
+        "en": "Chacao",
+        "slug": "chacao-ve1507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1507",
+        "level": 2,
+        "name": {
+          "local": "Chacao",
+          "en": "Chacao",
+          "slug": "chacao-ve1507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.516",
+      "lon": "-66.851"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

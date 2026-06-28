@@ -1,0 +1,47 @@
+{
+  "id": "VE1611",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Santa Babara",
+    "en": "Santa Babara",
+    "slug": "santa-babara-ve1611"
+  },
+  "code": {
+    "id": "VE1611",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE16",
+    "level": 1,
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.576",
+    "lon": "-63.545"
+  },
+  "metadata": {},
+  "source": {}
+}

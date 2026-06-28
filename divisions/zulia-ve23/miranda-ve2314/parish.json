@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE231401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ve231401"
+    },
+    "code": {
+      "id": "VE231401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2314",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2314",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.722",
+      "lon": "-71.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ana María Campos",
+      "en": "Ana Maria Campos",
+      "slug": "ana-maria-campos-ve231402"
+    },
+    "code": {
+      "id": "VE231402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2314",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2314",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.708",
+      "lon": "-71.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Faria",
+      "en": "Faria",
+      "slug": "faria-ve231403"
+    },
+    "code": {
+      "id": "VE231403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2314",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2314",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.837",
+      "lon": "-71.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Antonio Chaves",
+      "en": "Jose Antonio Chaves",
+      "slug": "jose-antonio-chaves-ve231406"
+    },
+    "code": {
+      "id": "VE231406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2314",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2314",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.654",
+      "lon": "-71.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-ve231404"
+    },
+    "code": {
+      "id": "VE231404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2314",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2314",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.569",
+      "lon": "-71.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-ve231405"
+    },
+    "code": {
+      "id": "VE231405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2314",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2314",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.776",
+      "lon": "-71.499"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

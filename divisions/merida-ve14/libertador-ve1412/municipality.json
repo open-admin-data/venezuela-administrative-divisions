@@ -1,0 +1,47 @@
+{
+  "id": "VE1412",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Libertador",
+    "en": "Libertador",
+    "slug": "libertador-ve1412"
+  },
+  "code": {
+    "id": "VE1412",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.554",
+    "lon": "-71.106"
+  },
+  "metadata": {},
+  "source": {}
+}

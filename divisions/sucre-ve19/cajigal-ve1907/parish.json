@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE190702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Paujil",
+      "en": "El Paujil",
+      "slug": "el-paujil-ve190702"
+    },
+    "code": {
+      "id": "VE190702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1907",
+      "level": 2,
+      "name": {
+        "local": "Cajigal",
+        "en": "Cajigal",
+        "slug": "cajigal-ve1907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1907",
+        "level": 2,
+        "name": {
+          "local": "Cajigal",
+          "en": "Cajigal",
+          "slug": "cajigal-ve1907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.612",
+      "lon": "-62.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve190703"
+    },
+    "code": {
+      "id": "VE190703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1907",
+      "level": 2,
+      "name": {
+        "local": "Cajigal",
+        "en": "Cajigal",
+        "slug": "cajigal-ve1907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1907",
+        "level": 2,
+        "name": {
+          "local": "Cajigal",
+          "en": "Cajigal",
+          "slug": "cajigal-ve1907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.611",
+      "lon": "-62.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Yaguaraparo",
+      "en": "Yaguaraparo",
+      "slug": "yaguaraparo-ve190701"
+    },
+    "code": {
+      "id": "VE190701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1907",
+      "level": 2,
+      "name": {
+        "local": "Cajigal",
+        "en": "Cajigal",
+        "slug": "cajigal-ve1907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1907",
+        "level": 2,
+        "name": {
+          "local": "Cajigal",
+          "en": "Cajigal",
+          "slug": "cajigal-ve1907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.593",
+      "lon": "-62.811"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

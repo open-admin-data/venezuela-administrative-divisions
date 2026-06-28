@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE160902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aparicio",
+      "en": "Aparicio",
+      "slug": "aparicio-ve160902"
+    },
+    "code": {
+      "id": "VE160902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.017",
+      "lon": "-63.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Piar",
+      "en": "Capital Piar",
+      "slug": "capital-piar-ve160901"
+    },
+    "code": {
+      "id": "VE160901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.026",
+      "lon": "-63.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chaguaramal",
+      "en": "Chaguaramal",
+      "slug": "chaguaramal-ve160903"
+    },
+    "code": {
+      "id": "VE160903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.881",
+      "lon": "-63.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Pinto",
+      "en": "El Pinto",
+      "slug": "el-pinto-ve160904"
+    },
+    "code": {
+      "id": "VE160904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.961",
+      "lon": "-63.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160905",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guanaguana",
+      "en": "Guanaguana",
+      "slug": "guanaguana-ve160905"
+    },
+    "code": {
+      "id": "VE160905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.076",
+      "lon": "-63.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160906",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Toscana",
+      "en": "La Toscana",
+      "slug": "la-toscana-ve160906"
+    },
+    "code": {
+      "id": "VE160906",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.859",
+      "lon": "-63.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160907",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Taguaya",
+      "en": "Taguaya",
+      "slug": "taguaya-ve160907"
+    },
+    "code": {
+      "id": "VE160907",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1609",
+      "level": 2,
+      "name": {
+        "local": "Piar",
+        "en": "Piar",
+        "slug": "piar-ve1609"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1609",
+        "level": 2,
+        "name": {
+          "local": "Piar",
+          "en": "Piar",
+          "slug": "piar-ve1609"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.936",
+      "lon": "-63.472"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

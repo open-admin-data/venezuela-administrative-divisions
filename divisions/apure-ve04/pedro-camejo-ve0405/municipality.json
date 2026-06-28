@@ -1,0 +1,47 @@
+{
+  "id": "VE0405",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pedro Camejo",
+    "en": "Pedro Camejo",
+    "slug": "pedro-camejo-ve0405"
+  },
+  "code": {
+    "id": "VE0405",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE04",
+    "level": 1,
+    "name": {
+      "local": "Apure",
+      "en": "Apure",
+      "slug": "apure-ve04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "6.902",
+    "lon": "-67.546"
+  },
+  "metadata": {},
+  "source": {}
+}

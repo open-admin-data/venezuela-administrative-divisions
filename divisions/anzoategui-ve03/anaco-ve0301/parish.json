@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Anaco",
+      "en": "Anaco",
+      "slug": "anaco-ve030101"
+    },
+    "code": {
+      "id": "VE030101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0301",
+      "level": 2,
+      "name": {
+        "local": "Anaco",
+        "en": "Anaco",
+        "slug": "anaco-ve0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0301",
+        "level": 2,
+        "name": {
+          "local": "Anaco",
+          "en": "Anaco",
+          "slug": "anaco-ve0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.469",
+      "lon": "-64.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Joaquín",
+      "en": "San Joaquin",
+      "slug": "san-joaquin-ve030102"
+    },
+    "code": {
+      "id": "VE030102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0301",
+      "level": 2,
+      "name": {
+        "local": "Anaco",
+        "en": "Anaco",
+        "slug": "anaco-ve0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0301",
+        "level": 2,
+        "name": {
+          "local": "Anaco",
+          "en": "Anaco",
+          "slug": "anaco-ve0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.302",
+      "lon": "-64.492"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE150601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carrizal",
+      "en": "Carrizal",
+      "slug": "carrizal-ve150601"
+    },
+    "code": {
+      "id": "VE150601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1506",
+      "level": 2,
+      "name": {
+        "local": "Carrizal",
+        "en": "Carrizal",
+        "slug": "carrizal-ve1506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1506",
+        "level": 2,
+        "name": {
+          "local": "Carrizal",
+          "en": "Carrizal",
+          "slug": "carrizal-ve1506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.351",
+      "lon": "-66.984"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

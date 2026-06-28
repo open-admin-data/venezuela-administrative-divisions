@@ -1,0 +1,102 @@
+# Distrito Capital — Venezuela Administrative Divisions
+
+> 1 municipalitys, 22 parishs
+> Code: VE01
+> Coordinates: 10.473, -66.969
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Libertador
+
+Code: VE0101, Coordinates: 10.473, -66.969
+Parishs: 22
+
+#### 23 de Enero
+
+Code: VE010122, Coordinates: 10.507, -66.931
+
+#### Altagracia
+
+Code: VE010101, Coordinates: 10.532, -66.913
+
+#### Antimano
+
+Code: VE010102, Coordinates: 10.468, -66.991
+
+#### Candelaria
+
+Code: VE010103, Coordinates: 10.507, -66.906
+
+#### Caricuao
+
+Code: VE010104, Coordinates: 10.425, -66.981
+
+#### Catedral
+
+Code: VE010105, Coordinates: 10.506, -66.917
+
+#### Coche
+
+Code: VE010106, Coordinates: 10.434, -66.937
+
+#### El Junquito
+
+Code: VE010107, Coordinates: 10.495, -67.023
+
+#### El Paraíso (El Paraiso)
+
+Code: VE010108, Coordinates: 10.485, -66.946
+
+#### El Recreo
+
+Code: VE010109, Coordinates: 10.516, -66.877
+
+#### El Valle
+
+Code: VE010110, Coordinates: 10.443, -66.91
+
+#### La Pastora
+
+Code: VE010111, Coordinates: 10.532, -66.925
+
+#### La Vega
+
+Code: VE010112, Coordinates: 10.463, -66.947
+
+#### Macarao
+
+Code: VE010113, Coordinates: 10.423, -67.082
+
+#### San Agustín (San Agustin)
+
+Code: VE010114, Coordinates: 10.496, -66.905
+
+#### San Bernandino
+
+Code: VE010115, Coordinates: 10.532, -66.899
+
+#### San José (San Jose)
+
+Code: VE010116, Coordinates: 10.532, -66.909
+
+#### San Juan
+
+Code: VE010117, Coordinates: 10.497, -66.932
+
+#### San Pedro
+
+Code: VE010118, Coordinates: 10.481, -66.893
+
+#### Santa Rosalía (Santa Rosalia)
+
+Code: VE010119, Coordinates: 10.483, -66.917
+
+#### Santa Teresa
+
+Code: VE010120, Coordinates: 10.497, -66.917
+
+#### Sucre
+
+Code: VE010121, Coordinates: 10.528, -66.966
+

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE180601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Monseñor José Vicente de Unda",
+      "en": "Capital Monsenor Jose Vicente de Unda",
+      "slug": "capital-monsenor-jose-vicente-de-unda-ve180601"
+    },
+    "code": {
+      "id": "VE180601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1806",
+      "level": 2,
+      "name": {
+        "local": "Monseñor José Vicente de Und",
+        "en": "Monsenor Jose Vicente de Und",
+        "slug": "monsenor-jose-vicente-de-und-ve1806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1806",
+        "level": 2,
+        "name": {
+          "local": "Monseñor José Vicente de Und",
+          "en": "Monsenor Jose Vicente de Und",
+          "slug": "monsenor-jose-vicente-de-und-ve1806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.462",
+      "lon": "-69.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Peña Blanca",
+      "en": "Pena Blanca",
+      "slug": "pena-blanca-ve180602"
+    },
+    "code": {
+      "id": "VE180602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1806",
+      "level": 2,
+      "name": {
+        "local": "Monseñor José Vicente de Und",
+        "en": "Monsenor Jose Vicente de Und",
+        "slug": "monsenor-jose-vicente-de-und-ve1806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1806",
+        "level": 2,
+        "name": {
+          "local": "Monseñor José Vicente de Und",
+          "en": "Monsenor Jose Vicente de Und",
+          "slug": "monsenor-jose-vicente-de-und-ve1806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.516",
+      "lon": "-69.921"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

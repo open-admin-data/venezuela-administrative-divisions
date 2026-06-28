@@ -1,0 +1,47 @@
+{
+  "id": "VE1002",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Casacoima",
+    "en": "Casacoima",
+    "slug": "casacoima-ve1002"
+  },
+  "code": {
+    "id": "VE1002",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE10",
+    "level": 1,
+    "name": {
+      "local": "Delta Amacuro",
+      "en": "Delta Amacuro",
+      "slug": "delta-amacuro-ve10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE10",
+      "level": 1,
+      "name": {
+        "local": "Delta Amacuro",
+        "en": "Delta Amacuro",
+        "slug": "delta-amacuro-ve10"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.499",
+    "lon": "-62.091"
+  },
+  "metadata": {},
+  "source": {}
+}

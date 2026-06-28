@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE190401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Pilar",
+      "en": "El Pilar",
+      "slug": "el-pilar-ve190401"
+    },
+    "code": {
+      "id": "VE190401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1904",
+      "level": 2,
+      "name": {
+        "local": "Benítez",
+        "en": "Benitez",
+        "slug": "benitez-ve1904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1904",
+        "level": 2,
+        "name": {
+          "local": "Benítez",
+          "en": "Benitez",
+          "slug": "benitez-ve1904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.401",
+      "lon": "-63.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Rincón",
+      "en": "El Rincon",
+      "slug": "el-rincon-ve190402"
+    },
+    "code": {
+      "id": "VE190402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1904",
+      "level": 2,
+      "name": {
+        "local": "Benítez",
+        "en": "Benitez",
+        "slug": "benitez-ve1904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1904",
+        "level": 2,
+        "name": {
+          "local": "Benítez",
+          "en": "Benitez",
+          "slug": "benitez-ve1904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.576",
+      "lon": "-63.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "General Francisco Antonio Vásquez",
+      "en": "General  Francisco Antonio Vasquez",
+      "slug": "general-francisco-antonio-vasquez-ve190403"
+    },
+    "code": {
+      "id": "VE190403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1904",
+      "level": 2,
+      "name": {
+        "local": "Benítez",
+        "en": "Benitez",
+        "slug": "benitez-ve1904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1904",
+        "level": 2,
+        "name": {
+          "local": "Benítez",
+          "en": "Benitez",
+          "slug": "benitez-ve1904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.572",
+      "lon": "-63.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guaraunos",
+      "en": "Guaraunos",
+      "slug": "guaraunos-ve190404"
+    },
+    "code": {
+      "id": "VE190404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1904",
+      "level": 2,
+      "name": {
+        "local": "Benítez",
+        "en": "Benitez",
+        "slug": "benitez-ve1904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1904",
+        "level": 2,
+        "name": {
+          "local": "Benítez",
+          "en": "Benitez",
+          "slug": "benitez-ve1904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.508",
+      "lon": "-63.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tunapuicito",
+      "en": "Tunapuicito",
+      "slug": "tunapuicito-ve190405"
+    },
+    "code": {
+      "id": "VE190405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1904",
+      "level": 2,
+      "name": {
+        "local": "Benítez",
+        "en": "Benitez",
+        "slug": "benitez-ve1904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1904",
+        "level": 2,
+        "name": {
+          "local": "Benítez",
+          "en": "Benitez",
+          "slug": "benitez-ve1904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.6",
+      "lon": "-63.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Unión",
+      "en": "Union",
+      "slug": "union-ve190406"
+    },
+    "code": {
+      "id": "VE190406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1904",
+      "level": 2,
+      "name": {
+        "local": "Benítez",
+        "en": "Benitez",
+        "slug": "benitez-ve1904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1904",
+        "level": 2,
+        "name": {
+          "local": "Benítez",
+          "en": "Benitez",
+          "slug": "benitez-ve1904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.284",
+      "lon": "-62.853"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

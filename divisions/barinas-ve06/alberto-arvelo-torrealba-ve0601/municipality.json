@@ -1,0 +1,47 @@
+{
+  "id": "VE0601",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Alberto Arvelo Torrealba",
+    "en": "Alberto Arvelo Torrealba",
+    "slug": "alberto-arvelo-torrealba-ve0601"
+  },
+  "code": {
+    "id": "VE0601",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE06",
+    "level": 1,
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE06",
+      "level": 1,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve06"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.834",
+    "lon": "-70.044"
+  },
+  "metadata": {},
+  "source": {}
+}

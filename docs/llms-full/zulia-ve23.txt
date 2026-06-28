@@ -1,0 +1,550 @@
+# Zulia — Venezuela Administrative Divisions
+
+> 21 municipalitys, 109 parishs
+> Code: VE23
+> Coordinates: 10.103, -72.44
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Almirante Padilla
+
+Code: VE2301, Coordinates: 11.055, -71.76
+Parishs: 2
+
+#### Isla de Toas
+
+Code: VE230101, Coordinates: 10.958, -71.655
+
+#### Monagas
+
+Code: VE230102, Coordinates: 11.055, -71.76
+
+### Baralt
+
+Code: VE2302, Coordinates: 9.969, -70.912
+Parishs: 6
+
+#### General Urdaneta
+
+Code: VE230202, Coordinates: 9.674, -70.972
+
+#### Libertador
+
+Code: VE230203, Coordinates: 9.759, -70.848
+
+#### Manuel Guanipa Matos
+
+Code: VE230204, Coordinates: 10.139, -70.847
+
+#### Marcelino Briceño (Marcelino Briceno)
+
+Code: VE230205, Coordinates: 9.651, -70.853
+
+#### Pueblo Nuevo
+
+Code: VE230206, Coordinates: 9.872, -70.85
+
+#### San Timoteo
+
+Code: VE230201, Coordinates: 9.825, -71.043
+
+### Cabimas
+
+Code: VE2303, Coordinates: 10.4, -71.217
+Parishs: 9
+
+#### Ambrosio
+
+Code: VE230301, Coordinates: 10.41, -71.461
+
+#### Arístides Calvani (Aristides Calvani)
+
+Code: VE230308, Coordinates: 10.418, -71.124
+
+#### Carmen Herrera
+
+Code: VE230302, Coordinates: 10.392, -71.457
+
+#### Germán Ríos Linares (German Rios Linares)
+
+Code: VE230303, Coordinates: 10.427, -71.435
+
+#### Jorge Hernández (Jorge Hernandez)
+
+Code: VE230305, Coordinates: 10.372, -71.391
+
+#### La Rosa
+
+Code: VE230304, Coordinates: 10.374, -71.443
+
+#### Punta Gorda
+
+Code: VE230309, Coordinates: 10.352, -71.357
+
+#### Rómulo Betancourt (Romulo Betancourt)
+
+Code: VE230306, Coordinates: 10.4, -71.395
+
+#### San Benito
+
+Code: VE230307, Coordinates: 10.423, -71.365
+
+### Catatumbo
+
+Code: VE2304, Coordinates: 8.988, -72.235
+Parishs: 2
+
+#### Encontrados
+
+Code: VE230401, Coordinates: 9.213, -72.098
+
+#### Udon Perez
+
+Code: VE230402, Coordinates: 8.604, -72.303
+
+### Colon
+
+Code: VE2305, Coordinates: 8.832, -71.913
+Parishs: 5
+
+#### Moralito
+
+Code: VE230502, Coordinates: 8.768, -71.848
+
+#### San Carlos del Zulia
+
+Code: VE230501, Coordinates: 9.099, -71.934
+
+#### Santa Barbará (Santa Barbara)
+
+Code: VE230503, Coordinates: 9.059, -71.828
+
+#### Santa Cruz del Zulia
+
+Code: VE230504, Coordinates: 8.71, -72.076
+
+#### Urribarri
+
+Code: VE230505, Coordinates: 8.953, -71.727
+
+### Francisco Javier Pulgar
+
+Code: VE2306, Coordinates: 8.888, -71.551
+Parishs: 3
+
+#### Carlos Quevedo
+
+Code: VE230602, Coordinates: 8.874, -71.56
+
+#### Francisco Javier Pulgar
+
+Code: VE230603, Coordinates: 8.762, -71.647
+
+#### Simón Rodríguez (Simon Rodriguez)
+
+Code: VE230601, Coordinates: 8.987, -71.54
+
+### Indígena Bolivariano Guajira (Indigena Bolivariano Guajira)
+
+Code: VE2315, Coordinates: 11.418, -72.028
+Parishs: 4
+
+#### Alta Guajira
+
+Code: VE231502, Coordinates: 11.632, -71.91
+
+#### Elías Sánchez Rubio (Elias Sanchez Rubio)
+
+Code: VE231503, Coordinates: 11.112, -72.198
+
+#### Guajira
+
+Code: VE231504, Coordinates: 11.309, -72.04
+
+#### Sinamaica
+
+Code: VE231501, Coordinates: 11.113, -71.866
+
+### Jesús Enrique Lossada (Jesus Enrique Lossada)
+
+Code: VE2307, Coordinates: 10.563, -72.063
+Parishs: 4
+
+#### José Ramón Yepez (Jose Ramon Yepez)
+
+Code: VE230702, Coordinates: 10.563, -72.18
+
+#### La Concepción (La Concepcion)
+
+Code: VE230701, Coordinates: 10.623, -71.878
+
+#### Mariano Parra León (Mariano Parra Leon)
+
+Code: VE230703, Coordinates: 10.563, -71.896
+
+#### San José (San Jose)
+
+Code: VE230704, Coordinates: 10.697, -71.854
+
+### Jesús María Semprum (Jesus Maria Semprum)
+
+Code: VE2308, Coordinates: 8.996, -72.53
+Parishs: 2
+
+#### Bari
+
+Code: VE230802, Coordinates: 9.298, -72.627
+
+#### Jesús María Semprum (Jesus Maria Semprum)
+
+Code: VE230801, Coordinates: 8.799, -72.566
+
+### La Cañada de Urdaneta (La Canada de Urdaneta)
+
+Code: VE2309, Coordinates: 10.297, -71.959
+Parishs: 5
+
+#### Andrés Bello (Andres Bello)
+
+Code: VE230902, Coordinates: 10.409, -72.097
+
+#### Chiquinquira
+
+Code: VE230903, Coordinates: 10.473, -71.785
+
+#### Concepción (Concepcion)
+
+Code: VE230901, Coordinates: 10.417, -71.822
+
+#### El Carmelo
+
+Code: VE230904, Coordinates: 10.353, -71.904
+
+#### Potreritos
+
+Code: VE230905, Coordinates: 10.22, -71.953
+
+### Lagunillas
+
+Code: VE2310, Coordinates: 10.239, -71.184
+Parishs: 6
+
+#### Alonso de Ojeda
+
+Code: VE231001, Coordinates: 10.201, -71.303
+
+#### Campo Lara
+
+Code: VE231003, Coordinates: 10.158, -71.124
+
+#### El Danto
+
+Code: VE231006, Coordinates: 10.208, -71.238
+
+#### Eleazar López Contreras (Eleazar Lopez Contreras)
+
+Code: VE231004, Coordinates: 10.327, -71.086
+
+#### Libertad
+
+Code: VE231002, Coordinates: 10.233, -71.31
+
+#### Venezuela
+
+Code: VE231005, Coordinates: 10.1, -71.201
+
+### Machiques de Perija
+
+Code: VE2311, Coordinates: 9.822, -72.541
+Parishs: 4
+
+#### Bartolomé de las Casas (Bartolome de las Casas)
+
+Code: VE231102, Coordinates: 9.854, -72.41
+
+#### Libertad
+
+Code: VE231101, Coordinates: 9.89, -72.741
+
+#### Rio Negro
+
+Code: VE231103, Coordinates: 9.527, -72.546
+
+#### San José de Perija (San Jose de Perija)
+
+Code: VE231104, Coordinates: 9.929, -72.322
+
+### Mara
+
+Code: VE2312, Coordinates: 10.932, -72.139
+Parishs: 7
+
+#### La Sierrita
+
+Code: VE231202, Coordinates: 10.804, -71.953
+
+#### Las Parcelas
+
+Code: VE231203, Coordinates: 10.96, -71.887
+
+#### Luis de Vicente
+
+Code: VE231204, Coordinates: 10.985, -72.248
+
+#### Monseñor Marcos Sergio Godoy (Monsenor Marcos Sergio Godoy)
+
+Code: VE231205, Coordinates: 10.845, -72.368
+
+#### Ricaurte
+
+Code: VE231206, Coordinates: 10.805, -71.738
+
+#### San Rafael
+
+Code: VE231201, Coordinates: 10.929, -71.755
+
+#### Tamare
+
+Code: VE231207, Coordinates: 10.862, -71.744
+
+### Maracaibo
+
+Code: VE2313, Coordinates: 10.676, -71.685
+Parishs: 18
+
+#### Antonio Borjas Romero
+
+Code: VE231301, Coordinates: 10.69, -71.717
+
+#### Bolívar (Bolivar)
+
+Code: VE231302, Coordinates: 10.651, -71.611
+
+#### Cacique Mara
+
+Code: VE231303, Coordinates: 10.654, -71.647
+
+#### Caracciolo Parra Perez
+
+Code: VE231304, Coordinates: 10.686, -71.661
+
+#### Cecilio Acosta
+
+Code: VE231305, Coordinates: 10.633, -71.649
+
+#### Chiquinquira
+
+Code: VE231308, Coordinates: 10.665, -71.631
+
+#### Coquivacoa
+
+Code: VE231307, Coordinates: 10.712, -71.61
+
+#### Cristo de Aranza
+
+Code: VE231306, Coordinates: 10.616, -71.621
+
+#### Francisco Eugenio Bustamante
+
+Code: VE231309, Coordinates: 10.632, -71.691
+
+#### Idelfonso Vásquez (Idelfonso Vasquez)
+
+Code: VE231310, Coordinates: 10.725, -71.66
+
+#### Juana de Ávila (Juana de Avila)
+
+Code: VE231311, Coordinates: 10.703, -71.631
+
+#### Luis Hurtado Higuera
+
+Code: VE231312, Coordinates: 10.603, -71.671
+
+#### Manuel Dagnino
+
+Code: VE231313, Coordinates: 10.612, -71.646
+
+#### Olegario Villalobos
+
+Code: VE231314, Coordinates: 10.678, -71.606
+
+#### Raúl Leoni (Raul Leoni)
+
+Code: VE231315, Coordinates: 10.671, -71.668
+
+#### San Isidro
+
+Code: VE231318, Coordinates: 10.659, -71.751
+
+#### Santa Lucia
+
+Code: VE231316, Coordinates: 10.655, -71.599
+
+#### Venancio Pulgar
+
+Code: VE231317, Coordinates: 10.728, -71.736
+
+### Miranda
+
+Code: VE2314, Coordinates: 10.713, -71.312
+Parishs: 6
+
+#### Altagracia
+
+Code: VE231401, Coordinates: 10.722, -71.488
+
+#### Ana María Campos (Ana Maria Campos)
+
+Code: VE231402, Coordinates: 10.708, -71.331
+
+#### Faria
+
+Code: VE231403, Coordinates: 10.837, -71.313
+
+#### José Antonio Chaves (Jose Antonio Chaves)
+
+Code: VE231406, Coordinates: 10.654, -71.501
+
+#### San Antonio
+
+Code: VE231404, Coordinates: 10.569, -71.168
+
+#### San José (San Jose)
+
+Code: VE231405, Coordinates: 10.776, -71.499
+
+### Rosario de Perija
+
+Code: VE2316, Coordinates: 10.231, -72.297
+Parishs: 3
+
+#### Donaldo García (Donaldo Garcia)
+
+Code: VE231602, Coordinates: 9.978, -72.147
+
+#### El Rosario
+
+Code: VE231601, Coordinates: 10.353, -72.509
+
+#### Sixto Zambrano
+
+Code: VE231603, Coordinates: 10.156, -72.299
+
+### San Francisco
+
+Code: VE2317, Coordinates: 10.556, -71.699
+Parishs: 7
+
+#### Domitila Flores
+
+Code: VE231703, Coordinates: 10.546, -71.666
+
+#### El Bajo
+
+Code: VE231702, Coordinates: 10.522, -71.642
+
+#### Francisco Ochoa
+
+Code: VE231704, Coordinates: 10.585, -71.632
+
+#### José Domingo Rus (Jose Domingo Rus)
+
+Code: VE231707, Coordinates: 10.529, -71.685
+
+#### Los Cortijos
+
+Code: VE231705, Coordinates: 10.526, -71.736
+
+#### Marcial Hernández (Marcial Hernandez)
+
+Code: VE231706, Coordinates: 10.566, -71.724
+
+#### San Francisco
+
+Code: VE231701, Coordinates: 10.556, -71.632
+
+### Santa Rita
+
+Code: VE2318, Coordinates: 10.528, -71.382
+Parishs: 4
+
+#### El Mene
+
+Code: VE231802, Coordinates: 10.471, -71.432
+
+#### José Cenovio Urribarri (Jose Cenovio Urribarri)
+
+Code: VE231803, Coordinates: 10.584, -71.474
+
+#### Pedro Lucas Urribarri
+
+Code: VE231804, Coordinates: 10.532, -71.331
+
+#### Santa Rita
+
+Code: VE231801, Coordinates: 10.539, -71.468
+
+### Simón Bolívar
+
+Code: VE2319, Coordinates: 10.299, -71.304
+Parishs: 3
+
+#### Manuel Manrique
+
+Code: VE231901, Coordinates: 10.256, -71.336
+
+#### Rafael María Baralt (Rafael Maria Baralt)
+
+Code: VE231902, Coordinates: 10.294, -71.361
+
+#### Rafael Urdaneta
+
+Code: VE231903, Coordinates: 10.321, -71.261
+
+### Sucre
+
+Code: VE2320, Coordinates: 9.032, -71.285
+Parishs: 6
+
+#### Bobures
+
+Code: VE232001, Coordinates: 9.211, -71.164
+
+#### El Batey
+
+Code: VE232002, Coordinates: 9.182, -71.119
+
+#### Gibraltar
+
+Code: VE232003, Coordinates: 9.268, -71.065
+
+#### Heras
+
+Code: VE232004, Coordinates: 9.052, -71.19
+
+#### Monseñor Arturo Celestino Álvarez (Monsenor Arturo Celestino Alvarez)
+
+Code: VE232005, Coordinates: 9.007, -71.361
+
+#### Rómulo Gallegos (Romulo Gallegos)
+
+Code: VE232006, Coordinates: 9.196, -70.976
+
+### Valmore Rodríguez (Valmore Rodriguez)
+
+Code: VE2321, Coordinates: 10.173, -70.968
+Parishs: 3
+
+#### La Victoria
+
+Code: VE232101, Coordinates: 9.95, -71.074
+
+#### Rafael Urdaneta
+
+Code: VE232102, Coordinates: 10.026, -71.117
+
+#### Raúl Cuenca (Raul Cuenca)
+
+Code: VE232103, Coordinates: 10.24, -70.939
+

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE040102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Apurito",
+      "en": "Apurito",
+      "slug": "apurito-ve040102"
+    },
+    "code": {
+      "id": "VE040102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0401",
+      "level": 2,
+      "name": {
+        "local": "Achaguas",
+        "en": "Achaguas",
+        "slug": "achaguas-ve0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0401",
+        "level": 2,
+        "name": {
+          "local": "Achaguas",
+          "en": "Achaguas",
+          "slug": "achaguas-ve0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.796",
+      "lon": "-68.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Yagual",
+      "en": "El Yagual",
+      "slug": "el-yagual-ve040103"
+    },
+    "code": {
+      "id": "VE040103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0401",
+      "level": 2,
+      "name": {
+        "local": "Achaguas",
+        "en": "Achaguas",
+        "slug": "achaguas-ve0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0401",
+        "level": 2,
+        "name": {
+          "local": "Achaguas",
+          "en": "Achaguas",
+          "slug": "achaguas-ve0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.351",
+      "lon": "-68.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guachara",
+      "en": "Guachara",
+      "slug": "guachara-ve040104"
+    },
+    "code": {
+      "id": "VE040104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0401",
+      "level": 2,
+      "name": {
+        "local": "Achaguas",
+        "en": "Achaguas",
+        "slug": "achaguas-ve0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0401",
+        "level": 2,
+        "name": {
+          "local": "Achaguas",
+          "en": "Achaguas",
+          "slug": "achaguas-ve0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.932",
+      "lon": "-68.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mucuritas",
+      "en": "Mucuritas",
+      "slug": "mucuritas-ve040105"
+    },
+    "code": {
+      "id": "VE040105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0401",
+      "level": 2,
+      "name": {
+        "local": "Achaguas",
+        "en": "Achaguas",
+        "slug": "achaguas-ve0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0401",
+        "level": 2,
+        "name": {
+          "local": "Achaguas",
+          "en": "Achaguas",
+          "slug": "achaguas-ve0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "-68.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Queseras del Medio",
+      "en": "Queseras del Medio",
+      "slug": "queseras-del-medio-ve040106"
+    },
+    "code": {
+      "id": "VE040106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0401",
+      "level": 2,
+      "name": {
+        "local": "Achaguas",
+        "en": "Achaguas",
+        "slug": "achaguas-ve0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0401",
+        "level": 2,
+        "name": {
+          "local": "Achaguas",
+          "en": "Achaguas",
+          "slug": "achaguas-ve0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.656",
+      "lon": "-67.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Achaguas",
+      "en": "Urbana Achaguas",
+      "slug": "urbana-achaguas-ve040101"
+    },
+    "code": {
+      "id": "VE040101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0401",
+      "level": 2,
+      "name": {
+        "local": "Achaguas",
+        "en": "Achaguas",
+        "slug": "achaguas-ve0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0401",
+        "level": 2,
+        "name": {
+          "local": "Achaguas",
+          "en": "Achaguas",
+          "slug": "achaguas-ve0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.658",
+      "lon": "-68.301"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

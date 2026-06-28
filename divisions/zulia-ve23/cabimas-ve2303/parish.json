@@ -1,0 +1,488 @@
+[
+  {
+    "id": "VE230301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ambrosio",
+      "en": "Ambrosio",
+      "slug": "ambrosio-ve230301"
+    },
+    "code": {
+      "id": "VE230301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.41",
+      "lon": "-71.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230308",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arístides Calvani",
+      "en": "Aristides Calvani",
+      "slug": "aristides-calvani-ve230308"
+    },
+    "code": {
+      "id": "VE230308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.418",
+      "lon": "-71.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carmen Herrera",
+      "en": "Carmen Herrera",
+      "slug": "carmen-herrera-ve230302"
+    },
+    "code": {
+      "id": "VE230302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.392",
+      "lon": "-71.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Germán Ríos Linares",
+      "en": "German Rios Linares",
+      "slug": "german-rios-linares-ve230303"
+    },
+    "code": {
+      "id": "VE230303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.427",
+      "lon": "-71.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jorge Hernández",
+      "en": "Jorge Hernandez",
+      "slug": "jorge-hernandez-ve230305"
+    },
+    "code": {
+      "id": "VE230305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.372",
+      "lon": "-71.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Rosa",
+      "en": "La Rosa",
+      "slug": "la-rosa-ve230304"
+    },
+    "code": {
+      "id": "VE230304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.374",
+      "lon": "-71.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230309",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Punta Gorda",
+      "en": "Punta Gorda",
+      "slug": "punta-gorda-ve230309"
+    },
+    "code": {
+      "id": "VE230309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.352",
+      "lon": "-71.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230306",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rómulo Betancourt",
+      "en": "Romulo Betancourt",
+      "slug": "romulo-betancourt-ve230306"
+    },
+    "code": {
+      "id": "VE230306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.4",
+      "lon": "-71.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230307",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Benito",
+      "en": "San Benito",
+      "slug": "san-benito-ve230307"
+    },
+    "code": {
+      "id": "VE230307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2303",
+      "level": 2,
+      "name": {
+        "local": "Cabimas",
+        "en": "Cabimas",
+        "slug": "cabimas-ve2303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2303",
+        "level": 2,
+        "name": {
+          "local": "Cabimas",
+          "en": "Cabimas",
+          "slug": "cabimas-ve2303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.423",
+      "lon": "-71.365"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE050701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve050701"
+    },
+    "code": {
+      "id": "VE050701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0507",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0507",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.184",
+      "lon": "-67.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana San Martin de Porres",
+      "en": "No Urbana San Martin de Porres",
+      "slug": "no-urbana-san-martin-de-porres-ve050702"
+    },
+    "code": {
+      "id": "VE050702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0507",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0507"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0507",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0507"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.167",
+      "lon": "-67.593"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

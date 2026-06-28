@@ -1,0 +1,47 @@
+{
+  "id": "VE1814",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Turen",
+    "en": "Turen",
+    "slug": "turen-ve1814"
+  },
+  "code": {
+    "id": "VE1814",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE18",
+    "level": 1,
+    "name": {
+      "local": "Portuguesa",
+      "en": "Portuguesa",
+      "slug": "portuguesa-ve18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.222",
+    "lon": "-68.882"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE020301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Fernando Giron Tovar",
+      "en": "Fernando Giron Tovar",
+      "slug": "fernando-giron-tovar-ve020301"
+    },
+    "code": {
+      "id": "VE020301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0203",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atures",
+        "en": "Autonomo Atures",
+        "slug": "autonomo-atures-ve0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0203",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atures",
+          "en": "Autonomo Atures",
+          "slug": "autonomo-atures-ve0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.646",
+      "lon": "-67.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Luis Alberto Gómez",
+      "en": "Luis Alberto Gomez",
+      "slug": "luis-alberto-gomez-ve020302"
+    },
+    "code": {
+      "id": "VE020302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0203",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atures",
+        "en": "Autonomo Atures",
+        "slug": "autonomo-atures-ve0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0203",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atures",
+          "en": "Autonomo Atures",
+          "slug": "autonomo-atures-ve0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.663",
+      "lon": "-67.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Parhueña",
+      "en": "Parhuena",
+      "slug": "parhuena-ve020303"
+    },
+    "code": {
+      "id": "VE020303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0203",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atures",
+        "en": "Autonomo Atures",
+        "slug": "autonomo-atures-ve0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0203",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atures",
+          "en": "Autonomo Atures",
+          "slug": "autonomo-atures-ve0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.941",
+      "lon": "-67.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Platanillal",
+      "en": "Platanillal",
+      "slug": "platanillal-ve020304"
+    },
+    "code": {
+      "id": "VE020304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0203",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atures",
+        "en": "Autonomo Atures",
+        "slug": "autonomo-atures-ve0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0203",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atures",
+          "en": "Autonomo Atures",
+          "slug": "autonomo-atures-ve0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.389",
+      "lon": "-67.62"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

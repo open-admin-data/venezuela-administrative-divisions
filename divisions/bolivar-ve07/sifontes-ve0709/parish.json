@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE070902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Dalla Costa",
+      "en": "Dalla Costa",
+      "slug": "dalla-costa-ve070902"
+    },
+    "code": {
+      "id": "VE070902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0709",
+      "level": 2,
+      "name": {
+        "local": "Sifontes",
+        "en": "Sifontes",
+        "slug": "sifontes-ve0709"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0709",
+        "level": 2,
+        "name": {
+          "local": "Sifontes",
+          "en": "Sifontes",
+          "slug": "sifontes-ve0709"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.678",
+      "lon": "-61.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Isidro",
+      "en": "San Isidro",
+      "slug": "san-isidro-ve070903"
+    },
+    "code": {
+      "id": "VE070903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0709",
+      "level": 2,
+      "name": {
+        "local": "Sifontes",
+        "en": "Sifontes",
+        "slug": "sifontes-ve0709"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0709",
+        "level": 2,
+        "name": {
+          "local": "Sifontes",
+          "en": "Sifontes",
+          "slug": "sifontes-ve0709"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.192",
+      "lon": "-61.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Sifontes",
+      "en": "Seccion Capital Sifontes",
+      "slug": "seccion-capital-sifontes-ve070901"
+    },
+    "code": {
+      "id": "VE070901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0709",
+      "level": 2,
+      "name": {
+        "local": "Sifontes",
+        "en": "Sifontes",
+        "slug": "sifontes-ve0709"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0709",
+        "level": 2,
+        "name": {
+          "local": "Sifontes",
+          "en": "Sifontes",
+          "slug": "sifontes-ve0709"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.366",
+      "lon": "-61.138"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

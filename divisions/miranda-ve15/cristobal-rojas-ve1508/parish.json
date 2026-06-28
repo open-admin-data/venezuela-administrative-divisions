@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE150801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Charallave",
+      "en": "Charallave",
+      "slug": "charallave-ve150801"
+    },
+    "code": {
+      "id": "VE150801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1508",
+      "level": 2,
+      "name": {
+        "local": "Cristóbal Rojas",
+        "en": "Cristobal Rojas",
+        "slug": "cristobal-rojas-ve1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1508",
+        "level": 2,
+        "name": {
+          "local": "Cristóbal Rojas",
+          "en": "Cristobal Rojas",
+          "slug": "cristobal-rojas-ve1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "-66.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Brisas",
+      "en": "Las Brisas",
+      "slug": "las-brisas-ve150802"
+    },
+    "code": {
+      "id": "VE150802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1508",
+      "level": 2,
+      "name": {
+        "local": "Cristóbal Rojas",
+        "en": "Cristobal Rojas",
+        "slug": "cristobal-rojas-ve1508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1508",
+        "level": 2,
+        "name": {
+          "local": "Cristóbal Rojas",
+          "en": "Cristobal Rojas",
+          "slug": "cristobal-rojas-ve1508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.295",
+      "lon": "-66.833"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

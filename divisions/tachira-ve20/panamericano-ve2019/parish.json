@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE201902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Palmita",
+      "en": "La Palmita",
+      "slug": "la-palmita-ve201902"
+    },
+    "code": {
+      "id": "VE201902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2019",
+      "level": 2,
+      "name": {
+        "local": "Panamericano",
+        "en": "Panamericano",
+        "slug": "panamericano-ve2019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2019",
+        "level": 2,
+        "name": {
+          "local": "Panamericano",
+          "en": "Panamericano",
+          "slug": "panamericano-ve2019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.429",
+      "lon": "-72.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Panamericano",
+      "en": "Panamericano",
+      "slug": "panamericano-ve201901"
+    },
+    "code": {
+      "id": "VE201901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2019",
+      "level": 2,
+      "name": {
+        "local": "Panamericano",
+        "en": "Panamericano",
+        "slug": "panamericano-ve2019"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2019",
+        "level": 2,
+        "name": {
+          "local": "Panamericano",
+          "en": "Panamericano",
+          "slug": "panamericano-ve2019"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.36",
+      "lon": "-72.099"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

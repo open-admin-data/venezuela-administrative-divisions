@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE170101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Antolín del Campo",
+      "en": "Capital Antolin del Campo",
+      "slug": "capital-antolin-del-campo-ve170101"
+    },
+    "code": {
+      "id": "VE170101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1701",
+      "level": 2,
+      "name": {
+        "local": "Antolín del Campo",
+        "en": "Antolin del Campo",
+        "slug": "antolin-del-campo-ve1701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1701",
+        "level": 2,
+        "name": {
+          "local": "Antolín del Campo",
+          "en": "Antolin del Campo",
+          "slug": "antolin-del-campo-ve1701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "-63.864"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

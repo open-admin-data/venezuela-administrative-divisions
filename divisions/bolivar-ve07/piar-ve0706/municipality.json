@@ -1,0 +1,47 @@
+{
+  "id": "VE0706",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Piar",
+    "en": "Piar",
+    "slug": "piar-ve0706"
+  },
+  "code": {
+    "id": "VE0706",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE07",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.305",
+    "lon": "-62.536"
+  },
+  "metadata": {},
+  "source": {}
+}

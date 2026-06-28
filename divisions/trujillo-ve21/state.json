@@ -1,0 +1,34 @@
+{
+  "id": "VE21",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Trujillo",
+    "en": "Trujillo",
+    "slug": "trujillo-ve21"
+  },
+  "code": {
+    "id": "VE21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 20,
+    "parish": 93
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.496",
+    "lon": "-70.581"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/trujillo-ve21/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

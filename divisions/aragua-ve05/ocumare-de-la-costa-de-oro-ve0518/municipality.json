@@ -1,0 +1,47 @@
+{
+  "id": "VE0518",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ocumare de la Costa de Oro",
+    "en": "Ocumare de la Costa de Oro",
+    "slug": "ocumare-de-la-costa-de-oro-ve0518"
+  },
+  "code": {
+    "id": "VE0518",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.416",
+    "lon": "-67.756"
+  },
+  "metadata": {},
+  "source": {}
+}

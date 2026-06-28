@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE211302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Flor de Patria",
+      "en": "Flor de Patria",
+      "slug": "flor-de-patria-ve211302"
+    },
+    "code": {
+      "id": "VE211302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2113",
+      "level": 2,
+      "name": {
+        "local": "Pampan",
+        "en": "Pampan",
+        "slug": "pampan-ve2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2113",
+        "level": 2,
+        "name": {
+          "local": "Pampan",
+          "en": "Pampan",
+          "slug": "pampan-ve2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.53",
+      "lon": "-70.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Paz",
+      "en": "La Paz",
+      "slug": "la-paz-ve211303"
+    },
+    "code": {
+      "id": "VE211303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2113",
+      "level": 2,
+      "name": {
+        "local": "Pampan",
+        "en": "Pampan",
+        "slug": "pampan-ve2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2113",
+        "level": 2,
+        "name": {
+          "local": "Pampan",
+          "en": "Pampan",
+          "slug": "pampan-ve2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.544",
+      "lon": "-70.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pampan",
+      "en": "Pampan",
+      "slug": "pampan-ve211301"
+    },
+    "code": {
+      "id": "VE211301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2113",
+      "level": 2,
+      "name": {
+        "local": "Pampan",
+        "en": "Pampan",
+        "slug": "pampan-ve2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2113",
+        "level": 2,
+        "name": {
+          "local": "Pampan",
+          "en": "Pampan",
+          "slug": "pampan-ve2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.52",
+      "lon": "-70.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-ve211304"
+    },
+    "code": {
+      "id": "VE211304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2113",
+      "level": 2,
+      "name": {
+        "local": "Pampan",
+        "en": "Pampan",
+        "slug": "pampan-ve2113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2113",
+        "level": 2,
+        "name": {
+          "local": "Pampan",
+          "en": "Pampan",
+          "slug": "pampan-ve2113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.486",
+      "lon": "-70.356"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

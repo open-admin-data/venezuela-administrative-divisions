@@ -1,0 +1,190 @@
+[
+  {
+    "id": "VE1001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Antonio Díaz",
+      "en": "Antonio Diaz",
+      "slug": "antonio-diaz-ve1001"
+    },
+    "code": {
+      "id": "VE1001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE10",
+      "level": 1,
+      "name": {
+        "local": "Delta Amacuro",
+        "en": "Delta Amacuro",
+        "slug": "delta-amacuro-ve10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.619",
+      "lon": "-61.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1002",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Casacoima",
+      "en": "Casacoima",
+      "slug": "casacoima-ve1002"
+    },
+    "code": {
+      "id": "VE1002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE10",
+      "level": 1,
+      "name": {
+        "local": "Delta Amacuro",
+        "en": "Delta Amacuro",
+        "slug": "delta-amacuro-ve10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.499",
+      "lon": "-62.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1003",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pedernales",
+      "en": "Pedernales",
+      "slug": "pedernales-ve1003"
+    },
+    "code": {
+      "id": "VE1003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE10",
+      "level": 1,
+      "name": {
+        "local": "Delta Amacuro",
+        "en": "Delta Amacuro",
+        "slug": "delta-amacuro-ve10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.704",
+      "lon": "-62.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1004",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tucupita",
+      "en": "Tucupita",
+      "slug": "tucupita-ve1004"
+    },
+    "code": {
+      "id": "VE1004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE10",
+      "level": 1,
+      "name": {
+        "local": "Delta Amacuro",
+        "en": "Delta Amacuro",
+        "slug": "delta-amacuro-ve10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.246",
+      "lon": "-61.714"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

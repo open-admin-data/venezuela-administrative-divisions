@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE202602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Eleazar López Contreras",
+      "en": "Eleazar Lopez Contreras",
+      "slug": "eleazar-lopez-contreras-ve202602"
+    },
+    "code": {
+      "id": "VE202602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2026",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2026",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.876",
+      "lon": "-72.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-ve202603"
+    },
+    "code": {
+      "id": "VE202603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2026",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2026",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.809",
+      "lon": "-71.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve202601"
+    },
+    "code": {
+      "id": "VE202601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2026",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2026"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2026",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2026"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.914",
+      "lon": "-72.017"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

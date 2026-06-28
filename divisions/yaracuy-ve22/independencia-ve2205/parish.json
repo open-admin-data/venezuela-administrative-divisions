@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE220501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve220501"
+    },
+    "code": {
+      "id": "VE220501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2205",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve2205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2205",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve2205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.312",
+      "lon": "-68.732"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

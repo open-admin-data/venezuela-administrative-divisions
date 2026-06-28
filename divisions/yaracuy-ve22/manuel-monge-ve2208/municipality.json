@@ -1,0 +1,47 @@
+{
+  "id": "VE2208",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Manuel Monge",
+    "en": "Manuel Monge",
+    "slug": "manuel-monge-ve2208"
+  },
+  "code": {
+    "id": "VE2208",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE22",
+    "level": 1,
+    "name": {
+      "local": "Yaracuy",
+      "en": "Yaracuy",
+      "slug": "yaracuy-ve22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE22",
+      "level": 1,
+      "name": {
+        "local": "Yaracuy",
+        "en": "Yaracuy",
+        "slug": "yaracuy-ve22"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.613",
+    "lon": "-68.747"
+  },
+  "metadata": {},
+  "source": {}
+}

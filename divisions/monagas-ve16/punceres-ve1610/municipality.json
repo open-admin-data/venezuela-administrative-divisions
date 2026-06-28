@@ -1,0 +1,47 @@
+{
+  "id": "VE1610",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Punceres",
+    "en": "Punceres",
+    "slug": "punceres-ve1610"
+  },
+  "code": {
+    "id": "VE1610",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE16",
+    "level": 1,
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.003",
+    "lon": "-63.133"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE230502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Moralito",
+      "en": "Moralito",
+      "slug": "moralito-ve230502"
+    },
+    "code": {
+      "id": "VE230502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2305",
+      "level": 2,
+      "name": {
+        "local": "Colon",
+        "en": "Colon",
+        "slug": "colon-ve2305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2305",
+        "level": 2,
+        "name": {
+          "local": "Colon",
+          "en": "Colon",
+          "slug": "colon-ve2305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.768",
+      "lon": "-71.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Carlos del Zulia",
+      "en": "San Carlos del Zulia",
+      "slug": "san-carlos-del-zulia-ve230501"
+    },
+    "code": {
+      "id": "VE230501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2305",
+      "level": 2,
+      "name": {
+        "local": "Colon",
+        "en": "Colon",
+        "slug": "colon-ve2305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2305",
+        "level": 2,
+        "name": {
+          "local": "Colon",
+          "en": "Colon",
+          "slug": "colon-ve2305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.099",
+      "lon": "-71.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Barbará",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ve230503"
+    },
+    "code": {
+      "id": "VE230503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2305",
+      "level": 2,
+      "name": {
+        "local": "Colon",
+        "en": "Colon",
+        "slug": "colon-ve2305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2305",
+        "level": 2,
+        "name": {
+          "local": "Colon",
+          "en": "Colon",
+          "slug": "colon-ve2305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.059",
+      "lon": "-71.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz del Zulia",
+      "en": "Santa Cruz del Zulia",
+      "slug": "santa-cruz-del-zulia-ve230504"
+    },
+    "code": {
+      "id": "VE230504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2305",
+      "level": 2,
+      "name": {
+        "local": "Colon",
+        "en": "Colon",
+        "slug": "colon-ve2305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2305",
+        "level": 2,
+        "name": {
+          "local": "Colon",
+          "en": "Colon",
+          "slug": "colon-ve2305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.71",
+      "lon": "-72.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urribarri",
+      "en": "Urribarri",
+      "slug": "urribarri-ve230505"
+    },
+    "code": {
+      "id": "VE230505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2305",
+      "level": 2,
+      "name": {
+        "local": "Colon",
+        "en": "Colon",
+        "slug": "colon-ve2305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2305",
+        "level": 2,
+        "name": {
+          "local": "Colon",
+          "en": "Colon",
+          "slug": "colon-ve2305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.953",
+      "lon": "-71.727"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

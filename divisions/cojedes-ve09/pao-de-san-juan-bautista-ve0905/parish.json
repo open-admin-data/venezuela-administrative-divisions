@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE090501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Pao",
+      "en": "El Pao",
+      "slug": "el-pao-ve090501"
+    },
+    "code": {
+      "id": "VE090501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0905",
+      "level": 2,
+      "name": {
+        "local": "Pao de San Juan Bautista",
+        "en": "Pao de San Juan Bautista",
+        "slug": "pao-de-san-juan-bautista-ve0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0905",
+        "level": 2,
+        "name": {
+          "local": "Pao de San Juan Bautista",
+          "en": "Pao de San Juan Bautista",
+          "slug": "pao-de-san-juan-bautista-ve0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.258",
+      "lon": "-68.118"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

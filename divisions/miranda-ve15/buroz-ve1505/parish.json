@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE150501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mamporal",
+      "en": "Mamporal",
+      "slug": "mamporal-ve150501"
+    },
+    "code": {
+      "id": "VE150501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1505",
+      "level": 2,
+      "name": {
+        "local": "Buroz",
+        "en": "Buroz",
+        "slug": "buroz-ve1505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1505",
+        "level": 2,
+        "name": {
+          "local": "Buroz",
+          "en": "Buroz",
+          "slug": "buroz-ve1505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.325",
+      "lon": "-66.129"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

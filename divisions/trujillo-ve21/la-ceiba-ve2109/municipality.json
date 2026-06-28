@@ -1,0 +1,47 @@
+{
+  "id": "VE2109",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "La Ceiba",
+    "en": "La Ceiba",
+    "slug": "la-ceiba-ve2109"
+  },
+  "code": {
+    "id": "VE2109",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.475",
+    "lon": "-70.988"
+  },
+  "metadata": {},
+  "source": {}
+}

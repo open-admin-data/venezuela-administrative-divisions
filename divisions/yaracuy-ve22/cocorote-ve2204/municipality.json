@@ -1,0 +1,47 @@
+{
+  "id": "VE2204",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cocorote",
+    "en": "Cocorote",
+    "slug": "cocorote-ve2204"
+  },
+  "code": {
+    "id": "VE2204",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE22",
+    "level": 1,
+    "name": {
+      "local": "Yaracuy",
+      "en": "Yaracuy",
+      "slug": "yaracuy-ve22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE22",
+      "level": 1,
+      "name": {
+        "local": "Yaracuy",
+        "en": "Yaracuy",
+        "slug": "yaracuy-ve22"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.296",
+    "lon": "-68.784"
+  },
+  "metadata": {},
+  "source": {}
+}

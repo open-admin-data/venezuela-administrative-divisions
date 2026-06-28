@@ -1,0 +1,481 @@
+# Trujillo — Venezuela Administrative Divisions
+
+> 20 municipalitys, 93 parishs
+> Code: VE21
+> Coordinates: 9.496, -70.581
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Andrés Bello (Andres Bello)
+
+Code: VE2101, Coordinates: 9.654, -70.725
+Parishs: 4
+
+#### Araguaney
+
+Code: VE210102, Coordinates: 9.601, -70.688
+
+#### El Jaguito
+
+Code: VE210103, Coordinates: 9.592, -70.771
+
+#### La Esperanza
+
+Code: VE210104, Coordinates: 9.687, -70.703
+
+#### Santa Isabel
+
+Code: VE210101, Coordinates: 9.635, -70.789
+
+### Bocono
+
+Code: VE2102, Coordinates: 9.238, -70.233
+Parishs: 12
+
+#### Ayacucho
+
+Code: VE210204, Coordinates: 9.323, -70.136
+
+#### Bocono
+
+Code: VE210201, Coordinates: 9.22, -70.276
+
+#### Burbusay
+
+Code: VE210205, Coordinates: 9.426, -70.267
+
+#### El Carmen
+
+Code: VE210202, Coordinates: 9.261, -70.23
+
+#### General Rivas
+
+Code: VE210206, Coordinates: 9.035, -70.479
+
+#### Guaramacal
+
+Code: VE210207, Coordinates: 9.149, -70.157
+
+#### Monseñor Jáuregui (Monsenor Jauregui)
+
+Code: VE210209, Coordinates: 9.101, -70.361
+
+#### Mosquey
+
+Code: VE210203, Coordinates: 9.293, -70.193
+
+#### Rafael Rangel
+
+Code: VE210210, Coordinates: 9.338, -70.273
+
+#### San José (San Jose)
+
+Code: VE210212, Coordinates: 9.186, -70.376
+
+#### San Miguel
+
+Code: VE210211, Coordinates: 9.413, -70.164
+
+#### Vega de Guaramacal
+
+Code: VE210208, Coordinates: 9.258, -70.118
+
+### Bolívar (Bolivar)
+
+Code: VE2103, Coordinates: 9.367, -70.83
+Parishs: 3
+
+#### Cheregue
+
+Code: VE210302, Coordinates: 9.328, -70.812
+
+#### Granados
+
+Code: VE210303, Coordinates: 9.393, -70.846
+
+#### Sabana Grande
+
+Code: VE210301, Coordinates: 9.422, -70.827
+
+### Candelaria
+
+Code: VE2104, Coordinates: 9.656, -70.481
+Parishs: 7
+
+#### Arnoldo Gabaldon
+
+Code: VE210402, Coordinates: 9.617, -70.531
+
+#### Bolivia
+
+Code: VE210403, Coordinates: 9.583, -70.315
+
+#### Carrillo
+
+Code: VE210404, Coordinates: 9.581, -70.398
+
+#### Cegarra
+
+Code: VE210405, Coordinates: 9.571, -70.349
+
+#### Chejende
+
+Code: VE210401, Coordinates: 9.696, -70.481
+
+#### Manuel Salvador Ulloa
+
+Code: VE210406, Coordinates: 9.708, -70.524
+
+#### San José (San Jose)
+
+Code: VE210407, Coordinates: 9.637, -70.449
+
+### Carache
+
+Code: VE2105, Coordinates: 9.632, -70.2
+Parishs: 5
+
+#### Carache
+
+Code: VE210501, Coordinates: 9.604, -70.21
+
+#### Cuicas
+
+Code: VE210502, Coordinates: 9.733, -70.291
+
+#### La Concepción (La Concepcion)
+
+Code: VE210503, Coordinates: 9.504, -70.214
+
+#### Panamericana
+
+Code: VE210504, Coordinates: 9.739, -70.376
+
+#### Santa Cruz
+
+Code: VE210505, Coordinates: 9.753, -70.166
+
+### Escuque
+
+Code: VE2106, Coordinates: 9.286, -70.707
+Parishs: 4
+
+#### Escuque
+
+Code: VE210601, Coordinates: 9.254, -70.731
+
+#### La Unión (La Union)
+
+Code: VE210602, Coordinates: 9.305, -70.717
+
+#### Sabana Libre
+
+Code: VE210603, Coordinates: 9.351, -70.646
+
+#### Santa Rita
+
+Code: VE210604, Coordinates: 9.318, -70.654
+
+### José Felipe Márquez Cañizal (Jose Felipe Marquez Canizal)
+
+Code: VE2107, Coordinates: 9.867, -70.579
+Parishs: 3
+
+#### Antonio José de Sucre (Antonio Jose de Sucre)
+
+Code: VE210702, Coordinates: 9.758, -70.651
+
+#### El Socorro
+
+Code: VE210701, Coordinates: 9.818, -70.471
+
+#### Los Caprichos
+
+Code: VE210703, Coordinates: 9.925, -70.618
+
+### Juan Vicente Campo Elías (Juan Vicente Campo Elias)
+
+Code: VE2108, Coordinates: 9.431, -70.097
+Parishs: 2
+
+#### Arnoldo Gabaldon
+
+Code: VE210802, Coordinates: 9.368, -70.078
+
+#### Campo Elías (Campo Elias)
+
+Code: VE210801, Coordinates: 9.445, -70.089
+
+### La Ceiba
+
+Code: VE2109, Coordinates: 9.475, -70.988
+Parishs: 4
+
+#### El Progreso
+
+Code: VE210902, Coordinates: 9.421, -70.94
+
+#### La Ceiba
+
+Code: VE210903, Coordinates: 9.488, -71.057
+
+#### Santa Apolonia
+
+Code: VE210901, Coordinates: 9.434, -71.007
+
+#### Tres de Febrero
+
+Code: VE210904, Coordinates: 9.547, -70.956
+
+### Miranda
+
+Code: VE2110, Coordinates: 9.588, -70.617
+Parishs: 5
+
+#### Agua Caliente
+
+Code: VE211003, Coordinates: 9.617, -70.602
+
+#### Agua Santa
+
+Code: VE211002, Coordinates: 9.482, -70.664
+
+#### El Cenizo
+
+Code: VE211004, Coordinates: 9.533, -70.745
+
+#### El Dividive
+
+Code: VE211001, Coordinates: 9.467, -70.718
+
+#### Valerita
+
+Code: VE211005, Coordinates: 9.685, -70.585
+
+### Monte Carmelo
+
+Code: VE2111, Coordinates: 9.225, -70.848
+Parishs: 3
+
+#### Buena Vista
+
+Code: VE211102, Coordinates: 9.283, -70.887
+
+#### Monte Carmelo
+
+Code: VE211101, Coordinates: 9.175, -70.816
+
+#### Santa María del Horcon (Santa Maria del Horcon)
+
+Code: VE211103, Coordinates: 9.332, -70.948
+
+### Motatan
+
+Code: VE2112, Coordinates: 9.453, -70.593
+Parishs: 3
+
+#### El Baño (El Bano)
+
+Code: VE211202, Coordinates: 9.399, -70.65
+
+#### Jalisco
+
+Code: VE211203, Coordinates: 9.489, -70.6
+
+#### Motatan
+
+Code: VE211201, Coordinates: 9.389, -70.605
+
+### Pampan
+
+Code: VE2113, Coordinates: 9.519, -70.511
+Parishs: 4
+
+#### Flor de Patria
+
+Code: VE211302, Coordinates: 9.53, -70.48
+
+#### La Paz
+
+Code: VE211303, Coordinates: 9.544, -70.454
+
+#### Pampan
+
+Code: VE211301, Coordinates: 9.52, -70.54
+
+#### Santa Ana
+
+Code: VE211304, Coordinates: 9.486, -70.356
+
+### Pampanito
+
+Code: VE2114, Coordinates: 9.431, -70.519
+Parishs: 3
+
+#### La Concepción (La Concepcion)
+
+Code: VE211402, Coordinates: 9.426, -70.471
+
+#### Pampanito
+
+Code: VE211401, Coordinates: 9.432, -70.501
+
+#### Pampanito Ii
+
+Code: VE211403, Coordinates: 9.431, -70.529
+
+### Rafael Rangel
+
+Code: VE2115, Coordinates: 9.34, -70.719
+Parishs: 4
+
+#### Betijoque
+
+Code: VE211501, Coordinates: 9.34, -70.762
+
+#### José Gregorio Hernández (Jose Gregorio Hernandez)
+
+Code: VE211504, Coordinates: 9.367, -70.693
+
+#### La Pueblita
+
+Code: VE211502, Coordinates: 9.392, -70.73
+
+#### Los Cedros
+
+Code: VE211503, Coordinates: 9.331, -70.725
+
+### San Rafael de Carvajal
+
+Code: VE2116, Coordinates: 9.357, -70.575
+Parishs: 4
+
+#### Antonio Nicolás Briceño (Antonio Nicolas Briceno)
+
+Code: VE211602, Coordinates: 9.368, -70.569
+
+#### Campo Alegre
+
+Code: VE211603, Coordinates: 9.338, -70.576
+
+#### Carvajal
+
+Code: VE211601, Coordinates: 9.311, -70.58
+
+#### José Leonardo Suarez (Jose Leonardo Suarez)
+
+Code: VE211604, Coordinates: 9.42, -70.564
+
+### Sucre
+
+Code: VE2117, Coordinates: 9.491, -70.843
+Parishs: 4
+
+#### El Paraíso (El Paraiso)
+
+Code: VE211702, Coordinates: 9.557, -70.855
+
+#### Junín (Junin)
+
+Code: VE211703, Coordinates: 9.496, -70.857
+
+#### Sabana de Mendoza
+
+Code: VE211701, Coordinates: 9.429, -70.746
+
+#### Valmore Rodríguez (Valmore Rodriguez)
+
+Code: VE211704, Coordinates: 9.47, -70.79
+
+### Trujillo
+
+Code: VE2118, Coordinates: 9.311, -70.448
+Parishs: 7
+
+#### Andrés Linares (Andres Linares)
+
+Code: VE211801, Coordinates: 9.242, -70.463
+
+#### Chiquinquira
+
+Code: VE211802, Coordinates: 9.329, -70.518
+
+#### Cristóbal Mendoza (Cristobal Mendoza)
+
+Code: VE211803, Coordinates: 9.388, -70.44
+
+#### Cruz Carrillo
+
+Code: VE211804, Coordinates: 9.39, -70.366
+
+#### Matriz
+
+Code: VE211805, Coordinates: 9.333, -70.347
+
+#### Monseñor Carrillo (Monsenor Carrillo)
+
+Code: VE211806, Coordinates: 9.286, -70.387
+
+#### Tres Esquinas
+
+Code: VE211807, Coordinates: 9.412, -70.466
+
+### Urdaneta
+
+Code: VE2119, Coordinates: 9.134, -70.552
+Parishs: 6
+
+#### Cabimbu
+
+Code: VE211902, Coordinates: 9.174, -70.482
+
+#### Jajo
+
+Code: VE211903, Coordinates: 9.117, -70.642
+
+#### La Mesa
+
+Code: VE211904, Coordinates: 9.037, -70.693
+
+#### La Quebrada
+
+Code: VE211901, Coordinates: 9.162, -70.556
+
+#### Santiago
+
+Code: VE211905, Coordinates: 9.229, -70.53
+
+#### Tuñame (Tuname)
+
+Code: VE211906, Coordinates: 9.046, -70.592
+
+### Valera
+
+Code: VE2120, Coordinates: 9.207, -70.664
+Parishs: 6
+
+#### Juan Ignacio Montilla
+
+Code: VE212001, Coordinates: 9.308, -70.604
+
+#### La Beatriz
+
+Code: VE212002, Coordinates: 9.258, -70.597
+
+#### La Puerta
+
+Code: VE212005, Coordinates: 9.111, -70.72
+
+#### Mendoza
+
+Code: VE212006, Coordinates: 9.214, -70.678
+
+#### Mercedes Díaz (Mercedes Diaz)
+
+Code: VE212003, Coordinates: 9.3, -70.631
+
+#### San Luis
+
+Code: VE212004, Coordinates: 9.347, -70.613
+

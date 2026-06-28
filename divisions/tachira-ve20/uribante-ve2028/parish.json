@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE202802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cárdenas",
+      "en": "Cardenas",
+      "slug": "cardenas-ve202802"
+    },
+    "code": {
+      "id": "VE202802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2028",
+      "level": 2,
+      "name": {
+        "local": "Uribante",
+        "en": "Uribante",
+        "slug": "uribante-ve2028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2028",
+        "level": 2,
+        "name": {
+          "local": "Uribante",
+          "en": "Uribante",
+          "slug": "uribante-ve2028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.755",
+      "lon": "-71.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Pablo Peñaloza",
+      "en": "Juan Pablo Penaloza",
+      "slug": "juan-pablo-penaloza-ve202803"
+    },
+    "code": {
+      "id": "VE202803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2028",
+      "level": 2,
+      "name": {
+        "local": "Uribante",
+        "en": "Uribante",
+        "slug": "uribante-ve2028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2028",
+        "level": 2,
+        "name": {
+          "local": "Uribante",
+          "en": "Uribante",
+          "slug": "uribante-ve2028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.059",
+      "lon": "-71.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Potosí",
+      "en": "Potosi",
+      "slug": "potosi-ve202804"
+    },
+    "code": {
+      "id": "VE202804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2028",
+      "level": 2,
+      "name": {
+        "local": "Uribante",
+        "en": "Uribante",
+        "slug": "uribante-ve2028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2028",
+        "level": 2,
+        "name": {
+          "local": "Uribante",
+          "en": "Uribante",
+          "slug": "uribante-ve2028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.915",
+      "lon": "-71.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Uribante",
+      "en": "Uribante",
+      "slug": "uribante-ve202801"
+    },
+    "code": {
+      "id": "VE202801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2028",
+      "level": 2,
+      "name": {
+        "local": "Uribante",
+        "en": "Uribante",
+        "slug": "uribante-ve2028"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2028",
+        "level": 2,
+        "name": {
+          "local": "Uribante",
+          "en": "Uribante",
+          "slug": "uribante-ve2028"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.013",
+      "lon": "-71.754"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

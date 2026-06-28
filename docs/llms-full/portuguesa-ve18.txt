@@ -1,0 +1,243 @@
+# Portuguesa — Venezuela Administrative Divisions
+
+> 14 municipalitys, 41 parishs
+> Code: VE18
+> Coordinates: 8.969, -69.391
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Agua Blanca
+
+Code: VE1801, Coordinates: 9.604, -69.053
+Parishs: 1
+
+#### Capital Agua Blanca
+
+Code: VE180101, Coordinates: 9.604, -69.053
+
+### Araure
+
+Code: VE1802, Coordinates: 9.623, -69.27
+Parishs: 2
+
+#### Capital Araure
+
+Code: VE180201, Coordinates: 9.658, -69.273
+
+#### Rio Acarigua
+
+Code: VE180202, Coordinates: 9.522, -69.341
+
+### Esteller
+
+Code: VE1803, Coordinates: 9.204, -69.189
+Parishs: 2
+
+#### Capital Esteller
+
+Code: VE180301, Coordinates: 9.322, -69.231
+
+#### Uveral
+
+Code: VE180302, Coordinates: 9.072, -69.161
+
+### Guanare
+
+Code: VE1804, Coordinates: 9.15, -69.727
+Parishs: 5
+
+#### Capital Guanare
+
+Code: VE180401, Coordinates: 9.154, -69.628
+
+#### Córdoba (Cordoba)
+
+Code: VE180402, Coordinates: 9.331, -69.841
+
+#### San José de la Montaña (San Jose de la Montana)
+
+Code: VE180403, Coordinates: 9.356, -69.912
+
+#### San Juan de Guanaguanare
+
+Code: VE180404, Coordinates: 9.145, -69.847
+
+#### Virgen de la Coromoto
+
+Code: VE180405, Coordinates: 8.935, -69.808
+
+### Guanarito
+
+Code: VE1805, Coordinates: 8.443, -68.881
+Parishs: 3
+
+#### Capital Guanarito
+
+Code: VE180501, Coordinates: 8.411, -68.895
+
+#### Divina Pastora
+
+Code: VE180503, Coordinates: 8.679, -69.4
+
+#### Trinidad de la Capilla
+
+Code: VE180502, Coordinates: 8.664, -68.885
+
+### Monseñor José Vicente de Und (Monsenor Jose Vicente de Und)
+
+Code: VE1806, Coordinates: 9.462, -69.941
+Parishs: 2
+
+#### Capital Monseñor José Vicente de Unda (Capital Monsenor Jose Vicente de Unda)
+
+Code: VE180601, Coordinates: 9.462, -69.941
+
+#### Peña Blanca (Pena Blanca)
+
+Code: VE180602, Coordinates: 9.516, -69.921
+
+### Ospino
+
+Code: VE1807, Coordinates: 9.24, -69.395
+Parishs: 3
+
+#### Aparición (Aparicion)
+
+Code: VE180702, Coordinates: 9.313, -69.34
+
+#### Capital Ospino
+
+Code: VE180701, Coordinates: 9.161, -69.406
+
+#### La Estación (La Estacion)
+
+Code: VE180703, Coordinates: 9.458, -69.54
+
+### Páez (Paez)
+
+Code: VE1808, Coordinates: 9.462, -68.984
+Parishs: 4
+
+#### Capital Páez (Capital Paez)
+
+Code: VE180801, Coordinates: 9.53, -69.182
+
+#### Payara
+
+Code: VE180802, Coordinates: 9.452, -69
+
+#### Pimpinela
+
+Code: VE180803, Coordinates: 9.467, -68.946
+
+#### Ramón Peraza (Ramon Peraza)
+
+Code: VE180804, Coordinates: 9.479, -69.182
+
+### Papelón (Papelon)
+
+Code: VE1809, Coordinates: 8.864, -69.307
+Parishs: 2
+
+#### Caño Delgadito (Cano Delgadito)
+
+Code: VE180902, Coordinates: 8.801, -69.448
+
+#### Capital Papelón (Capital Papelon)
+
+Code: VE180901, Coordinates: 8.89, -69.262
+
+### San Genaro de Boconoito
+
+Code: VE1810, Coordinates: 8.943, -69.993
+Parishs: 2
+
+#### Antolín Tovar Aquino (Antolin Tovar Aquino)
+
+Code: VE181002, Coordinates: 8.808, -69.744
+
+#### Capital San Genaro de Boconoito
+
+Code: VE181001, Coordinates: 8.966, -70.011
+
+### San Rafael de Onoto
+
+Code: VE1811, Coordinates: 9.663, -69.006
+Parishs: 3
+
+#### Capital San Rafael de Onoto
+
+Code: VE181101, Coordinates: 9.703, -69.027
+
+#### Santa Fe
+
+Code: VE181102, Coordinates: 9.587, -68.953
+
+#### Thermo Morles
+
+Code: VE181103, Coordinates: 9.626, -68.981
+
+### Santa Rosalía (Santa Rosalia)
+
+Code: VE1812, Coordinates: 9.026, -68.987
+Parishs: 2
+
+#### Capital Santa Rosalía (Capital Santa Rosalia)
+
+Code: VE181201, Coordinates: 9.113, -68.993
+
+#### Florida
+
+Code: VE181202, Coordinates: 8.956, -68.839
+
+### Sucre
+
+Code: VE1813, Coordinates: 9.296, -70.008
+Parishs: 6
+
+#### Capital Sucre
+
+Code: VE181301, Coordinates: 9.319, -70.003
+
+#### Concepción (Concepcion)
+
+Code: VE181302, Coordinates: 9.235, -70.052
+
+#### San José de Saguaz (San Jose de Saguaz)
+
+Code: VE181305, Coordinates: 9.393, -69.996
+
+#### San Rafael de Palo Alzado
+
+Code: VE181303, Coordinates: 9.326, -70.065
+
+#### Uvencio Antonio Velásquez (Uvencio Antonio Velasquez)
+
+Code: VE181304, Coordinates: 9.226, -69.939
+
+#### Villa Rosa
+
+Code: VE181306, Coordinates: 9.321, -69.94
+
+### Turen
+
+Code: VE1814, Coordinates: 9.222, -68.882
+Parishs: 4
+
+#### Canelones
+
+Code: VE181402, Coordinates: 9.403, -69.107
+
+#### Capital Turén (Capital Turen)
+
+Code: VE181401, Coordinates: 9.188, -68.891
+
+#### San Isidro Labrador
+
+Code: VE181404, Coordinates: 9.222, -69.047
+
+#### Santa Cruz
+
+Code: VE181403, Coordinates: 9.299, -68.86
+

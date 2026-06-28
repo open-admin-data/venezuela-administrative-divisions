@@ -1,0 +1,47 @@
+{
+  "id": "VE1115",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Monseñor Iturriza",
+    "en": "Monsenor Iturriza",
+    "slug": "monsenor-iturriza-ve1115"
+  },
+  "code": {
+    "id": "VE1115",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE11",
+    "level": 1,
+    "name": {
+      "local": "Falcón",
+      "en": "Falcon",
+      "slug": "falcon-ve11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.855",
+    "lon": "-68.661"
+  },
+  "metadata": {},
+  "source": {}
+}

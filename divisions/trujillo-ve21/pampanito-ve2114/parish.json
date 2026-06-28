@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE211402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Concepción",
+      "en": "La Concepcion",
+      "slug": "la-concepcion-ve211402"
+    },
+    "code": {
+      "id": "VE211402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2114",
+      "level": 2,
+      "name": {
+        "local": "Pampanito",
+        "en": "Pampanito",
+        "slug": "pampanito-ve2114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2114",
+        "level": 2,
+        "name": {
+          "local": "Pampanito",
+          "en": "Pampanito",
+          "slug": "pampanito-ve2114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.426",
+      "lon": "-70.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pampanito",
+      "en": "Pampanito",
+      "slug": "pampanito-ve211401"
+    },
+    "code": {
+      "id": "VE211401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2114",
+      "level": 2,
+      "name": {
+        "local": "Pampanito",
+        "en": "Pampanito",
+        "slug": "pampanito-ve2114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2114",
+        "level": 2,
+        "name": {
+          "local": "Pampanito",
+          "en": "Pampanito",
+          "slug": "pampanito-ve2114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.432",
+      "lon": "-70.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pampanito Ii",
+      "en": "Pampanito Ii",
+      "slug": "pampanito-ii-ve211403"
+    },
+    "code": {
+      "id": "VE211403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2114",
+      "level": 2,
+      "name": {
+        "local": "Pampanito",
+        "en": "Pampanito",
+        "slug": "pampanito-ve2114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2114",
+        "level": 2,
+        "name": {
+          "local": "Pampanito",
+          "en": "Pampanito",
+          "slug": "pampanito-ve2114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.431",
+      "lon": "-70.529"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

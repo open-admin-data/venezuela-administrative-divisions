@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE060702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Ignacio del Pumar Pedraza",
+      "en": "Jose Ignacio del Pumar Pedraza",
+      "slug": "jose-ignacio-del-pumar-pedraza-ve060702"
+    },
+    "code": {
+      "id": "VE060702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0607",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0607",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.909",
+      "lon": "-70.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedro Briceño Méndez",
+      "en": "Pedro Briceno Mendez",
+      "slug": "pedro-briceno-mendez-ve060703"
+    },
+    "code": {
+      "id": "VE060703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0607",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0607",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.986",
+      "lon": "-70.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ramón Ignacio Méndez",
+      "en": "Ramon Ignacio Mendez",
+      "slug": "ramon-ignacio-mendez-ve060704"
+    },
+    "code": {
+      "id": "VE060704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0607",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0607",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.685",
+      "lon": "-71.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Barbará",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ve060701"
+    },
+    "code": {
+      "id": "VE060701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0607",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0607",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.724",
+      "lon": "-71.032"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

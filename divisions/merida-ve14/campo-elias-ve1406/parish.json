@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE140604",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Acequias",
+      "en": "Acequias",
+      "slug": "acequias-ve140604"
+    },
+    "code": {
+      "id": "VE140604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.41",
+      "lon": "-71.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Fernández Peña",
+      "en": "Fernandez Pena",
+      "slug": "fernandez-pena-ve140601"
+    },
+    "code": {
+      "id": "VE140601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.504",
+      "lon": "-71.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140605",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jaji",
+      "en": "Jaji",
+      "slug": "jaji-ve140605"
+    },
+    "code": {
+      "id": "VE140605",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.613",
+      "lon": "-71.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140606",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Mesa",
+      "en": "La Mesa",
+      "slug": "la-mesa-ve140606"
+    },
+    "code": {
+      "id": "VE140606",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.557",
+      "lon": "-71.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Matriz",
+      "en": "Matriz",
+      "slug": "matriz-ve140602"
+    },
+    "code": {
+      "id": "VE140602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.562",
+      "lon": "-71.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Montalbán",
+      "en": "Montalban",
+      "slug": "montalban-ve140603"
+    },
+    "code": {
+      "id": "VE140603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.634",
+      "lon": "-71.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140607",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José del Sur",
+      "en": "San Jose del Sur",
+      "slug": "san-jose-del-sur-ve140607"
+    },
+    "code": {
+      "id": "VE140607",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1406",
+      "level": 2,
+      "name": {
+        "local": "Campo Elías",
+        "en": "Campo Elias",
+        "slug": "campo-elias-ve1406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1406",
+        "level": 2,
+        "name": {
+          "local": "Campo Elías",
+          "en": "Campo Elias",
+          "slug": "campo-elias-ve1406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.386",
+      "lon": "-71.296"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

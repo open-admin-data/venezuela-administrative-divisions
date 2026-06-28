@@ -1,0 +1,613 @@
+[
+  {
+    "id": "VE1601",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acosta",
+      "en": "Acosta",
+      "slug": "acosta-ve1601"
+    },
+    "code": {
+      "id": "VE1601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.121",
+      "lon": "-63.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1602",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aguasay",
+      "en": "Aguasay",
+      "slug": "aguasay-ve1602"
+    },
+    "code": {
+      "id": "VE1602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.255",
+      "lon": "-63.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1603",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve1603"
+    },
+    "code": {
+      "id": "VE1603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.117",
+      "lon": "-63.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1604",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caripe",
+      "en": "Caripe",
+      "slug": "caripe-ve1604"
+    },
+    "code": {
+      "id": "VE1604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.196",
+      "lon": "-63.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1605",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cedeño",
+      "en": "Cedeno",
+      "slug": "cedeno-ve1605"
+    },
+    "code": {
+      "id": "VE1605",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.816",
+      "lon": "-63.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1606",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ezequiel Zamora",
+      "en": "Ezequiel Zamora",
+      "slug": "ezequiel-zamora-ve1606"
+    },
+    "code": {
+      "id": "VE1606",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.594",
+      "lon": "-63.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1607",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve1607"
+    },
+    "code": {
+      "id": "VE1607",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.934",
+      "lon": "-62.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1608",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maturín",
+      "en": "Maturin",
+      "slug": "maturin-ve1608"
+    },
+    "code": {
+      "id": "VE1608",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.507",
+      "lon": "-62.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1609",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piar",
+      "en": "Piar",
+      "slug": "piar-ve1609"
+    },
+    "code": {
+      "id": "VE1609",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.962",
+      "lon": "-63.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1610",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Punceres",
+      "en": "Punceres",
+      "slug": "punceres-ve1610"
+    },
+    "code": {
+      "id": "VE1610",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.003",
+      "lon": "-63.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1611",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Babara",
+      "en": "Santa Babara",
+      "slug": "santa-babara-ve1611"
+    },
+    "code": {
+      "id": "VE1611",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.576",
+      "lon": "-63.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1612",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sotillo",
+      "en": "Sotillo",
+      "slug": "sotillo-ve1612"
+    },
+    "code": {
+      "id": "VE1612",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.636",
+      "lon": "-62.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1613",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Uracoa",
+      "en": "Uracoa",
+      "slug": "uracoa-ve1613"
+    },
+    "code": {
+      "id": "VE1613",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.899",
+      "lon": "-62.344"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

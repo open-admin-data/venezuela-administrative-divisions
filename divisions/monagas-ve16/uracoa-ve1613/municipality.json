@@ -1,0 +1,47 @@
+{
+  "id": "VE1613",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Uracoa",
+    "en": "Uracoa",
+    "slug": "uracoa-ve1613"
+  },
+  "code": {
+    "id": "VE1613",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE16",
+    "level": 1,
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.899",
+    "lon": "-62.344"
+  },
+  "metadata": {},
+  "source": {}
+}

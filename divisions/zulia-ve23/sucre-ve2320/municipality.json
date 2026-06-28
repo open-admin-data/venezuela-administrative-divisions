@@ -1,0 +1,47 @@
+{
+  "id": "VE2320",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sucre",
+    "en": "Sucre",
+    "slug": "sucre-ve2320"
+  },
+  "code": {
+    "id": "VE2320",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.032",
+    "lon": "-71.285"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE151402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Guapo",
+      "en": "El Guapo",
+      "slug": "el-guapo-ve151402"
+    },
+    "code": {
+      "id": "VE151402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1514",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1514"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1514",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1514"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.071",
+      "lon": "-66.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Páparo",
+      "en": "Paparo",
+      "slug": "paparo-ve151404"
+    },
+    "code": {
+      "id": "VE151404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1514",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1514"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1514",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1514"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.364",
+      "lon": "-65.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rio Chico",
+      "en": "Rio Chico",
+      "slug": "rio-chico-ve151401"
+    },
+    "code": {
+      "id": "VE151401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1514",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1514"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1514",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1514"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.281",
+      "lon": "-65.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Fernando del Guapo",
+      "en": "San Fernando del Guapo",
+      "slug": "san-fernando-del-guapo-ve151405"
+    },
+    "code": {
+      "id": "VE151405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1514",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1514"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1514",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1514"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.192",
+      "lon": "-65.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tacarigua de la Laguna",
+      "en": "Tacarigua de la Laguna",
+      "slug": "tacarigua-de-la-laguna-ve151403"
+    },
+    "code": {
+      "id": "VE151403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1514",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve1514"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1514",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve1514"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.277",
+      "lon": "-65.881"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

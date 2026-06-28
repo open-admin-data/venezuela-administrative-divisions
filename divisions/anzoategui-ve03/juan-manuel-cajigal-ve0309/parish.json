@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Juan Manuel Cajigal",
+      "en": "Capital Juan Manuel Cajigal",
+      "slug": "capital-juan-manuel-cajigal-ve030901"
+    },
+    "code": {
+      "id": "VE030901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0309",
+      "level": 2,
+      "name": {
+        "local": "Juan Manuel Cajigal",
+        "en": "Juan Manuel Cajigal",
+        "slug": "juan-manuel-cajigal-ve0309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0309",
+        "level": 2,
+        "name": {
+          "local": "Juan Manuel Cajigal",
+          "en": "Juan Manuel Cajigal",
+          "slug": "juan-manuel-cajigal-ve0309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.599",
+      "lon": "-65.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Pablo",
+      "en": "San Pablo",
+      "slug": "san-pablo-ve030902"
+    },
+    "code": {
+      "id": "VE030902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0309",
+      "level": 2,
+      "name": {
+        "local": "Juan Manuel Cajigal",
+        "en": "Juan Manuel Cajigal",
+        "slug": "juan-manuel-cajigal-ve0309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0309",
+        "level": 2,
+        "name": {
+          "local": "Juan Manuel Cajigal",
+          "en": "Juan Manuel Cajigal",
+          "slug": "juan-manuel-cajigal-ve0309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.75",
+      "lon": "-65.059"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

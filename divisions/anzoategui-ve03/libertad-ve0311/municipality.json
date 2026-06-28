@@ -1,0 +1,47 @@
+{
+  "id": "VE0311",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Libertad",
+    "en": "Libertad",
+    "slug": "libertad-ve0311"
+  },
+  "code": {
+    "id": "VE0311",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.806",
+    "lon": "-64.552"
+  },
+  "metadata": {},
+  "source": {}
+}

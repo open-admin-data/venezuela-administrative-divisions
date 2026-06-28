@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE090101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve090101"
+    },
+    "code": {
+      "id": "VE090101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0901",
+      "level": 2,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0901",
+        "level": 2,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.541",
+      "lon": "-68.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE090102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan de Mata Suarez",
+      "en": "Juan de Mata Suarez",
+      "slug": "juan-de-mata-suarez-ve090102"
+    },
+    "code": {
+      "id": "VE090102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0901",
+      "level": 2,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0901",
+        "level": 2,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.758",
+      "lon": "-68.898"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

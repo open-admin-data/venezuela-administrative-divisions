@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE180301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Esteller",
+      "en": "Capital Esteller",
+      "slug": "capital-esteller-ve180301"
+    },
+    "code": {
+      "id": "VE180301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1803",
+      "level": 2,
+      "name": {
+        "local": "Esteller",
+        "en": "Esteller",
+        "slug": "esteller-ve1803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1803",
+        "level": 2,
+        "name": {
+          "local": "Esteller",
+          "en": "Esteller",
+          "slug": "esteller-ve1803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.322",
+      "lon": "-69.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Uveral",
+      "en": "Uveral",
+      "slug": "uveral-ve180302"
+    },
+    "code": {
+      "id": "VE180302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1803",
+      "level": 2,
+      "name": {
+        "local": "Esteller",
+        "en": "Esteller",
+        "slug": "esteller-ve1803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1803",
+        "level": 2,
+        "name": {
+          "local": "Esteller",
+          "en": "Esteller",
+          "slug": "esteller-ve1803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.072",
+      "lon": "-69.161"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

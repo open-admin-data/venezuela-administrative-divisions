@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE190601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Bolívar",
+      "en": "Capital Bolivar",
+      "slug": "capital-bolivar-ve190601"
+    },
+    "code": {
+      "id": "VE190601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1906",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve1906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1906",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve1906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.398",
+      "lon": "-63.944"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "VE02",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Amazonas",
+    "en": "Amazonas",
+    "slug": "amazonas-ve02"
+  },
+  "code": {
+    "id": "VE02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 7,
+    "parish": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.416",
+    "lon": "-65.781"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/amazonas-ve02/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

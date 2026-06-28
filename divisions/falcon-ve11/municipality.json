@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "VE1101",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Acosta",
+      "en": "Acosta",
+      "slug": "acosta-ve1101"
+    },
+    "code": {
+      "id": "VE1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.161",
+      "lon": "-68.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1102",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve1102"
+    },
+    "code": {
+      "id": "VE1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.075",
+      "lon": "-69.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1103",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Buchivacoa",
+      "en": "Buchivacoa",
+      "slug": "buchivacoa-ve1103"
+    },
+    "code": {
+      "id": "VE1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.817",
+      "lon": "-70.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1104",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cacique Manaure",
+      "en": "Cacique Manaure",
+      "slug": "cacique-manaure-ve1104"
+    },
+    "code": {
+      "id": "VE1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.998",
+      "lon": "-68.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1105",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carirubana",
+      "en": "Carirubana",
+      "slug": "carirubana-ve1105"
+    },
+    "code": {
+      "id": "VE1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.727",
+      "lon": "-70.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1106",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Colina",
+      "en": "Colina",
+      "slug": "colina-ve1106"
+    },
+    "code": {
+      "id": "VE1106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.314",
+      "lon": "-69.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1107",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dabajuro",
+      "en": "Dabajuro",
+      "slug": "dabajuro-ve1107"
+    },
+    "code": {
+      "id": "VE1107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.708",
+      "lon": "-70.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1108",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Democracia",
+      "en": "Democracia",
+      "slug": "democracia-ve1108"
+    },
+    "code": {
+      "id": "VE1108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.88",
+      "lon": "-70.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1109",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Falcón",
+      "en": "Falcon",
+      "slug": "falcon-ve1109"
+    },
+    "code": {
+      "id": "VE1109",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.853",
+      "lon": "-69.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Federación",
+      "en": "Federacion",
+      "slug": "federacion-ve1110"
+    },
+    "code": {
+      "id": "VE1110",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.825",
+      "lon": "-69.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1111",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jacura",
+      "en": "Jacura",
+      "slug": "jacura-ve1111"
+    },
+    "code": {
+      "id": "VE1111",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.974",
+      "lon": "-68.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1112",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Taques",
+      "en": "Los Taques",
+      "slug": "los-taques-ve1112"
+    },
+    "code": {
+      "id": "VE1112",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.837",
+      "lon": "-70.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1113",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mauroa",
+      "en": "Mauroa",
+      "slug": "mauroa-ve1113"
+    },
+    "code": {
+      "id": "VE1113",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.784",
+      "lon": "-70.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1114",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve1114"
+    },
+    "code": {
+      "id": "VE1114",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.335",
+      "lon": "-69.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1115",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Monseñor Iturriza",
+      "en": "Monsenor Iturriza",
+      "slug": "monsenor-iturriza-ve1115"
+    },
+    "code": {
+      "id": "VE1115",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.855",
+      "lon": "-68.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1116",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palmasola",
+      "en": "Palmasola",
+      "slug": "palmasola-ve1116"
+    },
+    "code": {
+      "id": "VE1116",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.671",
+      "lon": "-68.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1117",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Petit",
+      "en": "Petit",
+      "slug": "petit-ve1117"
+    },
+    "code": {
+      "id": "VE1117",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.071",
+      "lon": "-69.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1118",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piritu",
+      "en": "Piritu",
+      "slug": "piritu-ve1118"
+    },
+    "code": {
+      "id": "VE1118",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.341",
+      "lon": "-68.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1119",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve1119"
+    },
+    "code": {
+      "id": "VE1119",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.158",
+      "lon": "-68.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1120",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Silva",
+      "en": "Silva",
+      "slug": "silva-ve1120"
+    },
+    "code": {
+      "id": "VE1120",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.727",
+      "lon": "-68.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1121",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve1121"
+    },
+    "code": {
+      "id": "VE1121",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.003",
+      "lon": "-69.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1122",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tocopero",
+      "en": "Tocopero",
+      "slug": "tocopero-ve1122"
+    },
+    "code": {
+      "id": "VE1122",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.491",
+      "lon": "-69.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1123",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Unión",
+      "en": "Union",
+      "slug": "union-ve1123"
+    },
+    "code": {
+      "id": "VE1123",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.863",
+      "lon": "-69.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1124",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urumaco",
+      "en": "Urumaco",
+      "slug": "urumaco-ve1124"
+    },
+    "code": {
+      "id": "VE1124",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.125",
+      "lon": "-70.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1125",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zamora",
+      "en": "Zamora",
+      "slug": "zamora-ve1125"
+    },
+    "code": {
+      "id": "VE1125",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.312",
+      "lon": "-69.326"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

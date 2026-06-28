@@ -1,0 +1,299 @@
+# Aragua — Venezuela Administrative Divisions
+
+> 18 municipalitys, 50 parishs
+> Code: VE05
+> Coordinates: 9.894, -66.879
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Bolívar (Bolivar)
+
+Code: VE0501, Coordinates: 10.25, -67.408
+Parishs: 1
+
+#### Capital Bolívar (Capital Bolivar)
+
+Code: VE050101, Coordinates: 10.25, -67.408
+
+### Camatagua
+
+Code: VE0502, Coordinates: 9.823, -66.902
+Parishs: 2
+
+#### Camatagua
+
+Code: VE050201, Coordinates: 9.787, -66.937
+
+#### No Urbana Carmen de Cura
+
+Code: VE050202, Coordinates: 9.857, -66.768
+
+### Ezequiel Zamora
+
+Code: VE0516, Coordinates: 10.036, -67.493
+Parishs: 5
+
+#### Ezequiel Zamora
+
+Code: VE051601, Coordinates: 10.031, -67.426
+
+#### No Urbana Augusto Mijares
+
+Code: VE051605, Coordinates: 10.074, -67.592
+
+#### No Urbana Magdaleno
+
+Code: VE051602, Coordinates: 10.085, -67.631
+
+#### No Urbana San Francisco de Asís (No Urbana San Francisco de Asis)
+
+Code: VE051603, Coordinates: 10.069, -67.561
+
+#### No Urbana Valles de Tucutunemo
+
+Code: VE051604, Coordinates: 10.088, -67.383
+
+### Francisco Linares Alcántara (Francisco Linares Alcantara)
+
+Code: VE0517, Coordinates: 10.201, -67.578
+Parishs: 3
+
+#### Francisco Linares Alcántara (Francisco Linares Alcantara)
+
+Code: VE051701, Coordinates: 10.201, -67.515
+
+#### No Urbana Francisco de Miranda
+
+Code: VE051702, Coordinates: 10.203, -67.575
+
+#### No Urbana Monseñor Feliciano González (No Urbana Monsenor Feliciano Gonzalez)
+
+Code: VE051703, Coordinates: 10.201, -67.592
+
+### Girardot
+
+Code: VE0503, Coordinates: 10.359, -67.584
+Parishs: 8
+
+#### No Urbana Choroni
+
+Code: VE050302, Coordinates: 10.437, -67.608
+
+#### Urbana Andrés Eloy Blanco (Urbana Andres Eloy Blanco)
+
+Code: VE050308, Coordinates: 10.275, -67.605
+
+#### Urbana Joaquín Crespo (Urbana Joaquin Crespo)
+
+Code: VE050305, Coordinates: 10.232, -67.571
+
+#### Urbana José Casanova Godoy (Urbana Jose Casanova Godoy)
+
+Code: VE050307, Coordinates: 10.224, -67.6
+
+#### Urbana las Delicias
+
+Code: VE050303, Coordinates: 10.3, -67.56
+
+#### Urbana los Tacariguas
+
+Code: VE050309, Coordinates: 10.279, -67.658
+
+#### Urbana Madre María de San José (Urbana Madre Maria de San Jose)
+
+Code: VE050304, Coordinates: 10.259, -67.591
+
+#### Urbana Pedro José Ovalles (Urbana Pedro Jose Ovalles)
+
+Code: VE050306, Coordinates: 10.216, -67.579
+
+### José Ángel Lamas (Jose Angel Lamas)
+
+Code: VE0504, Coordinates: 10.16, -67.507
+Parishs: 1
+
+#### Capital José Ángel Lamas (Capital Jose Angel Lamas)
+
+Code: VE050401, Coordinates: 10.16, -67.507
+
+### José Félix Ribas (Jose Felix Ribas)
+
+Code: VE0505, Coordinates: 10.214, -67.342
+Parishs: 5
+
+#### No Urbana las Guacamayas
+
+Code: VE050503, Coordinates: 10.2, -67.31
+
+#### No Urbana Pao de Zarate
+
+Code: VE050504, Coordinates: 10.133, -67.273
+
+#### No Urbana Zuata
+
+Code: VE050505, Coordinates: 10.172, -67.377
+
+#### Urbana Castor Nieves Ríos (Urbana Castor Nieves Rios)
+
+Code: VE050502, Coordinates: 10.273, -67.309
+
+#### Urbana Juan Vicente Bolívar y Ponte (Urbana Juan Vicente Bolivar y Ponte)
+
+Code: VE050501, Coordinates: 10.273, -67.358
+
+### José Rafael Revenga (Jose Rafael Revenga)
+
+Code: VE0506, Coordinates: 10.264, -67.247
+Parishs: 1
+
+#### Capital José Rafael Revenga (Capital Jose Rafael Revenga)
+
+Code: VE050601, Coordinates: 10.264, -67.247
+
+### Libertador
+
+Code: VE0507, Coordinates: 10.17, -67.569
+Parishs: 2
+
+#### Libertador
+
+Code: VE050701, Coordinates: 10.184, -67.555
+
+#### No Urbana San Martin de Porres
+
+Code: VE050702, Coordinates: 10.167, -67.593
+
+### Mario Briceño Iragorri (Mario Briceno Iragorri)
+
+Code: VE0508, Coordinates: 10.314, -67.637
+Parishs: 2
+
+#### Mario Briceño Iragorry (Mario Briceno Iragorry)
+
+Code: VE050801, Coordinates: 10.322, -67.638
+
+#### Urbana Caña de Azúcar (Urbana Cana de Azucar)
+
+Code: VE050802, Coordinates: 10.277, -67.635
+
+### Ocumare de la Costa de Oro
+
+Code: VE0518, Coordinates: 10.416, -67.756
+Parishs: 1
+
+#### Ocumare de la Costa de Oro
+
+Code: VE051801, Coordinates: 10.416, -67.756
+
+### San Casimiro
+
+Code: VE0509, Coordinates: 9.978, -66.903
+Parishs: 4
+
+#### No Urbana Guiripa
+
+Code: VE050902, Coordinates: 10.04, -67.03
+
+#### No Urbana Ollas de Caramacate
+
+Code: VE050903, Coordinates: 9.959, -66.825
+
+#### No Urbana Valle Morín (No Urbana Valle Morin)
+
+Code: VE050904, Coordinates: 9.959, -66.914
+
+#### San Casimiro
+
+Code: VE050901, Coordinates: 9.978, -67.018
+
+### San Sebastián (San Sebastian)
+
+Code: VE0510, Coordinates: 9.966, -67.201
+Parishs: 1
+
+#### Capital San Sebastián (Capital San Sebastian)
+
+Code: VE051001, Coordinates: 9.966, -67.201
+
+### Santiago Mariño (Santiago Marino)
+
+Code: VE0511, Coordinates: 10.361, -67.48
+Parishs: 5
+
+#### No Urbana Alfredo Pacheco Miranda
+
+Code: VE051105, Coordinates: 10.259, -67.53
+
+#### No Urbana Arévalo Aponte (No Urbana Arevalo Aponte)
+
+Code: VE051102, Coordinates: 10.307, -67.466
+
+#### No Urbana Chuao
+
+Code: VE051103, Coordinates: 10.442, -67.496
+
+#### No Urbana Samán de Guere (No Urbana Saman de Guere)
+
+Code: VE051104, Coordinates: 10.226, -67.525
+
+#### Santiago Mariño (Santiago Marino)
+
+Code: VE051101, Coordinates: 10.211, -67.476
+
+### Santos Michelena
+
+Code: VE0512, Coordinates: 10.192, -67.155
+Parishs: 2
+
+#### No Urbana Tiara
+
+Code: VE051202, Coordinates: 10.144, -67.168
+
+#### Santos Michelena
+
+Code: VE051201, Coordinates: 10.243, -67.149
+
+### Sucre
+
+Code: VE0513, Coordinates: 10.16, -67.449
+Parishs: 2
+
+#### No Urbana Bella Vista
+
+Code: VE051302, Coordinates: 10.136, -67.429
+
+#### Sucre
+
+Code: VE051301, Coordinates: 10.172, -67.45
+
+### Tovar
+
+Code: VE0514, Coordinates: 10.425, -67.391
+Parishs: 1
+
+#### Capital Tovar
+
+Code: VE051401, Coordinates: 10.425, -67.391
+
+### Urdaneta
+
+Code: VE0515, Coordinates: 9.617, -66.694
+Parishs: 4
+
+#### No Urbana las Peñitas (No Urbana las Penitas)
+
+Code: VE051502, Coordinates: 9.48, -66.642
+
+#### No Urbana San Francisco de Cara
+
+Code: VE051503, Coordinates: 9.641, -66.8
+
+#### No Urbana Taguay
+
+Code: VE051504, Coordinates: 9.813, -66.65
+
+#### Urdaneta
+
+Code: VE051501, Coordinates: 9.426, -66.841
+

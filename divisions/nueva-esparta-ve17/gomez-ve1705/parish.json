@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE170502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve170502"
+    },
+    "code": {
+      "id": "VE170502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1705",
+      "level": 2,
+      "name": {
+        "local": "Gómez",
+        "en": "Gomez",
+        "slug": "gomez-ve1705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1705",
+        "level": 2,
+        "name": {
+          "local": "Gómez",
+          "en": "Gomez",
+          "slug": "gomez-ve1705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.047",
+      "lon": "-63.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Gómez",
+      "en": "Capital Gomez",
+      "slug": "capital-gomez-ve170501"
+    },
+    "code": {
+      "id": "VE170501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1705",
+      "level": 2,
+      "name": {
+        "local": "Gómez",
+        "en": "Gomez",
+        "slug": "gomez-ve1705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1705",
+        "level": 2,
+        "name": {
+          "local": "Gómez",
+          "en": "Gomez",
+          "slug": "gomez-ve1705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.068",
+      "lon": "-63.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guevara",
+      "en": "Guevara",
+      "slug": "guevara-ve170503"
+    },
+    "code": {
+      "id": "VE170503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1705",
+      "level": 2,
+      "name": {
+        "local": "Gómez",
+        "en": "Gomez",
+        "slug": "gomez-ve1705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1705",
+        "level": 2,
+        "name": {
+          "local": "Gómez",
+          "en": "Gomez",
+          "slug": "gomez-ve1705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.044",
+      "lon": "-63.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Matasiete",
+      "en": "Matasiete",
+      "slug": "matasiete-ve170504"
+    },
+    "code": {
+      "id": "VE170504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1705",
+      "level": 2,
+      "name": {
+        "local": "Gómez",
+        "en": "Gomez",
+        "slug": "gomez-ve1705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1705",
+        "level": 2,
+        "name": {
+          "local": "Gómez",
+          "en": "Gomez",
+          "slug": "gomez-ve1705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.114",
+      "lon": "-63.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve170505"
+    },
+    "code": {
+      "id": "VE170505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1705",
+      "level": 2,
+      "name": {
+        "local": "Gómez",
+        "en": "Gomez",
+        "slug": "gomez-ve1705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1705",
+        "level": 2,
+        "name": {
+          "local": "Gómez",
+          "en": "Gomez",
+          "slug": "gomez-ve1705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.093",
+      "lon": "-63.946"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

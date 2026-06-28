@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE031501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San José de Guanipa",
+      "en": "Capital San Jose de Guanipa",
+      "slug": "capital-san-jose-de-guanipa-ve031501"
+    },
+    "code": {
+      "id": "VE031501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0315",
+      "level": 2,
+      "name": {
+        "local": "San José de Guanipa",
+        "en": "San Jose de Guanipa",
+        "slug": "san-jose-de-guanipa-ve0315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0315",
+        "level": 2,
+        "name": {
+          "local": "San José de Guanipa",
+          "en": "San Jose de Guanipa",
+          "slug": "san-jose-de-guanipa-ve0315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.745",
+      "lon": "-63.874"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

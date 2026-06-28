@@ -1,0 +1,331 @@
+[
+  {
+    "id": "VE0201",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Autónomo Alto Orinoco",
+      "en": "Autonomo Alto Orinoco",
+      "slug": "autonomo-alto-orinoco-ve0201"
+    },
+    "code": {
+      "id": "VE0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.823",
+      "lon": "-64.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0202",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Autónomo Atabapo",
+      "en": "Autonomo Atabapo",
+      "slug": "autonomo-atabapo-ve0202"
+    },
+    "code": {
+      "id": "VE0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.782",
+      "lon": "-66.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0203",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Autónomo Atures",
+      "en": "Autonomo Atures",
+      "slug": "autonomo-atures-ve0203"
+    },
+    "code": {
+      "id": "VE0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.721",
+      "lon": "-67.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0204",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Autónomo Autana",
+      "en": "Autonomo Autana",
+      "slug": "autonomo-autana-ve0204"
+    },
+    "code": {
+      "id": "VE0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.945",
+      "lon": "-67.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0205",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Autónomo Maroa",
+      "en": "Autonomo Maroa",
+      "slug": "autonomo-maroa-ve0205"
+    },
+    "code": {
+      "id": "VE0205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.614",
+      "lon": "-66.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0207",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Autónomo Rio Negro",
+      "en": "Autonomo Rio Negro",
+      "slug": "autonomo-rio-negro-ve0207"
+    },
+    "code": {
+      "id": "VE0207",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "1.76",
+      "lon": "-66.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0206",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manapiare",
+      "en": "Manapiare",
+      "slug": "manapiare-ve0206"
+    },
+    "code": {
+      "id": "VE0206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.034",
+      "lon": "-66.156"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

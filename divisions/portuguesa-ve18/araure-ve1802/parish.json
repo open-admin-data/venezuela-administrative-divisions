@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE180201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Araure",
+      "en": "Capital Araure",
+      "slug": "capital-araure-ve180201"
+    },
+    "code": {
+      "id": "VE180201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1802",
+      "level": 2,
+      "name": {
+        "local": "Araure",
+        "en": "Araure",
+        "slug": "araure-ve1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1802",
+        "level": 2,
+        "name": {
+          "local": "Araure",
+          "en": "Araure",
+          "slug": "araure-ve1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.658",
+      "lon": "-69.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rio Acarigua",
+      "en": "Rio Acarigua",
+      "slug": "rio-acarigua-ve180202"
+    },
+    "code": {
+      "id": "VE180202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1802",
+      "level": 2,
+      "name": {
+        "local": "Araure",
+        "en": "Araure",
+        "slug": "araure-ve1802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1802",
+        "level": 2,
+        "name": {
+          "local": "Araure",
+          "en": "Araure",
+          "slug": "araure-ve1802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.522",
+      "lon": "-69.341"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

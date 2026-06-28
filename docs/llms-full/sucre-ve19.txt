@@ -1,0 +1,312 @@
+# Sucre — Venezuela Administrative Divisions
+
+> 15 municipalitys, 57 parishs
+> Code: VE19
+> Coordinates: 10.399, -63.575
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Andrés Eloy Blanco
+
+Code: VE1901, Coordinates: 10.394, -63.34
+Parishs: 2
+
+#### Mariño (Marino)
+
+Code: VE190101, Coordinates: 10.504, -63.418
+
+#### Rómulo Gallegos (Romulo Gallegos)
+
+Code: VE190102, Coordinates: 10.258, -63.273
+
+### Andrés Mata (Andres Mata)
+
+Code: VE1902, Coordinates: 10.502, -63.332
+Parishs: 2
+
+#### San José de Aerocuar (San Jose de Aerocuar)
+
+Code: VE190201, Coordinates: 10.597, -63.354
+
+#### Tavera Acosta
+
+Code: VE190202, Coordinates: 10.462, -63.335
+
+### Arismendi
+
+Code: VE1903, Coordinates: 10.68, -63.045
+Parishs: 5
+
+#### Antonio José de Sucre (Antonio Jose de Sucre)
+
+Code: VE190302, Coordinates: 10.711, -62.67
+
+#### El Morro de Puerto Santo
+
+Code: VE190303, Coordinates: 10.713, -63.159
+
+#### Puerto Santo
+
+Code: VE190304, Coordinates: 10.667, -63.164
+
+#### Rio Caribe
+
+Code: VE190301, Coordinates: 10.668, -63.019
+
+#### San Juan de las Galdonas
+
+Code: VE190305, Coordinates: 10.692, -62.834
+
+### Benítez (Benitez)
+
+Code: VE1904, Coordinates: 10.33, -62.934
+Parishs: 6
+
+#### El Pilar
+
+Code: VE190401, Coordinates: 10.401, -63.127
+
+#### El Rincón (El Rincon)
+
+Code: VE190402, Coordinates: 10.576, -63.203
+
+#### General Francisco Antonio Vásquez (General  Francisco Antonio Vasquez)
+
+Code: VE190403, Coordinates: 10.572, -63.133
+
+#### Guaraunos
+
+Code: VE190404, Coordinates: 10.508, -63.05
+
+#### Tunapuicito
+
+Code: VE190405, Coordinates: 10.6, -63.137
+
+#### Unión (Union)
+
+Code: VE190406, Coordinates: 10.284, -62.853
+
+### Bermúdez (Bermudez)
+
+Code: VE1905, Coordinates: 10.613, -63.241
+Parishs: 5
+
+#### Bolívar (Bolivar)
+
+Code: VE190501, Coordinates: 10.657, -63.329
+
+#### Macarapana
+
+Code: VE190502, Coordinates: 10.65, -63.199
+
+#### Santa Catalina
+
+Code: VE190503, Coordinates: 10.603, -63.246
+
+#### Santa Rosa
+
+Code: VE190504, Coordinates: 10.645, -63.229
+
+#### Santa Teresa
+
+Code: VE190505, Coordinates: 10.677, -63.211
+
+### Bolívar (Bolivar)
+
+Code: VE1906, Coordinates: 10.398, -63.944
+Parishs: 1
+
+#### Capital Bolívar (Capital Bolivar)
+
+Code: VE190601, Coordinates: 10.398, -63.944
+
+### Cajigal
+
+Code: VE1907, Coordinates: 10.609, -62.814
+Parishs: 3
+
+#### El Paujil
+
+Code: VE190702, Coordinates: 10.612, -62.736
+
+#### Libertad
+
+Code: VE190703, Coordinates: 10.611, -62.885
+
+#### Yaguaraparo
+
+Code: VE190701, Coordinates: 10.593, -62.811
+
+### Cruz Salmerón Acosta (Cruz Salmeron Acosta)
+
+Code: VE1908, Coordinates: 10.606, -64.004
+Parishs: 3
+
+#### Araya
+
+Code: VE190801, Coordinates: 10.601, -64.171
+
+#### Chacopata
+
+Code: VE190802, Coordinates: 10.618, -63.854
+
+#### Manicuare
+
+Code: VE190803, Coordinates: 10.56, -64.212
+
+### Libertador
+
+Code: VE1909, Coordinates: 10.542, -62.986
+Parishs: 2
+
+#### Campo Elías (Campo Elias)
+
+Code: VE190902, Coordinates: 10.545, -62.943
+
+#### Tunapuy
+
+Code: VE190901, Coordinates: 10.515, -63
+
+### Mariño (Marino)
+
+Code: VE1910, Coordinates: 10.624, -62.576
+Parishs: 5
+
+#### Campo Claro
+
+Code: VE191002, Coordinates: 10.601, -62.543
+
+#### Irapa
+
+Code: VE191001, Coordinates: 10.627, -62.644
+
+#### Marabal
+
+Code: VE191003, Coordinates: 10.655, -62.57
+
+#### San Antonio de Irapa
+
+Code: VE191004, Coordinates: 10.626, -62.506
+
+#### Soro
+
+Code: VE191005, Coordinates: 10.614, -62.465
+
+### Mejía (Mejia)
+
+Code: VE1911, Coordinates: 10.384, -63.778
+Parishs: 1
+
+#### Capital Mejía (Capital Mejia)
+
+Code: VE191101, Coordinates: 10.384, -63.778
+
+### Montes
+
+Code: VE1912, Coordinates: 10.227, -63.899
+Parishs: 6
+
+#### Arenas
+
+Code: VE191202, Coordinates: 10.266, -64.009
+
+#### Aricagua
+
+Code: VE191203, Coordinates: 10.243, -63.81
+
+#### Cocollar
+
+Code: VE191204, Coordinates: 10.167, -63.831
+
+#### Cumanacoa
+
+Code: VE191201, Coordinates: 10.212, -64.014
+
+#### San Fernando
+
+Code: VE191205, Coordinates: 10.233, -64.072
+
+#### San Lorenzo
+
+Code: VE191206, Coordinates: 10.165, -63.939
+
+### Ribero
+
+Code: VE1913, Coordinates: 10.423, -63.537
+Parishs: 5
+
+#### Cariaco
+
+Code: VE191301, Coordinates: 10.523, -63.608
+
+#### Catuaro
+
+Code: VE191302, Coordinates: 10.378, -63.442
+
+#### Rendón (Rendon)
+
+Code: VE191303, Coordinates: 10.428, -63.644
+
+#### Santa Cruz
+
+Code: VE191304, Coordinates: 10.33, -63.678
+
+#### Santa María (Santa Maria)
+
+Code: VE191305, Coordinates: 10.263, -63.625
+
+### Sucre
+
+Code: VE1914, Coordinates: 10.271, -64.262
+Parishs: 7
+
+#### Altagracia
+
+Code: VE191401, Coordinates: 10.429, -64.175
+
+#### Ayacucho
+
+Code: VE191402, Coordinates: 10.38, -64.271
+
+#### Gran Mariscal los Altos de Sucre
+
+Code: VE191407, Coordinates: 10.162, -64.358
+
+#### Raúl Leoni los Puertos de Santa Fé (Raul Leoni los Puertos de Santa Fe)
+
+Code: VE191406, Coordinates: 10.247, -64.377
+
+#### San Juan
+
+Code: VE191405, Coordinates: 10.233, -64.179
+
+#### Santa Inés (Santa Ines)
+
+Code: VE191403, Coordinates: 10.408, -64.1
+
+#### Valentín Valiente (Valentin Valiente)
+
+Code: VE191404, Coordinates: 10.425, -64.064
+
+### Valdez
+
+Code: VE1915, Coordinates: 10.635, -62.356
+Parishs: 4
+
+#### Bideau
+
+Code: VE191502, Coordinates: 10.654, -62.215
+
+#### Cristóbal Colon (Cristobal Colon)
+
+Code: VE191503, Coordinates: 10.684, -61.977
+
+#### Guiria
+
+Code: VE191501, Coordinates: 10.616, -62.324
+
+#### Punta de Piedras
+
+Code: VE191504, Coordinates: 10.615, -62.417
+

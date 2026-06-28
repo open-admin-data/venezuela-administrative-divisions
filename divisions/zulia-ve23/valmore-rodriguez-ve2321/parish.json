@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE232101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Victoria",
+      "en": "La Victoria",
+      "slug": "la-victoria-ve232101"
+    },
+    "code": {
+      "id": "VE232101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2321",
+      "level": 2,
+      "name": {
+        "local": "Valmore Rodríguez",
+        "en": "Valmore Rodriguez",
+        "slug": "valmore-rodriguez-ve2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2321",
+        "level": 2,
+        "name": {
+          "local": "Valmore Rodríguez",
+          "en": "Valmore Rodriguez",
+          "slug": "valmore-rodriguez-ve2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.95",
+      "lon": "-71.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rafael Urdaneta",
+      "en": "Rafael Urdaneta",
+      "slug": "rafael-urdaneta-ve232102"
+    },
+    "code": {
+      "id": "VE232102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2321",
+      "level": 2,
+      "name": {
+        "local": "Valmore Rodríguez",
+        "en": "Valmore Rodriguez",
+        "slug": "valmore-rodriguez-ve2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2321",
+        "level": 2,
+        "name": {
+          "local": "Valmore Rodríguez",
+          "en": "Valmore Rodriguez",
+          "slug": "valmore-rodriguez-ve2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.026",
+      "lon": "-71.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Raúl Cuenca",
+      "en": "Raul Cuenca",
+      "slug": "raul-cuenca-ve232103"
+    },
+    "code": {
+      "id": "VE232103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2321",
+      "level": 2,
+      "name": {
+        "local": "Valmore Rodríguez",
+        "en": "Valmore Rodriguez",
+        "slug": "valmore-rodriguez-ve2321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2321",
+        "level": 2,
+        "name": {
+          "local": "Valmore Rodríguez",
+          "en": "Valmore Rodriguez",
+          "slug": "valmore-rodriguez-ve2321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.24",
+      "lon": "-70.939"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

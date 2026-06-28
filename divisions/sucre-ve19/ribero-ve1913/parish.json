@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE191301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cariaco",
+      "en": "Cariaco",
+      "slug": "cariaco-ve191301"
+    },
+    "code": {
+      "id": "VE191301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1913",
+      "level": 2,
+      "name": {
+        "local": "Ribero",
+        "en": "Ribero",
+        "slug": "ribero-ve1913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1913",
+        "level": 2,
+        "name": {
+          "local": "Ribero",
+          "en": "Ribero",
+          "slug": "ribero-ve1913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.523",
+      "lon": "-63.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Catuaro",
+      "en": "Catuaro",
+      "slug": "catuaro-ve191302"
+    },
+    "code": {
+      "id": "VE191302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1913",
+      "level": 2,
+      "name": {
+        "local": "Ribero",
+        "en": "Ribero",
+        "slug": "ribero-ve1913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1913",
+        "level": 2,
+        "name": {
+          "local": "Ribero",
+          "en": "Ribero",
+          "slug": "ribero-ve1913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.378",
+      "lon": "-63.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rendón",
+      "en": "Rendon",
+      "slug": "rendon-ve191303"
+    },
+    "code": {
+      "id": "VE191303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1913",
+      "level": 2,
+      "name": {
+        "local": "Ribero",
+        "en": "Ribero",
+        "slug": "ribero-ve1913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1913",
+        "level": 2,
+        "name": {
+          "local": "Ribero",
+          "en": "Ribero",
+          "slug": "ribero-ve1913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.428",
+      "lon": "-63.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ve191304"
+    },
+    "code": {
+      "id": "VE191304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1913",
+      "level": 2,
+      "name": {
+        "local": "Ribero",
+        "en": "Ribero",
+        "slug": "ribero-ve1913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1913",
+        "level": 2,
+        "name": {
+          "local": "Ribero",
+          "en": "Ribero",
+          "slug": "ribero-ve1913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.33",
+      "lon": "-63.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-ve191305"
+    },
+    "code": {
+      "id": "VE191305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1913",
+      "level": 2,
+      "name": {
+        "local": "Ribero",
+        "en": "Ribero",
+        "slug": "ribero-ve1913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1913",
+        "level": 2,
+        "name": {
+          "local": "Ribero",
+          "en": "Ribero",
+          "slug": "ribero-ve1913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.263",
+      "lon": "-63.625"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

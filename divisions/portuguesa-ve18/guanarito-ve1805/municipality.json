@@ -1,0 +1,47 @@
+{
+  "id": "VE1805",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Guanarito",
+    "en": "Guanarito",
+    "slug": "guanarito-ve1805"
+  },
+  "code": {
+    "id": "VE1805",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE18",
+    "level": 1,
+    "name": {
+      "local": "Portuguesa",
+      "en": "Portuguesa",
+      "slug": "portuguesa-ve18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.443",
+    "lon": "-68.881"
+  },
+  "metadata": {},
+  "source": {}
+}

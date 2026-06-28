@@ -1,0 +1,434 @@
+[
+  {
+    "id": "VE130502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve130502"
+    },
+    "code": {
+      "id": "VE130502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.611",
+      "lon": "-69.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve130501"
+    },
+    "code": {
+      "id": "VE130501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.833",
+      "lon": "-69.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guárico",
+      "en": "Guarico",
+      "slug": "guarico-ve130503"
+    },
+    "code": {
+      "id": "VE130503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.599",
+      "lon": "-69.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Hilario Luna y Luna",
+      "en": "Hilario Luna y Luna",
+      "slug": "hilario-luna-y-luna-ve130504"
+    },
+    "code": {
+      "id": "VE130504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.481",
+      "lon": "-69.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Humocaro Alto",
+      "en": "Humocaro Alto",
+      "slug": "humocaro-alto-ve130505"
+    },
+    "code": {
+      "id": "VE130505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.575",
+      "lon": "-70.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130506",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Humocaro Bajo",
+      "en": "Humocaro Bajo",
+      "slug": "humocaro-bajo-ve130506"
+    },
+    "code": {
+      "id": "VE130506",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.681",
+      "lon": "-69.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130507",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Candelaria",
+      "en": "La Candelaria",
+      "slug": "la-candelaria-ve130507"
+    },
+    "code": {
+      "id": "VE130507",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.453",
+      "lon": "-70.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130508",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Moran",
+      "en": "Moran",
+      "slug": "moran-ve130508"
+    },
+    "code": {
+      "id": "VE130508",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1305",
+      "level": 2,
+      "name": {
+        "local": "Moran",
+        "en": "Moran",
+        "slug": "moran-ve1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1305",
+        "level": 2,
+        "name": {
+          "local": "Moran",
+          "en": "Moran",
+          "slug": "moran-ve1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.829",
+      "lon": "-69.975"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

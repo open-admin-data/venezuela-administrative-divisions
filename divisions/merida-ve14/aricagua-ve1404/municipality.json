@@ -1,0 +1,47 @@
+{
+  "id": "VE1404",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Aricagua",
+    "en": "Aricagua",
+    "slug": "aricagua-ve1404"
+  },
+  "code": {
+    "id": "VE1404",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.145",
+    "lon": "-71.153"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "VE0704",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Gran Sabana",
+    "en": "Gran Sabana",
+    "slug": "gran-sabana-ve0704"
+  },
+  "code": {
+    "id": "VE0704",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE07",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.203",
+    "lon": "-61.599"
+  },
+  "metadata": {},
+  "source": {}
+}

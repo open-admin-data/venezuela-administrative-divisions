@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE040702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Recreo",
+      "en": "El Recreo",
+      "slug": "el-recreo-ve040702"
+    },
+    "code": {
+      "id": "VE040702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0407",
+      "level": 2,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-ve0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0407",
+        "level": 2,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-ve0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.823",
+      "lon": "-67.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Peñalver",
+      "en": "Penalver",
+      "slug": "penalver-ve040703"
+    },
+    "code": {
+      "id": "VE040703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0407",
+      "level": 2,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-ve0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0407",
+        "level": 2,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-ve0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.625",
+      "lon": "-66.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael de Atamaica",
+      "en": "San Rafael de Atamaica",
+      "slug": "san-rafael-de-atamaica-ve040704"
+    },
+    "code": {
+      "id": "VE040704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0407",
+      "level": 2,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-ve0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0407",
+        "level": 2,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-ve0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.411",
+      "lon": "-66.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana San Fernando de Apure",
+      "en": "Urbana San Fernando de Apure",
+      "slug": "urbana-san-fernando-de-apure-ve040701"
+    },
+    "code": {
+      "id": "VE040701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0407",
+      "level": 2,
+      "name": {
+        "local": "San Fernando",
+        "en": "San Fernando",
+        "slug": "san-fernando-ve0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0407",
+        "level": 2,
+        "name": {
+          "local": "San Fernando",
+          "en": "San Fernando",
+          "slug": "san-fernando-ve0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.775",
+      "lon": "-67.445"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE050503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana las Guacamayas",
+      "en": "No Urbana las Guacamayas",
+      "slug": "no-urbana-las-guacamayas-ve050503"
+    },
+    "code": {
+      "id": "VE050503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0505",
+      "level": 2,
+      "name": {
+        "local": "José Félix Ribas",
+        "en": "Jose Felix Ribas",
+        "slug": "jose-felix-ribas-ve0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0505",
+        "level": 2,
+        "name": {
+          "local": "José Félix Ribas",
+          "en": "Jose Felix Ribas",
+          "slug": "jose-felix-ribas-ve0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.2",
+      "lon": "-67.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Pao de Zarate",
+      "en": "No Urbana Pao de Zarate",
+      "slug": "no-urbana-pao-de-zarate-ve050504"
+    },
+    "code": {
+      "id": "VE050504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0505",
+      "level": 2,
+      "name": {
+        "local": "José Félix Ribas",
+        "en": "Jose Felix Ribas",
+        "slug": "jose-felix-ribas-ve0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0505",
+        "level": 2,
+        "name": {
+          "local": "José Félix Ribas",
+          "en": "Jose Felix Ribas",
+          "slug": "jose-felix-ribas-ve0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.133",
+      "lon": "-67.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Zuata",
+      "en": "No Urbana Zuata",
+      "slug": "no-urbana-zuata-ve050505"
+    },
+    "code": {
+      "id": "VE050505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0505",
+      "level": 2,
+      "name": {
+        "local": "José Félix Ribas",
+        "en": "Jose Felix Ribas",
+        "slug": "jose-felix-ribas-ve0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0505",
+        "level": 2,
+        "name": {
+          "local": "José Félix Ribas",
+          "en": "Jose Felix Ribas",
+          "slug": "jose-felix-ribas-ve0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.172",
+      "lon": "-67.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Castor Nieves Ríos",
+      "en": "Urbana Castor Nieves Rios",
+      "slug": "urbana-castor-nieves-rios-ve050502"
+    },
+    "code": {
+      "id": "VE050502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0505",
+      "level": 2,
+      "name": {
+        "local": "José Félix Ribas",
+        "en": "Jose Felix Ribas",
+        "slug": "jose-felix-ribas-ve0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0505",
+        "level": 2,
+        "name": {
+          "local": "José Félix Ribas",
+          "en": "Jose Felix Ribas",
+          "slug": "jose-felix-ribas-ve0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.273",
+      "lon": "-67.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Juan Vicente Bolívar y Ponte",
+      "en": "Urbana Juan Vicente Bolivar y Ponte",
+      "slug": "urbana-juan-vicente-bolivar-y-ponte-ve050501"
+    },
+    "code": {
+      "id": "VE050501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0505",
+      "level": 2,
+      "name": {
+        "local": "José Félix Ribas",
+        "en": "Jose Felix Ribas",
+        "slug": "jose-felix-ribas-ve0505"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0505",
+        "level": 2,
+        "name": {
+          "local": "José Félix Ribas",
+          "en": "Jose Felix Ribas",
+          "slug": "jose-felix-ribas-ve0505"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.273",
+      "lon": "-67.358"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

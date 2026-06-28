@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE090701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rómulo Gallegos",
+      "en": "Romulo Gallegos",
+      "slug": "romulo-gallegos-ve090701"
+    },
+    "code": {
+      "id": "VE090701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0907",
+      "level": 2,
+      "name": {
+        "local": "Rómulo Gallegos",
+        "en": "Rómulo Gallegos",
+        "slug": "rmulo-gallegos-ve0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0907",
+        "level": 2,
+        "name": {
+          "local": "Rómulo Gallegos",
+          "en": "Rómulo Gallegos",
+          "slug": "rmulo-gallegos-ve0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.337",
+      "lon": "-68.489"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

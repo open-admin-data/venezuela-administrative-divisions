@@ -1,0 +1,47 @@
+{
+  "id": "VE2312",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Mara",
+    "en": "Mara",
+    "slug": "mara-ve2312"
+  },
+  "code": {
+    "id": "VE2312",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.932",
+    "lon": "-72.139"
+  },
+  "metadata": {},
+  "source": {}
+}

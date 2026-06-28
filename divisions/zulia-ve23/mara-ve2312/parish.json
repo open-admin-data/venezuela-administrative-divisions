@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE231202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Sierrita",
+      "en": "La Sierrita",
+      "slug": "la-sierrita-ve231202"
+    },
+    "code": {
+      "id": "VE231202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.804",
+      "lon": "-71.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Parcelas",
+      "en": "Las Parcelas",
+      "slug": "las-parcelas-ve231203"
+    },
+    "code": {
+      "id": "VE231203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.96",
+      "lon": "-71.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Luis de Vicente",
+      "en": "Luis de Vicente",
+      "slug": "luis-de-vicente-ve231204"
+    },
+    "code": {
+      "id": "VE231204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.985",
+      "lon": "-72.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monseñor Marcos Sergio Godoy",
+      "en": "Monsenor Marcos Sergio Godoy",
+      "slug": "monsenor-marcos-sergio-godoy-ve231205"
+    },
+    "code": {
+      "id": "VE231205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.845",
+      "lon": "-72.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231206",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ricaurte",
+      "en": "Ricaurte",
+      "slug": "ricaurte-ve231206"
+    },
+    "code": {
+      "id": "VE231206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.805",
+      "lon": "-71.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-ve231201"
+    },
+    "code": {
+      "id": "VE231201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.929",
+      "lon": "-71.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231207",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tamare",
+      "en": "Tamare",
+      "slug": "tamare-ve231207"
+    },
+    "code": {
+      "id": "VE231207",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2312",
+      "level": 2,
+      "name": {
+        "local": "Mara",
+        "en": "Mara",
+        "slug": "mara-ve2312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2312",
+        "level": 2,
+        "name": {
+          "local": "Mara",
+          "en": "Mara",
+          "slug": "mara-ve2312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.862",
+      "lon": "-71.744"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

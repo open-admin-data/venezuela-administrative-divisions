@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE220901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Nirgua",
+      "en": "Nirgua",
+      "slug": "nirgua-ve220901"
+    },
+    "code": {
+      "id": "VE220901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2209",
+      "level": 2,
+      "name": {
+        "local": "Nirgua",
+        "en": "Nirgua",
+        "slug": "nirgua-ve2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2209",
+        "level": 2,
+        "name": {
+          "local": "Nirgua",
+          "en": "Nirgua",
+          "slug": "nirgua-ve2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.034",
+      "lon": "-68.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE220902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Salom",
+      "en": "Salom",
+      "slug": "salom-ve220902"
+    },
+    "code": {
+      "id": "VE220902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2209",
+      "level": 2,
+      "name": {
+        "local": "Nirgua",
+        "en": "Nirgua",
+        "slug": "nirgua-ve2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2209",
+        "level": 2,
+        "name": {
+          "local": "Nirgua",
+          "en": "Nirgua",
+          "slug": "nirgua-ve2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.147",
+      "lon": "-68.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE220903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Temerla",
+      "en": "Temerla",
+      "slug": "temerla-ve220903"
+    },
+    "code": {
+      "id": "VE220903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2209",
+      "level": 2,
+      "name": {
+        "local": "Nirgua",
+        "en": "Nirgua",
+        "slug": "nirgua-ve2209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2209",
+        "level": 2,
+        "name": {
+          "local": "Nirgua",
+          "en": "Nirgua",
+          "slug": "nirgua-ve2209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.284",
+      "lon": "-68.43"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

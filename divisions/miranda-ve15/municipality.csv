@@ -1,0 +1,22 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE1501,Acevedo,Acevedo,acevedo-ve1501,VE1501,8,10.237,-66.31
+VE1502,Andrés Bello,Andres Bello,andres-bello-ve1502,VE1502,2,10.294,-66.016
+VE1503,Baruta,Baruta,baruta-ve1503,VE1503,3,10.416,-66.873
+VE1510,Bolivariano Guaicaipuro,Bolivariano Guaicaipuro,bolivariano-guaicaipuro-ve1510,VE1510,7,10.248,-67
+VE1504,Brión,Brion,brion-ve1504,VE1504,3,10.51,-66.218
+VE1505,Buroz,Buroz,buroz-ve1505,VE1505,1,10.325,-66.129
+VE1506,Carrizal,Carrizal,carrizal-ve1506,VE1506,1,10.351,-66.984
+VE1507,Chacao,Chacao,chacao-ve1507,VE1507,1,10.516,-66.851
+VE1508,Cristóbal Rojas,Cristobal Rojas,cristobal-rojas-ve1508,VE1508,2,10.249,-66.832
+VE1509,El Hatillo,El Hatillo,el-hatillo-ve1509,VE1509,1,10.407,-66.797
+VE1511,Independencia,Independencia,independencia-ve1511,VE1511,2,10.177,-66.586
+VE1512,Lander,Lander,lander-ve1512,VE1512,3,10.079,-66.71
+VE1513,Los Salías,Los Salias,los-salias-ve1513,VE1513,1,10.385,-66.959
+VE1514,Páez,Paez,paez-ve1514,VE1514,5,10.163,-65.97
+VE1515,Paz Castillo,Paz Castillo,paz-castillo-ve1515,VE1515,1,10.317,-66.658
+VE1516,Pedro Gual,Pedro Gual,pedro-gual-ve1516,VE1516,2,10.08,-65.68
+VE1517,Plaza,Plaza,plaza-ve1517,VE1517,1,10.473,-66.652
+VE1518,Simón Bolívar,Simón Bolívar,simn-bolvar-ve1518,VE1518,2,10.178,-66.729
+VE1519,Sucre,Sucre,sucre-ve1519,VE1519,5,10.471,-66.771
+VE1520,Urdaneta,Urdaneta,urdaneta-ve1520,VE1520,2,10.118,-66.914
+VE1521,Zamora,Zamora,zamora-ve1521,VE1521,2,10.437,-66.499

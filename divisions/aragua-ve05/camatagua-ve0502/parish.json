@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE050201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Camatagua",
+      "en": "Camatagua",
+      "slug": "camatagua-ve050201"
+    },
+    "code": {
+      "id": "VE050201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0502",
+      "level": 2,
+      "name": {
+        "local": "Camatagua",
+        "en": "Camatagua",
+        "slug": "camatagua-ve0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0502",
+        "level": 2,
+        "name": {
+          "local": "Camatagua",
+          "en": "Camatagua",
+          "slug": "camatagua-ve0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.787",
+      "lon": "-66.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Carmen de Cura",
+      "en": "No Urbana Carmen de Cura",
+      "slug": "no-urbana-carmen-de-cura-ve050202"
+    },
+    "code": {
+      "id": "VE050202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0502",
+      "level": 2,
+      "name": {
+        "local": "Camatagua",
+        "en": "Camatagua",
+        "slug": "camatagua-ve0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0502",
+        "level": 2,
+        "name": {
+          "local": "Camatagua",
+          "en": "Camatagua",
+          "slug": "camatagua-ve0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.857",
+      "lon": "-66.768"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

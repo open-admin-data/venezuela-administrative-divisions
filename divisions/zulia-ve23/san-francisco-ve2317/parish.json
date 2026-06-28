@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE231703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Domitila Flores",
+      "en": "Domitila Flores",
+      "slug": "domitila-flores-ve231703"
+    },
+    "code": {
+      "id": "VE231703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.546",
+      "lon": "-71.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Bajo",
+      "en": "El Bajo",
+      "slug": "el-bajo-ve231702"
+    },
+    "code": {
+      "id": "VE231702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.522",
+      "lon": "-71.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco Ochoa",
+      "en": "Francisco Ochoa",
+      "slug": "francisco-ochoa-ve231704"
+    },
+    "code": {
+      "id": "VE231704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.585",
+      "lon": "-71.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231707",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Domingo Rus",
+      "en": "Jose Domingo Rus",
+      "slug": "jose-domingo-rus-ve231707"
+    },
+    "code": {
+      "id": "VE231707",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.529",
+      "lon": "-71.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231705",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Cortijos",
+      "en": "Los Cortijos",
+      "slug": "los-cortijos-ve231705"
+    },
+    "code": {
+      "id": "VE231705",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.526",
+      "lon": "-71.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231706",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Marcial Hernández",
+      "en": "Marcial Hernandez",
+      "slug": "marcial-hernandez-ve231706"
+    },
+    "code": {
+      "id": "VE231706",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.566",
+      "lon": "-71.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve231701"
+    },
+    "code": {
+      "id": "VE231701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2317",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve2317"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2317",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve2317"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.556",
+      "lon": "-71.632"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "VE130308",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aguedo Felipe Alvarado",
+      "en": "Aguedo Felipe Alvarado",
+      "slug": "aguedo-felipe-alvarado-ve130308"
+    },
+    "code": {
+      "id": "VE130308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.313",
+      "lon": "-69.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130309",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Buena Vista",
+      "en": "Buena Vista",
+      "slug": "buena-vista-ve130309"
+    },
+    "code": {
+      "id": "VE130309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.838",
+      "lon": "-69.456"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Catedral",
+      "en": "Catedral",
+      "slug": "catedral-ve130301"
+    },
+    "code": {
+      "id": "VE130301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.081",
+      "lon": "-69.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-ve130302"
+    },
+    "code": {
+      "id": "VE130302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.054",
+      "lon": "-69.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Cují",
+      "en": "El Cuji",
+      "slug": "el-cuji-ve130303"
+    },
+    "code": {
+      "id": "VE130303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.192",
+      "lon": "-69.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan de Villegas",
+      "en": "Juan de Villegas",
+      "slug": "juan-de-villegas-ve130304"
+    },
+    "code": {
+      "id": "VE130304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.032",
+      "lon": "-69.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130310",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juárez",
+      "en": "Juarez",
+      "slug": "juarez-ve130310"
+    },
+    "code": {
+      "id": "VE130310",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.88",
+      "lon": "-69.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-ve130305"
+    },
+    "code": {
+      "id": "VE130305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.104",
+      "lon": "-69.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130306",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tamaca",
+      "en": "Tamaca",
+      "slug": "tamaca-ve130306"
+    },
+    "code": {
+      "id": "VE130306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.275",
+      "lon": "-69.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130307",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Unión",
+      "en": "Union",
+      "slug": "union-ve130307"
+    },
+    "code": {
+      "id": "VE130307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1303",
+      "level": 2,
+      "name": {
+        "local": "Iribarren",
+        "en": "Iribarren",
+        "slug": "iribarren-ve1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1303",
+        "level": 2,
+        "name": {
+          "local": "Iribarren",
+          "en": "Iribarren",
+          "slug": "iribarren-ve1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.136",
+      "lon": "-69.394"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

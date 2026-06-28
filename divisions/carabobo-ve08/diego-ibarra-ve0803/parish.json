@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE080301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Aguas Calientes",
+      "en": "Urbana Aguas Calientes",
+      "slug": "urbana-aguas-calientes-ve080301"
+    },
+    "code": {
+      "id": "VE080301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0803",
+      "level": 2,
+      "name": {
+        "local": "Diego Ibarra",
+        "en": "Diego Ibarra",
+        "slug": "diego-ibarra-ve0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0803",
+        "level": 2,
+        "name": {
+          "local": "Diego Ibarra",
+          "en": "Diego Ibarra",
+          "slug": "diego-ibarra-ve0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.289",
+      "lon": "-67.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Mariara",
+      "en": "Urbana Mariara",
+      "slug": "urbana-mariara-ve080302"
+    },
+    "code": {
+      "id": "VE080302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0803",
+      "level": 2,
+      "name": {
+        "local": "Diego Ibarra",
+        "en": "Diego Ibarra",
+        "slug": "diego-ibarra-ve0803"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0803",
+        "level": 2,
+        "name": {
+          "local": "Diego Ibarra",
+          "en": "Diego Ibarra",
+          "slug": "diego-ibarra-ve0803"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.301",
+      "lon": "-67.716"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

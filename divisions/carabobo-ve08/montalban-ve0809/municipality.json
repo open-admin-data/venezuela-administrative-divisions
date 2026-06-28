@@ -1,0 +1,47 @@
+{
+  "id": "VE0809",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Montalbán",
+    "en": "Montalban",
+    "slug": "montalban-ve0809"
+  },
+  "code": {
+    "id": "VE0809",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE08",
+    "level": 1,
+    "name": {
+      "local": "Carabobo",
+      "en": "Carabobo",
+      "slug": "carabobo-ve08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.212",
+    "lon": "-68.321"
+  },
+  "metadata": {},
+  "source": {}
+}

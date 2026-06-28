@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE151601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cupira",
+      "en": "Cupira",
+      "slug": "cupira-ve151601"
+    },
+    "code": {
+      "id": "VE151601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1516",
+      "level": 2,
+      "name": {
+        "local": "Pedro Gual",
+        "en": "Pedro Gual",
+        "slug": "pedro-gual-ve1516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1516",
+        "level": 2,
+        "name": {
+          "local": "Pedro Gual",
+          "en": "Pedro Gual",
+          "slug": "pedro-gual-ve1516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.074",
+      "lon": "-65.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Machurucuto",
+      "en": "Machurucuto",
+      "slug": "machurucuto-ve151602"
+    },
+    "code": {
+      "id": "VE151602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1516",
+      "level": 2,
+      "name": {
+        "local": "Pedro Gual",
+        "en": "Pedro Gual",
+        "slug": "pedro-gual-ve1516"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1516",
+        "level": 2,
+        "name": {
+          "local": "Pedro Gual",
+          "en": "Pedro Gual",
+          "slug": "pedro-gual-ve1516"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.194",
+      "lon": "-65.658"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

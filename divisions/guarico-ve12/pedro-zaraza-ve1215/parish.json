@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE121501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Zaraza",
+      "en": "Capital Zaraza",
+      "slug": "capital-zaraza-ve121501"
+    },
+    "code": {
+      "id": "VE121501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1215",
+      "level": 2,
+      "name": {
+        "local": "Pedro Zaraza",
+        "en": "Pedro Zaraza",
+        "slug": "pedro-zaraza-ve1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1215",
+        "level": 2,
+        "name": {
+          "local": "Pedro Zaraza",
+          "en": "Pedro Zaraza",
+          "slug": "pedro-zaraza-ve1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.182",
+      "lon": "-65.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE121502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de Unare",
+      "en": "San Jose de Unare",
+      "slug": "san-jose-de-unare-ve121502"
+    },
+    "code": {
+      "id": "VE121502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1215",
+      "level": 2,
+      "name": {
+        "local": "Pedro Zaraza",
+        "en": "Pedro Zaraza",
+        "slug": "pedro-zaraza-ve1215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1215",
+        "level": 2,
+        "name": {
+          "local": "Pedro Zaraza",
+          "en": "Pedro Zaraza",
+          "slug": "pedro-zaraza-ve1215"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.538",
+      "lon": "-65.395"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

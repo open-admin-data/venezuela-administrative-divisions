@@ -1,0 +1,47 @@
+{
+  "id": "VE1114",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Miranda",
+    "en": "Miranda",
+    "slug": "miranda-ve1114"
+  },
+  "code": {
+    "id": "VE1114",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE11",
+    "level": 1,
+    "name": {
+      "local": "Falcón",
+      "en": "Falcon",
+      "slug": "falcon-ve11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.335",
+    "lon": "-69.86"
+  },
+  "metadata": {},
+  "source": {}
+}

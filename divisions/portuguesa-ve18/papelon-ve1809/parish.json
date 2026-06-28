@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE180902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caño Delgadito",
+      "en": "Cano Delgadito",
+      "slug": "cano-delgadito-ve180902"
+    },
+    "code": {
+      "id": "VE180902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1809",
+      "level": 2,
+      "name": {
+        "local": "Papelón",
+        "en": "Papelon",
+        "slug": "papelon-ve1809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1809",
+        "level": 2,
+        "name": {
+          "local": "Papelón",
+          "en": "Papelon",
+          "slug": "papelon-ve1809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.801",
+      "lon": "-69.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Papelón",
+      "en": "Capital Papelon",
+      "slug": "capital-papelon-ve180901"
+    },
+    "code": {
+      "id": "VE180901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1809",
+      "level": 2,
+      "name": {
+        "local": "Papelón",
+        "en": "Papelon",
+        "slug": "papelon-ve1809"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1809",
+        "level": 2,
+        "name": {
+          "local": "Papelón",
+          "en": "Papelon",
+          "slug": "papelon-ve1809"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.89",
+      "lon": "-69.262"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

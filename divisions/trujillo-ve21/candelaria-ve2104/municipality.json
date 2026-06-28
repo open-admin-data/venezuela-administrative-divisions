@@ -1,0 +1,47 @@
+{
+  "id": "VE2104",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Candelaria",
+    "en": "Candelaria",
+    "slug": "candelaria-ve2104"
+  },
+  "code": {
+    "id": "VE2104",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.656",
+    "lon": "-70.481"
+  },
+  "metadata": {},
+  "source": {}
+}

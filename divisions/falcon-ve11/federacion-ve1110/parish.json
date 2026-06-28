@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE111002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Larga",
+      "en": "Agua Larga",
+      "slug": "agua-larga-ve111002"
+    },
+    "code": {
+      "id": "VE111002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1110",
+      "level": 2,
+      "name": {
+        "local": "Federación",
+        "en": "Federacion",
+        "slug": "federacion-ve1110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1110",
+        "level": 2,
+        "name": {
+          "local": "Federación",
+          "en": "Federacion",
+          "slug": "federacion-ve1110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.851",
+      "lon": "-69.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Churuguara",
+      "en": "Churuguara",
+      "slug": "churuguara-ve111001"
+    },
+    "code": {
+      "id": "VE111001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1110",
+      "level": 2,
+      "name": {
+        "local": "Federación",
+        "en": "Federacion",
+        "slug": "federacion-ve1110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1110",
+        "level": 2,
+        "name": {
+          "local": "Federación",
+          "en": "Federacion",
+          "slug": "federacion-ve1110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.832",
+      "lon": "-69.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Paují",
+      "en": "El Pauji",
+      "slug": "el-pauji-ve111003"
+    },
+    "code": {
+      "id": "VE111003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1110",
+      "level": 2,
+      "name": {
+        "local": "Federación",
+        "en": "Federacion",
+        "slug": "federacion-ve1110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1110",
+        "level": 2,
+        "name": {
+          "local": "Federación",
+          "en": "Federacion",
+          "slug": "federacion-ve1110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.793",
+      "lon": "-69.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve111004"
+    },
+    "code": {
+      "id": "VE111004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1110",
+      "level": 2,
+      "name": {
+        "local": "Federación",
+        "en": "Federacion",
+        "slug": "federacion-ve1110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1110",
+        "level": 2,
+        "name": {
+          "local": "Federación",
+          "en": "Federacion",
+          "slug": "federacion-ve1110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.758",
+      "lon": "-69.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Maparari",
+      "en": "Maparari",
+      "slug": "maparari-ve111005"
+    },
+    "code": {
+      "id": "VE111005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1110",
+      "level": 2,
+      "name": {
+        "local": "Federación",
+        "en": "Federacion",
+        "slug": "federacion-ve1110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1110",
+        "level": 2,
+        "name": {
+          "local": "Federación",
+          "en": "Federacion",
+          "slug": "federacion-ve1110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.815",
+      "lon": "-69.398"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

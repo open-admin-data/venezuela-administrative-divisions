@@ -1,0 +1,47 @@
+{
+  "id": "VE2317",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Francisco",
+    "en": "San Francisco",
+    "slug": "san-francisco-ve2317"
+  },
+  "code": {
+    "id": "VE2317",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.556",
+    "lon": "-71.699"
+  },
+  "metadata": {},
+  "source": {}
+}

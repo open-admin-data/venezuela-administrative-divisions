@@ -1,0 +1,47 @@
+{
+  "id": "VE0516",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ezequiel Zamora",
+    "en": "Ezequiel Zamora",
+    "slug": "ezequiel-zamora-ve0516"
+  },
+  "code": {
+    "id": "VE0516",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.036",
+    "lon": "-67.493"
+  },
+  "metadata": {},
+  "source": {}
+}

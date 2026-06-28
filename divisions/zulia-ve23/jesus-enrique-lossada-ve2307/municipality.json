@@ -1,0 +1,47 @@
+{
+  "id": "VE2307",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Jesús Enrique Lossada",
+    "en": "Jesus Enrique Lossada",
+    "slug": "jesus-enrique-lossada-ve2307"
+  },
+  "code": {
+    "id": "VE2307",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.563",
+    "lon": "-72.063"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "VE0203",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Autónomo Atures",
+    "en": "Autonomo Atures",
+    "slug": "autonomo-atures-ve0203"
+  },
+  "code": {
+    "id": "VE0203",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.721",
+    "lon": "-67.423"
+  },
+  "metadata": {},
+  "source": {}
+}

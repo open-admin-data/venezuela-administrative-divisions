@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE150202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cumbo",
+      "en": "Cumbo",
+      "slug": "cumbo-ve150202"
+    },
+    "code": {
+      "id": "VE150202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1502",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1502",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.229",
+      "lon": "-66.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de Barlovento",
+      "en": "San Jose de Barlovento",
+      "slug": "san-jose-de-barlovento-ve150201"
+    },
+    "code": {
+      "id": "VE150201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1502",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve1502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1502",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve1502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "-66.014"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

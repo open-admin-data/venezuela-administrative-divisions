@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE210102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Araguaney",
+      "en": "Araguaney",
+      "slug": "araguaney-ve210102"
+    },
+    "code": {
+      "id": "VE210102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2101",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2101",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.601",
+      "lon": "-70.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Jaguito",
+      "en": "El Jaguito",
+      "slug": "el-jaguito-ve210103"
+    },
+    "code": {
+      "id": "VE210103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2101",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2101",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.592",
+      "lon": "-70.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Esperanza",
+      "en": "La Esperanza",
+      "slug": "la-esperanza-ve210104"
+    },
+    "code": {
+      "id": "VE210104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2101",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2101",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.687",
+      "lon": "-70.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Isabel",
+      "en": "Santa Isabel",
+      "slug": "santa-isabel-ve210101"
+    },
+    "code": {
+      "id": "VE210101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2101",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2101",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.635",
+      "lon": "-70.789"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

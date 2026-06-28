@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE080801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Miranda",
+      "en": "Urbana Miranda",
+      "slug": "urbana-miranda-ve080801"
+    },
+    "code": {
+      "id": "VE080801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0808",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve0808"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0808",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve0808"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.108",
+      "lon": "-68.353"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE191401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ve191401"
+    },
+    "code": {
+      "id": "VE191401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.429",
+      "lon": "-64.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-ve191402"
+    },
+    "code": {
+      "id": "VE191402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.38",
+      "lon": "-64.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Gran Mariscal los Altos de Sucre",
+      "en": "Gran Mariscal los Altos de Sucre",
+      "slug": "gran-mariscal-los-altos-de-sucre-ve191407"
+    },
+    "code": {
+      "id": "VE191407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.162",
+      "lon": "-64.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Raúl Leoni los Puertos de Santa Fé",
+      "en": "Raul Leoni los Puertos de Santa Fe",
+      "slug": "raul-leoni-los-puertos-de-santa-fe-ve191406"
+    },
+    "code": {
+      "id": "VE191406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.247",
+      "lon": "-64.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ve191405"
+    },
+    "code": {
+      "id": "VE191405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.233",
+      "lon": "-64.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Inés",
+      "en": "Santa Ines",
+      "slug": "santa-ines-ve191403"
+    },
+    "code": {
+      "id": "VE191403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.408",
+      "lon": "-64.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Valentín Valiente",
+      "en": "Valentin Valiente",
+      "slug": "valentin-valiente-ve191404"
+    },
+    "code": {
+      "id": "VE191404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1914",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1914",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.425",
+      "lon": "-64.064"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

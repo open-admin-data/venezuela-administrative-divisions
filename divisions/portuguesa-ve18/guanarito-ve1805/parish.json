@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE180501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Guanarito",
+      "en": "Capital Guanarito",
+      "slug": "capital-guanarito-ve180501"
+    },
+    "code": {
+      "id": "VE180501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1805",
+      "level": 2,
+      "name": {
+        "local": "Guanarito",
+        "en": "Guanarito",
+        "slug": "guanarito-ve1805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1805",
+        "level": 2,
+        "name": {
+          "local": "Guanarito",
+          "en": "Guanarito",
+          "slug": "guanarito-ve1805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.411",
+      "lon": "-68.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Divina Pastora",
+      "en": "Divina Pastora",
+      "slug": "divina-pastora-ve180503"
+    },
+    "code": {
+      "id": "VE180503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1805",
+      "level": 2,
+      "name": {
+        "local": "Guanarito",
+        "en": "Guanarito",
+        "slug": "guanarito-ve1805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1805",
+        "level": 2,
+        "name": {
+          "local": "Guanarito",
+          "en": "Guanarito",
+          "slug": "guanarito-ve1805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.679",
+      "lon": "-69.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Trinidad de la Capilla",
+      "en": "Trinidad de la Capilla",
+      "slug": "trinidad-de-la-capilla-ve180502"
+    },
+    "code": {
+      "id": "VE180502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1805",
+      "level": 2,
+      "name": {
+        "local": "Guanarito",
+        "en": "Guanarito",
+        "slug": "guanarito-ve1805"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1805",
+        "level": 2,
+        "name": {
+          "local": "Guanarito",
+          "en": "Guanarito",
+          "slug": "guanarito-ve1805"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.664",
+      "lon": "-68.885"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

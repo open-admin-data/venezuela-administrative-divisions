@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE201301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Vargas",
+      "en": "Vargas",
+      "slug": "vargas-ve201301"
+    },
+    "code": {
+      "id": "VE201301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2013",
+      "level": 2,
+      "name": {
+        "local": "José María Vargas",
+        "en": "Jose Maria Vargas",
+        "slug": "jose-maria-vargas-ve2013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2013",
+        "level": 2,
+        "name": {
+          "local": "José María Vargas",
+          "en": "Jose Maria Vargas",
+          "slug": "jose-maria-vargas-ve2013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.02",
+      "lon": "-72.078"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

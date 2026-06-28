@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE201502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cipriano Castro",
+      "en": "Cipriano Castro",
+      "slug": "cipriano-castro-ve201502"
+    },
+    "code": {
+      "id": "VE201502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2015",
+      "level": 2,
+      "name": {
+        "local": "Libertad",
+        "en": "Libertad",
+        "slug": "libertad-ve2015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2015",
+        "level": 2,
+        "name": {
+          "local": "Libertad",
+          "en": "Libertad",
+          "slug": "libertad-ve2015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.857",
+      "lon": "-72.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve201501"
+    },
+    "code": {
+      "id": "VE201501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2015",
+      "level": 2,
+      "name": {
+        "local": "Libertad",
+        "en": "Libertad",
+        "slug": "libertad-ve2015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2015",
+        "level": 2,
+        "name": {
+          "local": "Libertad",
+          "en": "Libertad",
+          "slug": "libertad-ve2015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.804",
+      "lon": "-72.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Felipe Rugeles",
+      "en": "Manuel Felipe Rugeles",
+      "slug": "manuel-felipe-rugeles-ve201503"
+    },
+    "code": {
+      "id": "VE201503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2015",
+      "level": 2,
+      "name": {
+        "local": "Libertad",
+        "en": "Libertad",
+        "slug": "libertad-ve2015"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2015",
+        "level": 2,
+        "name": {
+          "local": "Libertad",
+          "en": "Libertad",
+          "slug": "libertad-ve2015"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.745",
+      "lon": "-72.3"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

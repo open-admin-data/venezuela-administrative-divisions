@@ -1,0 +1,488 @@
+[
+  {
+    "id": "VE081409",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Negro Primero",
+      "en": "No Urbana Negro Primero",
+      "slug": "no-urbana-negro-primero-ve081409"
+    },
+    "code": {
+      "id": "VE081409",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.914",
+      "lon": "-67.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Candelaria",
+      "en": "Urbana Candelaria",
+      "slug": "urbana-candelaria-ve081401"
+    },
+    "code": {
+      "id": "VE081401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.176",
+      "lon": "-68.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Catedral",
+      "en": "Urbana Catedral",
+      "slug": "urbana-catedral-ve081402"
+    },
+    "code": {
+      "id": "VE081402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.185",
+      "lon": "-68.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana el Socorro",
+      "en": "Urbana el Socorro",
+      "slug": "urbana-el-socorro-ve081403"
+    },
+    "code": {
+      "id": "VE081403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.184",
+      "lon": "-68.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Miguel Peña",
+      "en": "Urbana Miguel Pena",
+      "slug": "urbana-miguel-pena-ve081404"
+    },
+    "code": {
+      "id": "VE081404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.061",
+      "lon": "-68.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Rafael Urdaneta",
+      "en": "Urbana Rafael Urdaneta",
+      "slug": "urbana-rafael-urdaneta-ve081405"
+    },
+    "code": {
+      "id": "VE081405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.141",
+      "lon": "-67.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana San Blas",
+      "en": "Urbana San Blas",
+      "slug": "urbana-san-blas-ve081406"
+    },
+    "code": {
+      "id": "VE081406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.18",
+      "lon": "-67.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana San José",
+      "en": "Urbana San Jose",
+      "slug": "urbana-san-jose-ve081407"
+    },
+    "code": {
+      "id": "VE081407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.199",
+      "lon": "-68.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081408",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Santa Rosa",
+      "en": "Urbana Santa Rosa",
+      "slug": "urbana-santa-rosa-ve081408"
+    },
+    "code": {
+      "id": "VE081408",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0814",
+      "level": 2,
+      "name": {
+        "local": "Valencia",
+        "en": "Valencia",
+        "slug": "valencia-ve0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0814",
+        "level": 2,
+        "name": {
+          "local": "Valencia",
+          "en": "Valencia",
+          "slug": "valencia-ve0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.123",
+      "lon": "-67.985"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

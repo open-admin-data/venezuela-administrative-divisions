@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE090201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tinaquillo",
+      "en": "Tinaquillo",
+      "slug": "tinaquillo-ve090201"
+    },
+    "code": {
+      "id": "VE090201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0902",
+      "level": 2,
+      "name": {
+        "local": "Tinaquillo",
+        "en": "Tinaquillo",
+        "slug": "tinaquillo-ve0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0902",
+        "level": 2,
+        "name": {
+          "local": "Tinaquillo",
+          "en": "Tinaquillo",
+          "slug": "tinaquillo-ve0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "-68.317"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

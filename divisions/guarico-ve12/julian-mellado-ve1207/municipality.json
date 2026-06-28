@@ -1,0 +1,47 @@
+{
+  "id": "VE1207",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Julián Mellado",
+    "en": "Julian Mellado",
+    "slug": "julian-mellado-ve1207"
+  },
+  "code": {
+    "id": "VE1207",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE12",
+    "level": 1,
+    "name": {
+      "local": "Guárico",
+      "en": "Guarico",
+      "slug": "guarico-ve12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE12",
+      "level": 1,
+      "name": {
+        "local": "Guárico",
+        "en": "Guarico",
+        "slug": "guarico-ve12"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.41",
+    "lon": "-67.124"
+  },
+  "metadata": {},
+  "source": {}
+}

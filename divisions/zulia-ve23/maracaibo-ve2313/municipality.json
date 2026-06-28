@@ -1,0 +1,47 @@
+{
+  "id": "VE2313",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Maracaibo",
+    "en": "Maracaibo",
+    "slug": "maracaibo-ve2313"
+  },
+  "code": {
+    "id": "VE2313",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.676",
+    "lon": "-71.685"
+  },
+  "metadata": {},
+  "source": {}
+}

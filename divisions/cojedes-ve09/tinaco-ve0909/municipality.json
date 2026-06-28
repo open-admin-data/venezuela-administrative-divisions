@@ -1,0 +1,47 @@
+{
+  "id": "VE0909",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tinaco",
+    "en": "Tinaco",
+    "slug": "tinaco-ve0909"
+  },
+  "code": {
+    "id": "VE0909",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.438",
+    "lon": "-68.351"
+  },
+  "metadata": {},
+  "source": {}
+}

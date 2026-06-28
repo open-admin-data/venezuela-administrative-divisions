@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE140201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Andrés Bello",
+      "en": "Andres Bello",
+      "slug": "andres-bello-ve140201"
+    },
+    "code": {
+      "id": "VE140201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1402",
+      "level": 2,
+      "name": {
+        "local": "Andrés Bello",
+        "en": "Andres Bello",
+        "slug": "andres-bello-ve1402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1402",
+        "level": 2,
+        "name": {
+          "local": "Andrés Bello",
+          "en": "Andres Bello",
+          "slug": "andres-bello-ve1402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.704",
+      "lon": "-71.37"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

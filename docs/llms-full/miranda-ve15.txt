@@ -1,0 +1,334 @@
+# Miranda — Venezuela Administrative Divisions
+
+> 21 municipalitys, 55 parishs
+> Code: VE15
+> Coordinates: 10.292, -66.504
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acevedo
+
+Code: VE1501, Coordinates: 10.237, -66.31
+Parishs: 8
+
+#### Araguita
+
+Code: VE150102, Coordinates: 10.163, -66.453
+
+#### Arévalo González (Arevalo Gonzalez)
+
+Code: VE150103, Coordinates: 10.266, -66.208
+
+#### Capaya
+
+Code: VE150104, Coordinates: 10.457, -66.299
+
+#### Caucagua
+
+Code: VE150101, Coordinates: 10.315, -66.403
+
+#### El Café (El Cafe)
+
+Code: VE150105, Coordinates: 10.362, -66.284
+
+#### Marizapa
+
+Code: VE150106, Coordinates: 10.278, -66.334
+
+#### Panaquire
+
+Code: VE150107, Coordinates: 10.159, -66.169
+
+#### Ribas
+
+Code: VE150108, Coordinates: 10.105, -66.287
+
+### Andrés Bello (Andres Bello)
+
+Code: VE1502, Coordinates: 10.294, -66.016
+Parishs: 2
+
+#### Cumbo
+
+Code: VE150202, Coordinates: 10.229, -66.077
+
+#### San José de Barlovento (San Jose de Barlovento)
+
+Code: VE150201, Coordinates: 10.3, -66.014
+
+### Baruta
+
+Code: VE1503, Coordinates: 10.416, -66.873
+Parishs: 3
+
+#### El Cafetal
+
+Code: VE150302, Coordinates: 10.468, -66.839
+
+#### Las Minas de Baruta
+
+Code: VE150303, Coordinates: 10.461, -66.859
+
+#### Nuestra Señora del Rosario de Baruta (Nuestra Senora del Rosario de Baruta)
+
+Code: VE150301, Coordinates: 10.416, -66.873
+
+### Bolivariano Guaicaipuro
+
+Code: VE1510, Coordinates: 10.248, -67
+Parishs: 7
+
+#### Altagracia de la Montaña (Altagracia de la Montana)
+
+Code: VE151002, Coordinates: 10.13, -67.071
+
+#### Cecilio Acosta
+
+Code: VE151003, Coordinates: 10.339, -66.899
+
+#### El Jarillo
+
+Code: VE151004, Coordinates: 10.374, -67.177
+
+#### Los Teques
+
+Code: VE151001, Coordinates: 10.315, -67.055
+
+#### Paracotos
+
+Code: VE151005, Coordinates: 10.27, -66.982
+
+#### San Pedro
+
+Code: VE151006, Coordinates: 10.343, -67.11
+
+#### Tacata
+
+Code: VE151007, Coordinates: 10.185, -66.992
+
+### Brión (Brion)
+
+Code: VE1504, Coordinates: 10.51, -66.218
+Parishs: 3
+
+#### Curiepe
+
+Code: VE150402, Coordinates: 10.466, -66.193
+
+#### Higuerote
+
+Code: VE150401, Coordinates: 10.515, -66.137
+
+#### Tacarigua
+
+Code: VE150403, Coordinates: 10.401, -66.163
+
+### Buroz
+
+Code: VE1505, Coordinates: 10.325, -66.129
+Parishs: 1
+
+#### Mamporal
+
+Code: VE150501, Coordinates: 10.325, -66.129
+
+### Carrizal
+
+Code: VE1506, Coordinates: 10.351, -66.984
+Parishs: 1
+
+#### Carrizal
+
+Code: VE150601, Coordinates: 10.351, -66.984
+
+### Chacao
+
+Code: VE1507, Coordinates: 10.516, -66.851
+Parishs: 1
+
+#### Chacao
+
+Code: VE150701, Coordinates: 10.516, -66.851
+
+### Cristóbal Rojas (Cristobal Rojas)
+
+Code: VE1508, Coordinates: 10.249, -66.832
+Parishs: 2
+
+#### Charallave
+
+Code: VE150801, Coordinates: 10.217, -66.85
+
+#### Las Brisas
+
+Code: VE150802, Coordinates: 10.295, -66.833
+
+### El Hatillo
+
+Code: VE1509, Coordinates: 10.407, -66.797
+Parishs: 1
+
+#### El Hatillo
+
+Code: VE150901, Coordinates: 10.407, -66.797
+
+### Independencia
+
+Code: VE1511, Coordinates: 10.177, -66.586
+Parishs: 2
+
+#### El Cartanal
+
+Code: VE151102, Coordinates: 10.251, -66.712
+
+#### Santa Teresa del Tuy
+
+Code: VE151101, Coordinates: 10.174, -66.586
+
+### Lander
+
+Code: VE1512, Coordinates: 10.079, -66.71
+Parishs: 3
+
+#### La Democracia
+
+Code: VE151202, Coordinates: 10.035, -66.66
+
+#### Ocumare del Tuy
+
+Code: VE151201, Coordinates: 10.095, -66.75
+
+#### Santa Barbará (Santa Barbara)
+
+Code: VE151203, Coordinates: 10.158, -66.818
+
+### Los Salías (Los Salias)
+
+Code: VE1513, Coordinates: 10.385, -66.959
+Parishs: 1
+
+#### San Antonio de los Altos
+
+Code: VE151301, Coordinates: 10.385, -66.959
+
+### Páez (Paez)
+
+Code: VE1514, Coordinates: 10.163, -65.97
+Parishs: 5
+
+#### El Guapo
+
+Code: VE151402, Coordinates: 10.071, -66.016
+
+#### Páparo (Paparo)
+
+Code: VE151404, Coordinates: 10.364, -65.983
+
+#### Rio Chico
+
+Code: VE151401, Coordinates: 10.281, -65.968
+
+#### San Fernando del Guapo
+
+Code: VE151405, Coordinates: 10.192, -65.931
+
+#### Tacarigua de la Laguna
+
+Code: VE151403, Coordinates: 10.277, -65.881
+
+### Paz Castillo
+
+Code: VE1515, Coordinates: 10.317, -66.658
+Parishs: 1
+
+#### Santa Lucia
+
+Code: VE151501, Coordinates: 10.317, -66.658
+
+### Pedro Gual
+
+Code: VE1516, Coordinates: 10.08, -65.68
+Parishs: 2
+
+#### Cupira
+
+Code: VE151601, Coordinates: 10.074, -65.684
+
+#### Machurucuto
+
+Code: VE151602, Coordinates: 10.194, -65.658
+
+### Plaza
+
+Code: VE1517, Coordinates: 10.473, -66.652
+Parishs: 1
+
+#### Guarenas
+
+Code: VE151701, Coordinates: 10.473, -66.652
+
+### Simón Bolívar
+
+Code: VE1518, Coordinates: 10.178, -66.729
+Parishs: 2
+
+#### San Antonio de Yare
+
+Code: VE151802, Coordinates: 10.234, -66.763
+
+#### San Francisco de Yare
+
+Code: VE151801, Coordinates: 10.172, -66.726
+
+### Sucre
+
+Code: VE1519, Coordinates: 10.471, -66.771
+Parishs: 5
+
+#### Caucaguita
+
+Code: VE151902, Coordinates: 10.495, -66.743
+
+#### Filas de Mariches
+
+Code: VE151903, Coordinates: 10.422, -66.723
+
+#### La Dolorita
+
+Code: VE151904, Coordinates: 10.461, -66.772
+
+#### Leoncio Martínez (Leoncio Martinez)
+
+Code: VE151905, Coordinates: 10.512, -66.827
+
+#### Petare
+
+Code: VE151901, Coordinates: 10.498, -66.79
+
+### Urdaneta
+
+Code: VE1520, Coordinates: 10.118, -66.914
+Parishs: 2
+
+#### Cua
+
+Code: VE152001, Coordinates: 10.118, -66.943
+
+#### Nueva Cua
+
+Code: VE152002, Coordinates: 10.113, -66.874
+
+### Zamora
+
+Code: VE1521, Coordinates: 10.437, -66.499
+Parishs: 2
+
+#### Bolívar (Bolivar)
+
+Code: VE152102, Coordinates: 10.456, -66.441
+
+#### Guatire
+
+Code: VE152101, Coordinates: 10.437, -66.552
+

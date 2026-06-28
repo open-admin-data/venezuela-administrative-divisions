@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE080202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Belen",
+      "en": "No Urbana Belen",
+      "slug": "no-urbana-belen-ve080202"
+    },
+    "code": {
+      "id": "VE080202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0802",
+      "level": 2,
+      "name": {
+        "local": "Carlos Arvelo",
+        "en": "Carlos Arvelo",
+        "slug": "carlos-arvelo-ve0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0802",
+        "level": 2,
+        "name": {
+          "local": "Carlos Arvelo",
+          "en": "Carlos Arvelo",
+          "slug": "carlos-arvelo-ve0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.926",
+      "lon": "-67.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Guigue",
+      "en": "No Urbana Guigue",
+      "slug": "no-urbana-guigue-ve080201"
+    },
+    "code": {
+      "id": "VE080201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0802",
+      "level": 2,
+      "name": {
+        "local": "Carlos Arvelo",
+        "en": "Carlos Arvelo",
+        "slug": "carlos-arvelo-ve0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0802",
+        "level": 2,
+        "name": {
+          "local": "Carlos Arvelo",
+          "en": "Carlos Arvelo",
+          "slug": "carlos-arvelo-ve0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.066",
+      "lon": "-67.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Tacarigua Central",
+      "en": "No Urbana Tacarigua Central",
+      "slug": "no-urbana-tacarigua-central-ve080203"
+    },
+    "code": {
+      "id": "VE080203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0802",
+      "level": 2,
+      "name": {
+        "local": "Carlos Arvelo",
+        "en": "Carlos Arvelo",
+        "slug": "carlos-arvelo-ve0802"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0802",
+        "level": 2,
+        "name": {
+          "local": "Carlos Arvelo",
+          "en": "Carlos Arvelo",
+          "slug": "carlos-arvelo-ve0802"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.043",
+      "lon": "-67.9"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

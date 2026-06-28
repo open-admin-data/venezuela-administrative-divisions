@@ -1,0 +1,47 @@
+{
+  "id": "VE1706",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Maneiro",
+    "en": "Maneiro",
+    "slug": "maneiro-ve1706"
+  },
+  "code": {
+    "id": "VE1706",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE17",
+    "level": 1,
+    "name": {
+      "local": "Nueva Esparta",
+      "en": "Nueva Esparta",
+      "slug": "nueva-esparta-ve17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.006",
+    "lon": "-63.819"
+  },
+  "metadata": {},
+  "source": {}
+}

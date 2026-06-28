@@ -1,0 +1,47 @@
+{
+  "id": "VE1803",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Esteller",
+    "en": "Esteller",
+    "slug": "esteller-ve1803"
+  },
+  "code": {
+    "id": "VE1803",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE18",
+    "level": 1,
+    "name": {
+      "local": "Portuguesa",
+      "en": "Portuguesa",
+      "slug": "portuguesa-ve18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.204",
+    "lon": "-69.189"
+  },
+  "metadata": {},
+  "source": {}
+}

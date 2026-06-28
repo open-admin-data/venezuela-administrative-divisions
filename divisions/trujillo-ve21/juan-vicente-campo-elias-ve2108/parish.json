@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE210802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arnoldo Gabaldon",
+      "en": "Arnoldo Gabaldon",
+      "slug": "arnoldo-gabaldon-ve210802"
+    },
+    "code": {
+      "id": "VE210802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2108",
+      "level": 2,
+      "name": {
+        "local": "Juan Vicente Campo Elías",
+        "en": "Juan Vicente Campo Elias",
+        "slug": "juan-vicente-campo-elias-ve2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2108",
+        "level": 2,
+        "name": {
+          "local": "Juan Vicente Campo Elías",
+          "en": "Juan Vicente Campo Elias",
+          "slug": "juan-vicente-campo-elias-ve2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.368",
+      "lon": "-70.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Campo Elías",
+      "en": "Campo Elias",
+      "slug": "campo-elias-ve210801"
+    },
+    "code": {
+      "id": "VE210801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2108",
+      "level": 2,
+      "name": {
+        "local": "Juan Vicente Campo Elías",
+        "en": "Juan Vicente Campo Elias",
+        "slug": "juan-vicente-campo-elias-ve2108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2108",
+        "level": 2,
+        "name": {
+          "local": "Juan Vicente Campo Elías",
+          "en": "Juan Vicente Campo Elias",
+          "slug": "juan-vicente-campo-elias-ve2108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.445",
+      "lon": "-70.089"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

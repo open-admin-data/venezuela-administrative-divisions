@@ -1,0 +1,47 @@
+{
+  "id": "VE2008",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Francisco de Miranda",
+    "en": "Francisco de Miranda",
+    "slug": "francisco-de-miranda-ve2008"
+  },
+  "code": {
+    "id": "VE2008",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.927",
+    "lon": "-71.895"
+  },
+  "metadata": {},
+  "source": {}
+}

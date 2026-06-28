@@ -1,0 +1,47 @@
+{
+  "id": "VE1422",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tulio Febres Cordero",
+    "en": "Tulio Febres Cordero",
+    "slug": "tulio-febres-cordero-ve1422"
+  },
+  "code": {
+    "id": "VE1422",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.111",
+    "lon": "-70.978"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE141101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Justo Briceño",
+      "en": "Capital Justo Briceno",
+      "slug": "capital-justo-briceno-ve141101"
+    },
+    "code": {
+      "id": "VE141101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1411",
+      "level": 2,
+      "name": {
+        "local": "Justo Briceño",
+        "en": "Justo Briceno",
+        "slug": "justo-briceno-ve1411"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1411",
+        "level": 2,
+        "name": {
+          "local": "Justo Briceño",
+          "en": "Justo Briceno",
+          "slug": "justo-briceno-ve1411"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.959",
+      "lon": "-70.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Cristóbal de Torondoy",
+      "en": "San Cristobal de Torondoy",
+      "slug": "san-cristobal-de-torondoy-ve141102"
+    },
+    "code": {
+      "id": "VE141102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1411",
+      "level": 2,
+      "name": {
+        "local": "Justo Briceño",
+        "en": "Justo Briceno",
+        "slug": "justo-briceno-ve1411"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1411",
+        "level": 2,
+        "name": {
+          "local": "Justo Briceño",
+          "en": "Justo Briceno",
+          "slug": "justo-briceno-ve1411"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.1",
+      "lon": "-70.916"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE1107",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Dabajuro",
+    "en": "Dabajuro",
+    "slug": "dabajuro-ve1107"
+  },
+  "code": {
+    "id": "VE1107",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE11",
+    "level": 1,
+    "name": {
+      "local": "Falcón",
+      "en": "Falcon",
+      "slug": "falcon-ve11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.708",
+    "lon": "-70.619"
+  },
+  "metadata": {},
+  "source": {}
+}

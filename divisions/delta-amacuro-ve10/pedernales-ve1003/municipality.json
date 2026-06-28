@@ -1,0 +1,47 @@
+{
+  "id": "VE1003",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pedernales",
+    "en": "Pedernales",
+    "slug": "pedernales-ve1003"
+  },
+  "code": {
+    "id": "VE1003",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE10",
+    "level": 1,
+    "name": {
+      "local": "Delta Amacuro",
+      "en": "Delta Amacuro",
+      "slug": "delta-amacuro-ve10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE10",
+      "level": 1,
+      "name": {
+        "local": "Delta Amacuro",
+        "en": "Delta Amacuro",
+        "slug": "delta-amacuro-ve10"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.704",
+    "lon": "-62.139"
+  },
+  "metadata": {},
+  "source": {}
+}

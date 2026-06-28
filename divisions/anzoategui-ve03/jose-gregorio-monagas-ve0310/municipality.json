@@ -1,0 +1,47 @@
+{
+  "id": "VE0310",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "José Gregorio Monagas",
+    "en": "Jose Gregorio Monagas",
+    "slug": "jose-gregorio-monagas-ve0310"
+  },
+  "code": {
+    "id": "VE0310",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.212",
+    "lon": "-64.843"
+  },
+  "metadata": {},
+  "source": {}
+}

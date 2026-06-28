@@ -1,0 +1,47 @@
+{
+  "id": "VE1504",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Brión",
+    "en": "Brion",
+    "slug": "brion-ve1504"
+  },
+  "code": {
+    "id": "VE1504",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.51",
+    "lon": "-66.218"
+  },
+  "metadata": {},
+  "source": {}
+}

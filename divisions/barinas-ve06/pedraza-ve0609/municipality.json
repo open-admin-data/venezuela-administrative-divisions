@@ -1,0 +1,47 @@
+{
+  "id": "VE0609",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pedraza",
+    "en": "Pedraza",
+    "slug": "pedraza-ve0609"
+  },
+  "code": {
+    "id": "VE0609",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE06",
+    "level": 1,
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE06",
+      "level": 1,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve06"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.075",
+    "lon": "-70.261"
+  },
+  "metadata": {},
+  "source": {}
+}

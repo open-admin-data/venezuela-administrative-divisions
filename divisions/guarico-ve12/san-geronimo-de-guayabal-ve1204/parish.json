@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE120401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San Gerónimo de Guayabal",
+      "en": "Capital San Geronimo de Guayabal",
+      "slug": "capital-san-geronimo-de-guayabal-ve120401"
+    },
+    "code": {
+      "id": "VE120401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1204",
+      "level": 2,
+      "name": {
+        "local": "San Gerónimo de Guayabal",
+        "en": "San Geronimo de Guayabal",
+        "slug": "san-geronimo-de-guayabal-ve1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1204",
+        "level": 2,
+        "name": {
+          "local": "San Gerónimo de Guayabal",
+          "en": "San Geronimo de Guayabal",
+          "slug": "san-geronimo-de-guayabal-ve1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.108",
+      "lon": "-67.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cazorla",
+      "en": "Cazorla",
+      "slug": "cazorla-ve120402"
+    },
+    "code": {
+      "id": "VE120402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1204",
+      "level": 2,
+      "name": {
+        "local": "San Gerónimo de Guayabal",
+        "en": "San Geronimo de Guayabal",
+        "slug": "san-geronimo-de-guayabal-ve1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1204",
+        "level": 2,
+        "name": {
+          "local": "San Gerónimo de Guayabal",
+          "en": "San Geronimo de Guayabal",
+          "slug": "san-geronimo-de-guayabal-ve1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.001",
+      "lon": "-66.992"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

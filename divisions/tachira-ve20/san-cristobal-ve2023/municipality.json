@@ -1,0 +1,47 @@
+{
+  "id": "VE2023",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Cristóbal",
+    "en": "San Cristobal",
+    "slug": "san-cristobal-ve2023"
+  },
+  "code": {
+    "id": "VE2023",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.739",
+    "lon": "-72.179"
+  },
+  "metadata": {},
+  "source": {}
+}

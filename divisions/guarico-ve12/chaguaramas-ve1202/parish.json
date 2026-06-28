@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE120201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chaguaramas",
+      "en": "Chaguaramas",
+      "slug": "chaguaramas-ve120201"
+    },
+    "code": {
+      "id": "VE120201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1202",
+      "level": 2,
+      "name": {
+        "local": "Chaguaramas",
+        "en": "Chaguaramas",
+        "slug": "chaguaramas-ve1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1202",
+        "level": 2,
+        "name": {
+          "local": "Chaguaramas",
+          "en": "Chaguaramas",
+          "slug": "chaguaramas-ve1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.333",
+      "lon": "-66.331"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

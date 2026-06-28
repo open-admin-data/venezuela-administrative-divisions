@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE202002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Nueva Arcadia",
+      "en": "Nueva Arcadia",
+      "slug": "nueva-arcadia-ve202002"
+    },
+    "code": {
+      "id": "VE202002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2020",
+      "level": 2,
+      "name": {
+        "local": "Pedro María Ureña",
+        "en": "Pedro Maria Urena",
+        "slug": "pedro-maria-urena-ve2020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2020",
+        "level": 2,
+        "name": {
+          "local": "Pedro María Ureña",
+          "en": "Pedro Maria Urena",
+          "slug": "pedro-maria-urena-ve2020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.91",
+      "lon": "-72.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedro María Ureña",
+      "en": "Pedro Maria Urena",
+      "slug": "pedro-maria-urena-ve202001"
+    },
+    "code": {
+      "id": "VE202001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2020",
+      "level": 2,
+      "name": {
+        "local": "Pedro María Ureña",
+        "en": "Pedro Maria Urena",
+        "slug": "pedro-maria-urena-ve2020"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2020",
+        "level": 2,
+        "name": {
+          "local": "Pedro María Ureña",
+          "en": "Pedro Maria Urena",
+          "slug": "pedro-maria-urena-ve2020"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.947",
+      "lon": "-72.451"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

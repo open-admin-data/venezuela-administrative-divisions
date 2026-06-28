@@ -1,0 +1,47 @@
+{
+  "id": "VE0302",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Aragua",
+    "en": "Aragua",
+    "slug": "aragua-ve0302"
+  },
+  "code": {
+    "id": "VE0302",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.286",
+    "lon": "-64.87"
+  },
+  "metadata": {},
+  "source": {}
+}

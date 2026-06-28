@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE031201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Manuel Ezequiel Bruzual",
+      "en": "Capital Manuel Ezequiel Bruzual",
+      "slug": "capital-manuel-ezequiel-bruzual-ve031201"
+    },
+    "code": {
+      "id": "VE031201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0312",
+      "level": 2,
+      "name": {
+        "local": "Manuel Ezequiel Bruzual",
+        "en": "Manuel Ezequiel Bruzual",
+        "slug": "manuel-ezequiel-bruzual-ve0312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0312",
+        "level": 2,
+        "name": {
+          "local": "Manuel Ezequiel Bruzual",
+          "en": "Manuel Ezequiel Bruzual",
+          "slug": "manuel-ezequiel-bruzual-ve0312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.883",
+      "lon": "-65.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guanape",
+      "en": "Guanape",
+      "slug": "guanape-ve031202"
+    },
+    "code": {
+      "id": "VE031202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0312",
+      "level": 2,
+      "name": {
+        "local": "Manuel Ezequiel Bruzual",
+        "en": "Manuel Ezequiel Bruzual",
+        "slug": "manuel-ezequiel-bruzual-ve0312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0312",
+        "level": 2,
+        "name": {
+          "local": "Manuel Ezequiel Bruzual",
+          "en": "Manuel Ezequiel Bruzual",
+          "slug": "manuel-ezequiel-bruzual-ve0312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.867",
+      "lon": "-65.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabana de Uchire",
+      "en": "Sabana de Uchire",
+      "slug": "sabana-de-uchire-ve031203"
+    },
+    "code": {
+      "id": "VE031203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0312",
+      "level": 2,
+      "name": {
+        "local": "Manuel Ezequiel Bruzual",
+        "en": "Manuel Ezequiel Bruzual",
+        "slug": "manuel-ezequiel-bruzual-ve0312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0312",
+        "level": 2,
+        "name": {
+          "local": "Manuel Ezequiel Bruzual",
+          "en": "Manuel Ezequiel Bruzual",
+          "slug": "manuel-ezequiel-bruzual-ve0312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.001",
+      "lon": "-65.506"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

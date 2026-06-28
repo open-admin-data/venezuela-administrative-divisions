@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE130201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Freitez",
+      "en": "Freitez",
+      "slug": "freitez-ve130201"
+    },
+    "code": {
+      "id": "VE130201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1302",
+      "level": 2,
+      "name": {
+        "local": "Crespo",
+        "en": "Crespo",
+        "slug": "crespo-ve1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1302",
+        "level": 2,
+        "name": {
+          "local": "Crespo",
+          "en": "Crespo",
+          "slug": "crespo-ve1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.309",
+      "lon": "-69.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José María Blanco",
+      "en": "Jose Maria Blanco",
+      "slug": "jose-maria-blanco-ve130202"
+    },
+    "code": {
+      "id": "VE130202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1302",
+      "level": 2,
+      "name": {
+        "local": "Crespo",
+        "en": "Crespo",
+        "slug": "crespo-ve1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1302",
+        "level": 2,
+        "name": {
+          "local": "Crespo",
+          "en": "Crespo",
+          "slug": "crespo-ve1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.345",
+      "lon": "-69.227"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

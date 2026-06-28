@@ -1,0 +1,47 @@
+{
+  "id": "VE1123",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Unión",
+    "en": "Union",
+    "slug": "union-ve1123"
+  },
+  "code": {
+    "id": "VE1123",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE11",
+    "level": 1,
+    "name": {
+      "local": "Falcón",
+      "en": "Falcon",
+      "slug": "falcon-ve11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE11",
+      "level": 1,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve11"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.863",
+    "lon": "-69.251"
+  },
+  "metadata": {},
+  "source": {}
+}

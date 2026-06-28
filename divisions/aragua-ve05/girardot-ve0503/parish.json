@@ -1,0 +1,434 @@
+[
+  {
+    "id": "VE050302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Choroni",
+      "en": "No Urbana Choroni",
+      "slug": "no-urbana-choroni-ve050302"
+    },
+    "code": {
+      "id": "VE050302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.437",
+      "lon": "-67.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050308",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Andrés Eloy Blanco",
+      "en": "Urbana Andres Eloy Blanco",
+      "slug": "urbana-andres-eloy-blanco-ve050308"
+    },
+    "code": {
+      "id": "VE050308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.275",
+      "lon": "-67.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Joaquín Crespo",
+      "en": "Urbana Joaquin Crespo",
+      "slug": "urbana-joaquin-crespo-ve050305"
+    },
+    "code": {
+      "id": "VE050305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.232",
+      "lon": "-67.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050307",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana José Casanova Godoy",
+      "en": "Urbana Jose Casanova Godoy",
+      "slug": "urbana-jose-casanova-godoy-ve050307"
+    },
+    "code": {
+      "id": "VE050307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.224",
+      "lon": "-67.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana las Delicias",
+      "en": "Urbana las Delicias",
+      "slug": "urbana-las-delicias-ve050303"
+    },
+    "code": {
+      "id": "VE050303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.3",
+      "lon": "-67.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050309",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana los Tacariguas",
+      "en": "Urbana los Tacariguas",
+      "slug": "urbana-los-tacariguas-ve050309"
+    },
+    "code": {
+      "id": "VE050309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.279",
+      "lon": "-67.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Madre María de San José",
+      "en": "Urbana Madre Maria de San Jose",
+      "slug": "urbana-madre-maria-de-san-jose-ve050304"
+    },
+    "code": {
+      "id": "VE050304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.259",
+      "lon": "-67.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050306",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Pedro José Ovalles",
+      "en": "Urbana Pedro Jose Ovalles",
+      "slug": "urbana-pedro-jose-ovalles-ve050306"
+    },
+    "code": {
+      "id": "VE050306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0503",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0503",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.216",
+      "lon": "-67.579"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

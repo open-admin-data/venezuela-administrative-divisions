@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE070802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Salom",
+      "en": "Salom",
+      "slug": "salom-ve070802"
+    },
+    "code": {
+      "id": "VE070802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0708",
+      "level": 2,
+      "name": {
+        "local": "Roscio",
+        "en": "Roscio",
+        "slug": "roscio-ve0708"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0708",
+        "level": 2,
+        "name": {
+          "local": "Roscio",
+          "en": "Roscio",
+          "slug": "roscio-ve0708"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.746",
+      "lon": "-61.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Roscio",
+      "en": "Seccion Capital Roscio",
+      "slug": "seccion-capital-roscio-ve070801"
+    },
+    "code": {
+      "id": "VE070801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0708",
+      "level": 2,
+      "name": {
+        "local": "Roscio",
+        "en": "Roscio",
+        "slug": "roscio-ve0708"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0708",
+        "level": 2,
+        "name": {
+          "local": "Roscio",
+          "en": "Roscio",
+          "slug": "roscio-ve0708"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.072",
+      "lon": "-62.113"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

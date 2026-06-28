@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE211003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Caliente",
+      "en": "Agua Caliente",
+      "slug": "agua-caliente-ve211003"
+    },
+    "code": {
+      "id": "VE211003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2110",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2110",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.617",
+      "lon": "-70.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Santa",
+      "en": "Agua Santa",
+      "slug": "agua-santa-ve211002"
+    },
+    "code": {
+      "id": "VE211002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2110",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2110",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.482",
+      "lon": "-70.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Cenizo",
+      "en": "El Cenizo",
+      "slug": "el-cenizo-ve211004"
+    },
+    "code": {
+      "id": "VE211004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2110",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2110",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.533",
+      "lon": "-70.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Dividive",
+      "en": "El Dividive",
+      "slug": "el-dividive-ve211001"
+    },
+    "code": {
+      "id": "VE211001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2110",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2110",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.467",
+      "lon": "-70.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Valerita",
+      "en": "Valerita",
+      "slug": "valerita-ve211005"
+    },
+    "code": {
+      "id": "VE211005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2110",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve2110"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2110",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve2110"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.685",
+      "lon": "-70.585"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

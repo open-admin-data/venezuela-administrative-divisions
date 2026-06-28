@@ -1,0 +1,47 @@
+{
+  "id": "VE1908",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cruz Salmerón Acosta",
+    "en": "Cruz Salmeron Acosta",
+    "slug": "cruz-salmeron-acosta-ve1908"
+  },
+  "code": {
+    "id": "VE1908",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE19",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.606",
+    "lon": "-64.004"
+  },
+  "metadata": {},
+  "source": {}
+}

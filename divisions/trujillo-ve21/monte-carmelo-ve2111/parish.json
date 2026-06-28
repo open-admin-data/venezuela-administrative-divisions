@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE211102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Buena Vista",
+      "en": "Buena Vista",
+      "slug": "buena-vista-ve211102"
+    },
+    "code": {
+      "id": "VE211102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2111",
+      "level": 2,
+      "name": {
+        "local": "Monte Carmelo",
+        "en": "Monte Carmelo",
+        "slug": "monte-carmelo-ve2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2111",
+        "level": 2,
+        "name": {
+          "local": "Monte Carmelo",
+          "en": "Monte Carmelo",
+          "slug": "monte-carmelo-ve2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.283",
+      "lon": "-70.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monte Carmelo",
+      "en": "Monte Carmelo",
+      "slug": "monte-carmelo-ve211101"
+    },
+    "code": {
+      "id": "VE211101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2111",
+      "level": 2,
+      "name": {
+        "local": "Monte Carmelo",
+        "en": "Monte Carmelo",
+        "slug": "monte-carmelo-ve2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2111",
+        "level": 2,
+        "name": {
+          "local": "Monte Carmelo",
+          "en": "Monte Carmelo",
+          "slug": "monte-carmelo-ve2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.175",
+      "lon": "-70.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa María del Horcon",
+      "en": "Santa Maria del Horcon",
+      "slug": "santa-maria-del-horcon-ve211103"
+    },
+    "code": {
+      "id": "VE211103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2111",
+      "level": 2,
+      "name": {
+        "local": "Monte Carmelo",
+        "en": "Monte Carmelo",
+        "slug": "monte-carmelo-ve2111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2111",
+        "level": 2,
+        "name": {
+          "local": "Monte Carmelo",
+          "en": "Monte Carmelo",
+          "slug": "monte-carmelo-ve2111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.332",
+      "lon": "-70.948"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE160601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Ezequiel Zamora",
+      "en": "Capital Ezequiel Zamora",
+      "slug": "capital-ezequiel-zamora-ve160601"
+    },
+    "code": {
+      "id": "VE160601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1606",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1606",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.714",
+      "lon": "-63.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Tejero",
+      "en": "El Tejero",
+      "slug": "el-tejero-ve160602"
+    },
+    "code": {
+      "id": "VE160602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1606",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve1606"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1606",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve1606"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.602",
+      "lon": "-63.703"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

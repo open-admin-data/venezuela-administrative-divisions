@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE152102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve152102"
+    },
+    "code": {
+      "id": "VE152102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1521",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1521",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.456",
+      "lon": "-66.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE152101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guatire",
+      "en": "Guatire",
+      "slug": "guatire-ve152101"
+    },
+    "code": {
+      "id": "VE152101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1521",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1521",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.437",
+      "lon": "-66.552"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

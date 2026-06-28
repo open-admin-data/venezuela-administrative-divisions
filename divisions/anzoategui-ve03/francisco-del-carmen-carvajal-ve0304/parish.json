@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Francisco del Carmen Carvajal",
+      "en": "Capital Francisco del Carmen Carvajal",
+      "slug": "capital-francisco-del-carmen-carvajal-ve030401"
+    },
+    "code": {
+      "id": "VE030401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0304",
+      "level": 2,
+      "name": {
+        "local": "Francisco del Carmen Carvajal",
+        "en": "Francisco del Carmen Carvajal",
+        "slug": "francisco-del-carmen-carvajal-ve0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0304",
+        "level": 2,
+        "name": {
+          "local": "Francisco del Carmen Carvajal",
+          "en": "Francisco del Carmen Carvajal",
+          "slug": "francisco-del-carmen-carvajal-ve0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.87",
+      "lon": "-65.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Barbará",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ve030402"
+    },
+    "code": {
+      "id": "VE030402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0304",
+      "level": 2,
+      "name": {
+        "local": "Francisco del Carmen Carvajal",
+        "en": "Francisco del Carmen Carvajal",
+        "slug": "francisco-del-carmen-carvajal-ve0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0304",
+        "level": 2,
+        "name": {
+          "local": "Francisco del Carmen Carvajal",
+          "en": "Francisco del Carmen Carvajal",
+          "slug": "francisco-del-carmen-carvajal-ve0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.952",
+      "lon": "-65.704"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

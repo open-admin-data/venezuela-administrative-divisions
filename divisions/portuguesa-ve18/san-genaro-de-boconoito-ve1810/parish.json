@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE181002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antolín Tovar Aquino",
+      "en": "Antolin Tovar Aquino",
+      "slug": "antolin-tovar-aquino-ve181002"
+    },
+    "code": {
+      "id": "VE181002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1810",
+      "level": 2,
+      "name": {
+        "local": "San Genaro de Boconoito",
+        "en": "San Genaro de Boconoito",
+        "slug": "san-genaro-de-boconoito-ve1810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1810",
+        "level": 2,
+        "name": {
+          "local": "San Genaro de Boconoito",
+          "en": "San Genaro de Boconoito",
+          "slug": "san-genaro-de-boconoito-ve1810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.808",
+      "lon": "-69.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San Genaro de Boconoito",
+      "en": "Capital San Genaro de Boconoito",
+      "slug": "capital-san-genaro-de-boconoito-ve181001"
+    },
+    "code": {
+      "id": "VE181001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1810",
+      "level": 2,
+      "name": {
+        "local": "San Genaro de Boconoito",
+        "en": "San Genaro de Boconoito",
+        "slug": "san-genaro-de-boconoito-ve1810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1810",
+        "level": 2,
+        "name": {
+          "local": "San Genaro de Boconoito",
+          "en": "San Genaro de Boconoito",
+          "slug": "san-genaro-de-boconoito-ve1810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.966",
+      "lon": "-70.011"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE040201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Biruaca",
+      "en": "Urbana Biruaca",
+      "slug": "urbana-biruaca-ve040201"
+    },
+    "code": {
+      "id": "VE040201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0402",
+      "level": 2,
+      "name": {
+        "local": "Biruaca",
+        "en": "Biruaca",
+        "slug": "biruaca-ve0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0402",
+        "level": 2,
+        "name": {
+          "local": "Biruaca",
+          "en": "Biruaca",
+          "slug": "biruaca-ve0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.812",
+      "lon": "-67.673"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

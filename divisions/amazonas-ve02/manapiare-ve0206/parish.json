@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE020601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alto Ventuari",
+      "en": "Alto Ventuari",
+      "slug": "alto-ventuari-ve020601"
+    },
+    "code": {
+      "id": "VE020601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0206",
+      "level": 2,
+      "name": {
+        "local": "Manapiare",
+        "en": "Manapiare",
+        "slug": "manapiare-ve0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0206",
+        "level": 2,
+        "name": {
+          "local": "Manapiare",
+          "en": "Manapiare",
+          "slug": "manapiare-ve0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.544",
+      "lon": "-65.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bajo Ventuari",
+      "en": "Bajo Ventuari",
+      "slug": "bajo-ventuari-ve020603"
+    },
+    "code": {
+      "id": "VE020603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0206",
+      "level": 2,
+      "name": {
+        "local": "Manapiare",
+        "en": "Manapiare",
+        "slug": "manapiare-ve0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0206",
+        "level": 2,
+        "name": {
+          "local": "Manapiare",
+          "en": "Manapiare",
+          "slug": "manapiare-ve0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.28",
+      "lon": "-66.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Medio Ventuari",
+      "en": "Medio Ventuari",
+      "slug": "medio-ventuari-ve020602"
+    },
+    "code": {
+      "id": "VE020602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0206",
+      "level": 2,
+      "name": {
+        "local": "Manapiare",
+        "en": "Manapiare",
+        "slug": "manapiare-ve0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0206",
+        "level": 2,
+        "name": {
+          "local": "Manapiare",
+          "en": "Manapiare",
+          "slug": "manapiare-ve0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.234",
+      "lon": "-66.143"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

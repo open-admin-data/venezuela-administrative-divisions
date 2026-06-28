@@ -1,0 +1,47 @@
+{
+  "id": "VE1302",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Crespo",
+    "en": "Crespo",
+    "slug": "crespo-ve1302"
+  },
+  "code": {
+    "id": "VE1302",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE13",
+    "level": 1,
+    "name": {
+      "local": "Lara",
+      "en": "Lara",
+      "slug": "lara-ve13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.312",
+    "lon": "-69.17"
+  },
+  "metadata": {},
+  "source": {}
+}

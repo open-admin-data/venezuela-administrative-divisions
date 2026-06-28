@@ -1,0 +1,47 @@
+{
+  "id": "VE2111",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Monte Carmelo",
+    "en": "Monte Carmelo",
+    "slug": "monte-carmelo-ve2111"
+  },
+  "code": {
+    "id": "VE2111",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.225",
+    "lon": "-70.848"
+  },
+  "metadata": {},
+  "source": {}
+}

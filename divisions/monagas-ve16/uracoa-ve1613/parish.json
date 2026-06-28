@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE161301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Uracoa",
+      "en": "Uracoa",
+      "slug": "uracoa-ve161301"
+    },
+    "code": {
+      "id": "VE161301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1613",
+      "level": 2,
+      "name": {
+        "local": "Uracoa",
+        "en": "Uracoa",
+        "slug": "uracoa-ve1613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1613",
+        "level": 2,
+        "name": {
+          "local": "Uracoa",
+          "en": "Uracoa",
+          "slug": "uracoa-ve1613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.899",
+      "lon": "-62.344"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

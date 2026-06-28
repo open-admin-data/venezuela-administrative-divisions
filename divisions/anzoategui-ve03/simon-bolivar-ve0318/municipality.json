@@ -1,0 +1,47 @@
+{
+  "id": "VE0318",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Simón Bolívar",
+    "en": "Simon Bolivar",
+    "slug": "simon-bolivar-ve0318"
+  },
+  "code": {
+    "id": "VE0318",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.953",
+    "lon": "-64.688"
+  },
+  "metadata": {},
+  "source": {}
+}

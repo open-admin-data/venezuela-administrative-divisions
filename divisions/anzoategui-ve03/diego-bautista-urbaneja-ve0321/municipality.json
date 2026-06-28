@@ -1,0 +1,47 @@
+{
+  "id": "VE0321",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Diego Bautista Urbaneja",
+    "en": "Diego Bautista Urbaneja",
+    "slug": "diego-bautista-urbaneja-ve0321"
+  },
+  "code": {
+    "id": "VE0321",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.291",
+    "lon": "-64.745"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE232001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bobures",
+      "en": "Bobures",
+      "slug": "bobures-ve232001"
+    },
+    "code": {
+      "id": "VE232001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2320",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2320",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.211",
+      "lon": "-71.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Batey",
+      "en": "El Batey",
+      "slug": "el-batey-ve232002"
+    },
+    "code": {
+      "id": "VE232002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2320",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2320",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.182",
+      "lon": "-71.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Gibraltar",
+      "en": "Gibraltar",
+      "slug": "gibraltar-ve232003"
+    },
+    "code": {
+      "id": "VE232003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2320",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2320",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.268",
+      "lon": "-71.065"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Heras",
+      "en": "Heras",
+      "slug": "heras-ve232004"
+    },
+    "code": {
+      "id": "VE232004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2320",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2320",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.052",
+      "lon": "-71.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monseñor Arturo Celestino Álvarez",
+      "en": "Monsenor Arturo Celestino Alvarez",
+      "slug": "monsenor-arturo-celestino-alvarez-ve232005"
+    },
+    "code": {
+      "id": "VE232005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2320",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2320",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.007",
+      "lon": "-71.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE232006",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rómulo Gallegos",
+      "en": "Romulo Gallegos",
+      "slug": "romulo-gallegos-ve232006"
+    },
+    "code": {
+      "id": "VE232006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2320",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve2320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2320",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve2320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.196",
+      "lon": "-70.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

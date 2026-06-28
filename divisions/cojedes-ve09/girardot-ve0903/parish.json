@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE090301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Baúl",
+      "en": "El Baul",
+      "slug": "el-baul-ve090301"
+    },
+    "code": {
+      "id": "VE090301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0903",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0903",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.802",
+      "lon": "-68.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE090302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve090302"
+    },
+    "code": {
+      "id": "VE090302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0903",
+      "level": 2,
+      "name": {
+        "local": "Girardot",
+        "en": "Girardot",
+        "slug": "girardot-ve0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0903",
+        "level": 2,
+        "name": {
+          "local": "Girardot",
+          "en": "Girardot",
+          "slug": "girardot-ve0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.027",
+      "lon": "-68.517"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

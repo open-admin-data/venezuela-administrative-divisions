@@ -1,0 +1,47 @@
+{
+  "id": "VE2025",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Simón Rodríguez",
+    "en": "Simón Rodríguez",
+    "slug": "simn-rodrguez-ve2025"
+  },
+  "code": {
+    "id": "VE2025",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.319",
+    "lon": "-71.844"
+  },
+  "metadata": {},
+  "source": {}
+}

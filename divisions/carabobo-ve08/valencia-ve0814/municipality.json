@@ -1,0 +1,47 @@
+{
+  "id": "VE0814",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Valencia",
+    "en": "Valencia",
+    "slug": "valencia-ve0814"
+  },
+  "code": {
+    "id": "VE0814",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE08",
+    "level": 1,
+    "name": {
+      "local": "Carabobo",
+      "en": "Carabobo",
+      "slug": "carabobo-ve08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.023",
+    "lon": "-68.003"
+  },
+  "metadata": {},
+  "source": {}
+}

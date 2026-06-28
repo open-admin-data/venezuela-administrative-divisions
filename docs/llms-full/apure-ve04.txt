@@ -1,0 +1,148 @@
+# Apure — Venezuela Administrative Divisions
+
+> 7 municipalitys, 26 parishs
+> Code: VE04
+> Coordinates: 7.074, -68.81
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Achaguas
+
+Code: VE0401, Coordinates: 7.229, -68.513
+Parishs: 6
+
+#### Apurito
+
+Code: VE040102, Coordinates: 7.796, -68.538
+
+#### El Yagual
+
+Code: VE040103, Coordinates: 7.351, -68.508
+
+#### Guachara
+
+Code: VE040104, Coordinates: 6.932, -68.489
+
+#### Mucuritas
+
+Code: VE040105, Coordinates: 7.763, -68.751
+
+#### Queseras del Medio
+
+Code: VE040106, Coordinates: 7.656, -67.927
+
+#### Urbana Achaguas
+
+Code: VE040101, Coordinates: 7.658, -68.301
+
+### Biruaca
+
+Code: VE0402, Coordinates: 7.812, -67.673
+Parishs: 1
+
+#### Urbana Biruaca
+
+Code: VE040201, Coordinates: 7.812, -67.673
+
+### Muñoz (Munoz)
+
+Code: VE0403, Coordinates: 7.596, -69.302
+Parishs: 5
+
+#### Mantecal
+
+Code: VE040302, Coordinates: 7.599, -69.188
+
+#### Quintero
+
+Code: VE040303, Coordinates: 7.729, -69.759
+
+#### Rincón Hondo (Rincon Hondo)
+
+Code: VE040304, Coordinates: 7.305, -69.249
+
+#### San Vicente
+
+Code: VE040305, Coordinates: 7.796, -69.56
+
+#### Urbana Bruzual
+
+Code: VE040301, Coordinates: 7.872, -69.197
+
+### Páez (Paez)
+
+Code: VE0404, Coordinates: 7.362, -70.086
+Parishs: 5
+
+#### Arismendi
+
+Code: VE040402, Coordinates: 7.501, -70.01
+
+#### El Amparo
+
+Code: VE040403, Coordinates: 7.089, -70.424
+
+#### San Camilo
+
+Code: VE040404, Coordinates: 7.317, -71.77
+
+#### Urbana Guasdualito
+
+Code: VE040401, Coordinates: 7.3, -71.086
+
+#### Urdaneta
+
+Code: VE040405, Coordinates: 7.137, -71.668
+
+### Pedro Camejo
+
+Code: VE0405, Coordinates: 6.902, -67.546
+Parishs: 3
+
+#### Codazzi
+
+Code: VE040502, Coordinates: 6.406, -68.19
+
+#### Cunaviche
+
+Code: VE040503, Coordinates: 7.058, -67.58
+
+#### San Juan de Payara
+
+Code: VE040501, Coordinates: 7.621, -67.566
+
+### Rómulo Gallegos (Romulo Gallegos)
+
+Code: VE0406, Coordinates: 6.798, -69.406
+Parishs: 2
+
+#### La Trinidad
+
+Code: VE040602, Coordinates: 7.199, -69.907
+
+#### Urbana Elorza
+
+Code: VE040601, Coordinates: 6.774, -69.379
+
+### San Fernando
+
+Code: VE0407, Coordinates: 7.544, -66.945
+Parishs: 4
+
+#### El Recreo
+
+Code: VE040702, Coordinates: 7.823, -67.341
+
+#### Peñalver (Penalver)
+
+Code: VE040703, Coordinates: 7.625, -66.804
+
+#### San Rafael de Atamaica
+
+Code: VE040704, Coordinates: 7.411, -66.882
+
+#### Urbana San Fernando de Apure
+
+Code: VE040701, Coordinates: 7.775, -67.445
+

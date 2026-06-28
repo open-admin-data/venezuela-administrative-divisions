@@ -1,0 +1,425 @@
+[
+  {
+    "id": "VE1301",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrés Eloy Blanco",
+      "en": "Andrés Eloy Blanco",
+      "slug": "andrs-eloy-blanco-ve1301"
+    },
+    "code": {
+      "id": "VE1301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.671",
+      "lon": "-69.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1302",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Crespo",
+      "en": "Crespo",
+      "slug": "crespo-ve1302"
+    },
+    "code": {
+      "id": "VE1302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.312",
+      "lon": "-69.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1303",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Iribarren",
+      "en": "Iribarren",
+      "slug": "iribarren-ve1303"
+    },
+    "code": {
+      "id": "VE1303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.116",
+      "lon": "-69.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1304",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jiménez",
+      "en": "Jimenez",
+      "slug": "jimenez-ve1304"
+    },
+    "code": {
+      "id": "VE1304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.935",
+      "lon": "-69.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1305",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Moran",
+      "en": "Moran",
+      "slug": "moran-ve1305"
+    },
+    "code": {
+      "id": "VE1305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.708",
+      "lon": "-69.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1306",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Palavecino",
+      "en": "Palavecino",
+      "slug": "palavecino-ve1306"
+    },
+    "code": {
+      "id": "VE1306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.994",
+      "lon": "-69.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1307",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simón Planas",
+      "en": "Simon Planas",
+      "slug": "simon-planas-ve1307"
+    },
+    "code": {
+      "id": "VE1307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.847",
+      "lon": "-69.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1308",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Torres",
+      "en": "Torres",
+      "slug": "torres-ve1308"
+    },
+    "code": {
+      "id": "VE1308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.164",
+      "lon": "-70.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1309",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urdaneta",
+      "en": "Urdaneta",
+      "slug": "urdaneta-ve1309"
+    },
+    "code": {
+      "id": "VE1309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.562",
+      "lon": "-69.553"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

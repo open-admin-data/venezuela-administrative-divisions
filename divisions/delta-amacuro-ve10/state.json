@@ -1,0 +1,34 @@
+{
+  "id": "VE10",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Delta Amacuro",
+    "en": "Delta Amacuro",
+    "slug": "delta-amacuro-ve10"
+  },
+  "code": {
+    "id": "VE10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 4,
+    "parish": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.885",
+    "lon": "-61.363"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/delta-amacuro-ve10/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

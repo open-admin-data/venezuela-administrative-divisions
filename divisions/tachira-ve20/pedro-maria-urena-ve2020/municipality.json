@@ -1,0 +1,47 @@
+{
+  "id": "VE2020",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pedro María Ureña",
+    "en": "Pedro Maria Urena",
+    "slug": "pedro-maria-urena-ve2020"
+  },
+  "code": {
+    "id": "VE2020",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.947",
+    "lon": "-72.428"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,942 @@
+[
+  {
+    "id": "VE2101",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrés Bello",
+      "en": "Andres Bello",
+      "slug": "andres-bello-ve2101"
+    },
+    "code": {
+      "id": "VE2101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.654",
+      "lon": "-70.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2102",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bocono",
+      "en": "Bocono",
+      "slug": "bocono-ve2102"
+    },
+    "code": {
+      "id": "VE2102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.238",
+      "lon": "-70.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2103",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve2103"
+    },
+    "code": {
+      "id": "VE2103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.367",
+      "lon": "-70.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2104",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Candelaria",
+      "en": "Candelaria",
+      "slug": "candelaria-ve2104"
+    },
+    "code": {
+      "id": "VE2104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.656",
+      "lon": "-70.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2105",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carache",
+      "en": "Carache",
+      "slug": "carache-ve2105"
+    },
+    "code": {
+      "id": "VE2105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.632",
+      "lon": "-70.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2106",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Escuque",
+      "en": "Escuque",
+      "slug": "escuque-ve2106"
+    },
+    "code": {
+      "id": "VE2106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.286",
+      "lon": "-70.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2107",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "José Felipe Márquez Cañizal",
+      "en": "Jose Felipe Marquez Canizal",
+      "slug": "jose-felipe-marquez-canizal-ve2107"
+    },
+    "code": {
+      "id": "VE2107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.867",
+      "lon": "-70.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2108",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juan Vicente Campo Elías",
+      "en": "Juan Vicente Campo Elias",
+      "slug": "juan-vicente-campo-elias-ve2108"
+    },
+    "code": {
+      "id": "VE2108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.431",
+      "lon": "-70.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2109",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "La Ceiba",
+      "en": "La Ceiba",
+      "slug": "la-ceiba-ve2109"
+    },
+    "code": {
+      "id": "VE2109",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.475",
+      "lon": "-70.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2110",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve2110"
+    },
+    "code": {
+      "id": "VE2110",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.588",
+      "lon": "-70.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2111",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Monte Carmelo",
+      "en": "Monte Carmelo",
+      "slug": "monte-carmelo-ve2111"
+    },
+    "code": {
+      "id": "VE2111",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.225",
+      "lon": "-70.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2112",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Motatan",
+      "en": "Motatan",
+      "slug": "motatan-ve2112"
+    },
+    "code": {
+      "id": "VE2112",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.453",
+      "lon": "-70.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2113",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pampan",
+      "en": "Pampan",
+      "slug": "pampan-ve2113"
+    },
+    "code": {
+      "id": "VE2113",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.519",
+      "lon": "-70.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2114",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pampanito",
+      "en": "Pampanito",
+      "slug": "pampanito-ve2114"
+    },
+    "code": {
+      "id": "VE2114",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.431",
+      "lon": "-70.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2115",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rafael Rangel",
+      "en": "Rafael Rangel",
+      "slug": "rafael-rangel-ve2115"
+    },
+    "code": {
+      "id": "VE2115",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.34",
+      "lon": "-70.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2116",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael de Carvajal",
+      "en": "San Rafael de Carvajal",
+      "slug": "san-rafael-de-carvajal-ve2116"
+    },
+    "code": {
+      "id": "VE2116",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.357",
+      "lon": "-70.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2117",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve2117"
+    },
+    "code": {
+      "id": "VE2117",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.491",
+      "lon": "-70.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2118",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve2118"
+    },
+    "code": {
+      "id": "VE2118",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.311",
+      "lon": "-70.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2119",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Urdaneta",
+      "en": "Urdaneta",
+      "slug": "urdaneta-ve2119"
+    },
+    "code": {
+      "id": "VE2119",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.134",
+      "lon": "-70.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2120",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valera",
+      "en": "Valera",
+      "slug": "valera-ve2120"
+    },
+    "code": {
+      "id": "VE2120",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.207",
+      "lon": "-70.664"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

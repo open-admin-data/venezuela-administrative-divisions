@@ -1,0 +1,47 @@
+{
+  "id": "VE1612",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sotillo",
+    "en": "Sotillo",
+    "slug": "sotillo-ve1612"
+  },
+  "code": {
+    "id": "VE1612",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE16",
+    "level": 1,
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.636",
+    "lon": "-62.459"
+  },
+  "metadata": {},
+  "source": {}
+}

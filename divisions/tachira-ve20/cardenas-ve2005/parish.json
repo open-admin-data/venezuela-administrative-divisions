@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE200502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Amenodoro Rangel Lamus",
+      "en": "Amenodoro Rangel Lamus",
+      "slug": "amenodoro-rangel-lamus-ve200502"
+    },
+    "code": {
+      "id": "VE200502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2005",
+      "level": 2,
+      "name": {
+        "local": "Cárdenas",
+        "en": "Cardenas",
+        "slug": "cardenas-ve2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2005",
+        "level": 2,
+        "name": {
+          "local": "Cárdenas",
+          "en": "Cardenas",
+          "slug": "cardenas-ve2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.804",
+      "lon": "-72.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cárdenas",
+      "en": "Cardenas",
+      "slug": "cardenas-ve200501"
+    },
+    "code": {
+      "id": "VE200501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2005",
+      "level": 2,
+      "name": {
+        "local": "Cárdenas",
+        "en": "Cardenas",
+        "slug": "cardenas-ve2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2005",
+        "level": 2,
+        "name": {
+          "local": "Cárdenas",
+          "en": "Cardenas",
+          "slug": "cardenas-ve2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.824",
+      "lon": "-72.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Florida",
+      "en": "La Florida",
+      "slug": "la-florida-ve200503"
+    },
+    "code": {
+      "id": "VE200503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2005",
+      "level": 2,
+      "name": {
+        "local": "Cárdenas",
+        "en": "Cardenas",
+        "slug": "cardenas-ve2005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2005",
+        "level": 2,
+        "name": {
+          "local": "Cárdenas",
+          "en": "Cardenas",
+          "slug": "cardenas-ve2005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.774",
+      "lon": "-72.052"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

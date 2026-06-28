@@ -1,0 +1,240 @@
+# Guarico — Venezuela Administrative Divisions
+
+> 15 municipalitys, 39 parishs
+> Code: VE12
+> Coordinates: 8.831, -66.381
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Camaguan
+
+Code: VE1201, Coordinates: 8.166, -67.559
+Parishs: 3
+
+#### Camaguan
+
+Code: VE120101, Coordinates: 8.218, -67.599
+
+#### Puerto Miranda
+
+Code: VE120102, Coordinates: 7.956, -67.439
+
+#### Uverito
+
+Code: VE120103, Coordinates: 8.116, -67.49
+
+### Chaguaramas
+
+Code: VE1202, Coordinates: 9.333, -66.331
+Parishs: 1
+
+#### Chaguaramas
+
+Code: VE120201, Coordinates: 9.333, -66.331
+
+### El Socorro
+
+Code: VE1203, Coordinates: 8.515, -65.648
+Parishs: 1
+
+#### El Socorro
+
+Code: VE120301, Coordinates: 8.515, -65.648
+
+### Francisco de Miranda
+
+Code: VE1208, Coordinates: 8.622, -67.362
+Parishs: 4
+
+#### Capital Calabozo
+
+Code: VE120801, Coordinates: 8.592, -67.469
+
+#### El Calvario
+
+Code: VE120802, Coordinates: 8.624, -66.897
+
+#### El Rastro
+
+Code: VE120803, Coordinates: 9.079, -67.509
+
+#### Guardatinajas
+
+Code: VE120804, Coordinates: 8.76, -67.899
+
+### José Félix Ribas (Jose Felix Ribas)
+
+Code: VE1211, Coordinates: 9.387, -65.747
+Parishs: 2
+
+#### Capital Tucupido
+
+Code: VE121101, Coordinates: 9.296, -65.718
+
+#### San Rafael de Laya
+
+Code: VE121102, Coordinates: 9.569, -65.714
+
+### José Tadeo Monagas (Jose Tadeo Monagas)
+
+Code: VE1209, Coordinates: 9.644, -66.334
+Parishs: 7
+
+#### Capital Altagracia de Orituco
+
+Code: VE120901, Coordinates: 9.927, -66.387
+
+#### Lezama
+
+Code: VE120902, Coordinates: 9.649, -66.334
+
+#### Libertad de Orituco
+
+Code: VE120903, Coordinates: 9.39, -66.533
+
+#### Paso Real de Macaira
+
+Code: VE120904, Coordinates: 9.743, -66.077
+
+#### San Francisco de Macaira
+
+Code: VE120905, Coordinates: 9.931, -66.204
+
+#### San Rafael de Orituco
+
+Code: VE120906, Coordinates: 9.855, -66.506
+
+#### Soublette
+
+Code: VE120907, Coordinates: 9.903, -66.045
+
+### Juan Germán Roscio (Juan German Roscio)
+
+Code: VE1212, Coordinates: 9.777, -67.286
+Parishs: 3
+
+#### Cantagallo
+
+Code: VE121202, Coordinates: 9.785, -67.448
+
+#### Capital San Juan de los Morros
+
+Code: VE121201, Coordinates: 9.893, -67.34
+
+#### Parapara
+
+Code: VE121203, Coordinates: 9.694, -67.222
+
+### Julián Mellado (Julian Mellado)
+
+Code: VE1207, Coordinates: 9.41, -67.124
+Parishs: 2
+
+#### Capital el Sombrero
+
+Code: VE120701, Coordinates: 9.445, -67.134
+
+#### Sosa
+
+Code: VE120702, Coordinates: 9.239, -67.223
+
+### Las Mercedes
+
+Code: VE1206, Coordinates: 8.421, -66.5
+Parishs: 3
+
+#### Cabruta
+
+Code: VE120602, Coordinates: 7.938, -66.44
+
+#### Capital las Mercedes
+
+Code: VE120601, Coordinates: 8.906, -66.479
+
+#### Santa Rita de Manapire
+
+Code: VE120603, Coordinates: 8.344, -66.505
+
+### Leonardo Infante
+
+Code: VE1205, Coordinates: 8.642, -66.013
+Parishs: 2
+
+#### Capital Valle de la Pascua
+
+Code: VE120501, Coordinates: 9.165, -66.062
+
+#### Espino
+
+Code: VE120502, Coordinates: 8.321, -65.945
+
+### Ortiz
+
+Code: VE1210, Coordinates: 9.561, -67.566
+Parishs: 4
+
+#### Capital Ortiz
+
+Code: VE121001, Coordinates: 9.422, -67.344
+
+#### San Francisco de Tiznados
+
+Code: VE121002, Coordinates: 9.493, -67.754
+
+#### San José de Tiznados (San Jose de Tiznados)
+
+Code: VE121003, Coordinates: 9.379, -67.621
+
+#### San Lorenzo de Tiznados
+
+Code: VE121004, Coordinates: 9.784, -67.669
+
+### Pedro Zaraza
+
+Code: VE1215, Coordinates: 9.23, -65.389
+Parishs: 2
+
+#### Capital Zaraza
+
+Code: VE121501, Coordinates: 9.182, -65.388
+
+#### San José de Unare (San Jose de Unare)
+
+Code: VE121502, Coordinates: 9.538, -65.395
+
+### San Gerónimo de Guayabal (San Geronimo de Guayabal)
+
+Code: VE1204, Coordinates: 8.071, -67.184
+Parishs: 2
+
+#### Capital San Gerónimo de Guayabal (Capital San Geronimo de Guayabal)
+
+Code: VE120401, Coordinates: 8.108, -67.299
+
+#### Cazorla
+
+Code: VE120402, Coordinates: 8.001, -66.992
+
+### San José de Guaribe (San Jose de Guaribe)
+
+Code: VE1213, Coordinates: 9.78, -65.828
+Parishs: 1
+
+#### San José de Guaribe (San Jose de Guaribe)
+
+Code: VE121301, Coordinates: 9.78, -65.828
+
+### Santa María de Ipire (Santa Maria de Ipire)
+
+Code: VE1214, Coordinates: 8.472, -65.384
+Parishs: 2
+
+#### Altamira
+
+Code: VE121402, Coordinates: 8.602, -65.479
+
+#### Capital Santa María de Ipire (Capital Santa Maria de Ipire)
+
+Code: VE121401, Coordinates: 8.472, -65.311
+

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE111502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boca de Tocuyo",
+      "en": "Boca de Tocuyo",
+      "slug": "boca-de-tocuyo-ve111502"
+    },
+    "code": {
+      "id": "VE111502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1115",
+      "level": 2,
+      "name": {
+        "local": "Monseñor Iturriza",
+        "en": "Monsenor Iturriza",
+        "slug": "monsenor-iturriza-ve1115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1115",
+        "level": 2,
+        "name": {
+          "local": "Monseñor Iturriza",
+          "en": "Monsenor Iturriza",
+          "slug": "monsenor-iturriza-ve1115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.033",
+      "lon": "-68.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chichiriviche",
+      "en": "Chichiriviche",
+      "slug": "chichiriviche-ve111501"
+    },
+    "code": {
+      "id": "VE111501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1115",
+      "level": 2,
+      "name": {
+        "local": "Monseñor Iturriza",
+        "en": "Monsenor Iturriza",
+        "slug": "monsenor-iturriza-ve1115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1115",
+        "level": 2,
+        "name": {
+          "local": "Monseñor Iturriza",
+          "en": "Monsenor Iturriza",
+          "slug": "monsenor-iturriza-ve1115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.94",
+      "lon": "-68.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tocuyo de la Costa",
+      "en": "Tocuyo de la Costa",
+      "slug": "tocuyo-de-la-costa-ve111503"
+    },
+    "code": {
+      "id": "VE111503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1115",
+      "level": 2,
+      "name": {
+        "local": "Monseñor Iturriza",
+        "en": "Monsenor Iturriza",
+        "slug": "monsenor-iturriza-ve1115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1115",
+        "level": 2,
+        "name": {
+          "local": "Monseñor Iturriza",
+          "en": "Monsenor Iturriza",
+          "slug": "monsenor-iturriza-ve1115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.852",
+      "lon": "-68.665"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE201801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Michelena",
+      "en": "Capital Michelena",
+      "slug": "capital-michelena-ve201801"
+    },
+    "code": {
+      "id": "VE201801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2018",
+      "level": 2,
+      "name": {
+        "local": "Michelena",
+        "en": "Michelena",
+        "slug": "michelena-ve2018"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2018",
+        "level": 2,
+        "name": {
+          "local": "Michelena",
+          "en": "Michelena",
+          "slug": "michelena-ve2018"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.01",
+      "lon": "-72.162"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

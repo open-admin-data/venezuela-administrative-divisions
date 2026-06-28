@@ -1,0 +1,650 @@
+[
+  {
+    "id": "VE210204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-ve210204"
+    },
+    "code": {
+      "id": "VE210204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.323",
+      "lon": "-70.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bocono",
+      "en": "Bocono",
+      "slug": "bocono-ve210201"
+    },
+    "code": {
+      "id": "VE210201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.22",
+      "lon": "-70.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Burbusay",
+      "en": "Burbusay",
+      "slug": "burbusay-ve210205"
+    },
+    "code": {
+      "id": "VE210205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.426",
+      "lon": "-70.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-ve210202"
+    },
+    "code": {
+      "id": "VE210202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.261",
+      "lon": "-70.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210206",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "General Rivas",
+      "en": "General Rivas",
+      "slug": "general-rivas-ve210206"
+    },
+    "code": {
+      "id": "VE210206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.035",
+      "lon": "-70.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210207",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guaramacal",
+      "en": "Guaramacal",
+      "slug": "guaramacal-ve210207"
+    },
+    "code": {
+      "id": "VE210207",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.149",
+      "lon": "-70.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210209",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monseñor Jáuregui",
+      "en": "Monsenor Jauregui",
+      "slug": "monsenor-jauregui-ve210209"
+    },
+    "code": {
+      "id": "VE210209",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.101",
+      "lon": "-70.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mosquey",
+      "en": "Mosquey",
+      "slug": "mosquey-ve210203"
+    },
+    "code": {
+      "id": "VE210203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.293",
+      "lon": "-70.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210210",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rafael Rangel",
+      "en": "Rafael Rangel",
+      "slug": "rafael-rangel-ve210210"
+    },
+    "code": {
+      "id": "VE210210",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.338",
+      "lon": "-70.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210212",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-ve210212"
+    },
+    "code": {
+      "id": "VE210212",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.186",
+      "lon": "-70.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210211",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-ve210211"
+    },
+    "code": {
+      "id": "VE210211",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.413",
+      "lon": "-70.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210208",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Vega de Guaramacal",
+      "en": "Vega de Guaramacal",
+      "slug": "vega-de-guaramacal-ve210208"
+    },
+    "code": {
+      "id": "VE210208",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2102",
+      "level": 2,
+      "name": {
+        "local": "Bocono",
+        "en": "Bocono",
+        "slug": "bocono-ve2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2102",
+        "level": 2,
+        "name": {
+          "local": "Bocono",
+          "en": "Bocono",
+          "slug": "bocono-ve2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.258",
+      "lon": "-70.118"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

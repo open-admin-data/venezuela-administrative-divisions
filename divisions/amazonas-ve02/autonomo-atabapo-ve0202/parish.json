@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE020203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caname",
+      "en": "Caname",
+      "slug": "caname-ve020203"
+    },
+    "code": {
+      "id": "VE020203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0202",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atabapo",
+        "en": "Autonomo Atabapo",
+        "slug": "autonomo-atabapo-ve0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0202",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atabapo",
+          "en": "Autonomo Atabapo",
+          "slug": "autonomo-atabapo-ve0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.461",
+      "lon": "-67.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ucata",
+      "en": "Ucata",
+      "slug": "ucata-ve020201"
+    },
+    "code": {
+      "id": "VE020201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0202",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atabapo",
+        "en": "Autonomo Atabapo",
+        "slug": "autonomo-atabapo-ve0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0202",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atabapo",
+          "en": "Autonomo Atabapo",
+          "slug": "autonomo-atabapo-ve0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.309",
+      "lon": "-67.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE020202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Yacapana",
+      "en": "Yacapana",
+      "slug": "yacapana-ve020202"
+    },
+    "code": {
+      "id": "VE020202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0202",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Atabapo",
+        "en": "Autonomo Atabapo",
+        "slug": "autonomo-atabapo-ve0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0202",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Atabapo",
+          "en": "Autonomo Atabapo",
+          "slug": "autonomo-atabapo-ve0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "3.782",
+      "lon": "-66.544"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE081001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Naguanagua",
+      "en": "Urbana Naguanagua",
+      "slug": "urbana-naguanagua-ve081001"
+    },
+    "code": {
+      "id": "VE081001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0810",
+      "level": 2,
+      "name": {
+        "local": "Naguanagua",
+        "en": "Naguanagua",
+        "slug": "naguanagua-ve0810"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0810",
+        "level": 2,
+        "name": {
+          "local": "Naguanagua",
+          "en": "Naguanagua",
+          "slug": "naguanagua-ve0810"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.285",
+      "lon": "-68.069"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

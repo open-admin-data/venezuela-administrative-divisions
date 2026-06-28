@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE202305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Dr. Francisco Romero Lobo",
+      "en": "Dr. Francisco Romero Lobo",
+      "slug": "dr-francisco-romero-lobo-ve202305"
+    },
+    "code": {
+      "id": "VE202305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2023",
+      "level": 2,
+      "name": {
+        "local": "San Cristóbal",
+        "en": "San Cristobal",
+        "slug": "san-cristobal-ve2023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2023",
+        "level": 2,
+        "name": {
+          "local": "San Cristóbal",
+          "en": "San Cristobal",
+          "slug": "san-cristobal-ve2023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.725",
+      "lon": "-72.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Concordia",
+      "en": "La Concordia",
+      "slug": "la-concordia-ve202301"
+    },
+    "code": {
+      "id": "VE202301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2023",
+      "level": 2,
+      "name": {
+        "local": "San Cristóbal",
+        "en": "San Cristobal",
+        "slug": "san-cristobal-ve2023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2023",
+        "level": 2,
+        "name": {
+          "local": "San Cristóbal",
+          "en": "San Cristobal",
+          "slug": "san-cristobal-ve2023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.723",
+      "lon": "-72.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedro María Morantes",
+      "en": "Pedro Maria Morantes",
+      "slug": "pedro-maria-morantes-ve202302"
+    },
+    "code": {
+      "id": "VE202302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2023",
+      "level": 2,
+      "name": {
+        "local": "San Cristóbal",
+        "en": "San Cristobal",
+        "slug": "san-cristobal-ve2023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2023",
+        "level": 2,
+        "name": {
+          "local": "San Cristóbal",
+          "en": "San Cristobal",
+          "slug": "san-cristobal-ve2023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.76",
+      "lon": "-72.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan Bautista",
+      "en": "San Juan Bautista",
+      "slug": "san-juan-bautista-ve202303"
+    },
+    "code": {
+      "id": "VE202303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2023",
+      "level": 2,
+      "name": {
+        "local": "San Cristóbal",
+        "en": "San Cristobal",
+        "slug": "san-cristobal-ve2023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2023",
+        "level": 2,
+        "name": {
+          "local": "San Cristóbal",
+          "en": "San Cristobal",
+          "slug": "san-cristobal-ve2023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.79",
+      "lon": "-72.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Sebastián",
+      "en": "San Sebastian",
+      "slug": "san-sebastian-ve202304"
+    },
+    "code": {
+      "id": "VE202304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2023",
+      "level": 2,
+      "name": {
+        "local": "San Cristóbal",
+        "en": "San Cristobal",
+        "slug": "san-cristobal-ve2023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2023",
+        "level": 2,
+        "name": {
+          "local": "San Cristóbal",
+          "en": "San Cristobal",
+          "slug": "san-cristobal-ve2023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.735",
+      "lon": "-72.257"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

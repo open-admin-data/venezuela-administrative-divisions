@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE191502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bideau",
+      "en": "Bideau",
+      "slug": "bideau-ve191502"
+    },
+    "code": {
+      "id": "VE191502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1915",
+      "level": 2,
+      "name": {
+        "local": "Valdez",
+        "en": "Valdez",
+        "slug": "valdez-ve1915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1915",
+        "level": 2,
+        "name": {
+          "local": "Valdez",
+          "en": "Valdez",
+          "slug": "valdez-ve1915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.654",
+      "lon": "-62.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cristóbal Colon",
+      "en": "Cristobal Colon",
+      "slug": "cristobal-colon-ve191503"
+    },
+    "code": {
+      "id": "VE191503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1915",
+      "level": 2,
+      "name": {
+        "local": "Valdez",
+        "en": "Valdez",
+        "slug": "valdez-ve1915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1915",
+        "level": 2,
+        "name": {
+          "local": "Valdez",
+          "en": "Valdez",
+          "slug": "valdez-ve1915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.684",
+      "lon": "-61.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guiria",
+      "en": "Guiria",
+      "slug": "guiria-ve191501"
+    },
+    "code": {
+      "id": "VE191501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1915",
+      "level": 2,
+      "name": {
+        "local": "Valdez",
+        "en": "Valdez",
+        "slug": "valdez-ve1915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1915",
+        "level": 2,
+        "name": {
+          "local": "Valdez",
+          "en": "Valdez",
+          "slug": "valdez-ve1915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.616",
+      "lon": "-62.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Punta de Piedras",
+      "en": "Punta de Piedras",
+      "slug": "punta-de-piedras-ve191504"
+    },
+    "code": {
+      "id": "VE191504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1915",
+      "level": 2,
+      "name": {
+        "local": "Valdez",
+        "en": "Valdez",
+        "slug": "valdez-ve1915"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1915",
+        "level": 2,
+        "name": {
+          "local": "Valdez",
+          "en": "Valdez",
+          "slug": "valdez-ve1915"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.615",
+      "lon": "-62.417"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

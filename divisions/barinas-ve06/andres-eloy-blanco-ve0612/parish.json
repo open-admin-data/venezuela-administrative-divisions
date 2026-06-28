@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE061201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Cantón",
+      "en": "El Canton",
+      "slug": "el-canton-ve061201"
+    },
+    "code": {
+      "id": "VE061201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0612",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andres Eloy Blanco",
+        "slug": "andres-eloy-blanco-ve0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0612",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andres Eloy Blanco",
+          "slug": "andres-eloy-blanco-ve0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.527",
+      "lon": "-70.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Puerto Vivas",
+      "en": "Puerto Vivas",
+      "slug": "puerto-vivas-ve061203"
+    },
+    "code": {
+      "id": "VE061203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0612",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andres Eloy Blanco",
+        "slug": "andres-eloy-blanco-ve0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0612",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andres Eloy Blanco",
+          "slug": "andres-eloy-blanco-ve0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.482",
+      "lon": "-71.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz de Guacas",
+      "en": "Santa Cruz de Guacas",
+      "slug": "santa-cruz-de-guacas-ve061202"
+    },
+    "code": {
+      "id": "VE061202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0612",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andres Eloy Blanco",
+        "slug": "andres-eloy-blanco-ve0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0612",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andres Eloy Blanco",
+          "slug": "andres-eloy-blanco-ve0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.398",
+      "lon": "-70.967"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE0811",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Puerto Cabello",
+    "en": "Puerto Cabello",
+    "slug": "puerto-cabello-ve0811"
+  },
+  "code": {
+    "id": "VE0811",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE08",
+    "level": 1,
+    "name": {
+      "local": "Carabobo",
+      "en": "Carabobo",
+      "slug": "carabobo-ve08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.409",
+    "lon": "-68.02"
+  },
+  "metadata": {},
+  "source": {}
+}

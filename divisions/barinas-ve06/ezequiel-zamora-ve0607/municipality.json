@@ -1,0 +1,47 @@
+{
+  "id": "VE0607",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ezequiel Zamora",
+    "en": "Ezequiel Zamora",
+    "slug": "ezequiel-zamora-ve0607"
+  },
+  "code": {
+    "id": "VE0607",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE06",
+    "level": 1,
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE06",
+      "level": 1,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve06"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.811",
+    "lon": "-71.068"
+  },
+  "metadata": {},
+  "source": {}
+}

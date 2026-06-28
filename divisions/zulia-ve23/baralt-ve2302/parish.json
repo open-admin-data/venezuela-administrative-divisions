@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE230202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "General Urdaneta",
+      "en": "General Urdaneta",
+      "slug": "general-urdaneta-ve230202"
+    },
+    "code": {
+      "id": "VE230202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2302",
+      "level": 2,
+      "name": {
+        "local": "Baralt",
+        "en": "Baralt",
+        "slug": "baralt-ve2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2302",
+        "level": 2,
+        "name": {
+          "local": "Baralt",
+          "en": "Baralt",
+          "slug": "baralt-ve2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.674",
+      "lon": "-70.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve230203"
+    },
+    "code": {
+      "id": "VE230203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2302",
+      "level": 2,
+      "name": {
+        "local": "Baralt",
+        "en": "Baralt",
+        "slug": "baralt-ve2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2302",
+        "level": 2,
+        "name": {
+          "local": "Baralt",
+          "en": "Baralt",
+          "slug": "baralt-ve2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.759",
+      "lon": "-70.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Guanipa Matos",
+      "en": "Manuel Guanipa Matos",
+      "slug": "manuel-guanipa-matos-ve230204"
+    },
+    "code": {
+      "id": "VE230204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2302",
+      "level": 2,
+      "name": {
+        "local": "Baralt",
+        "en": "Baralt",
+        "slug": "baralt-ve2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2302",
+        "level": 2,
+        "name": {
+          "local": "Baralt",
+          "en": "Baralt",
+          "slug": "baralt-ve2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.139",
+      "lon": "-70.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Marcelino Briceño",
+      "en": "Marcelino Briceno",
+      "slug": "marcelino-briceno-ve230205"
+    },
+    "code": {
+      "id": "VE230205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2302",
+      "level": 2,
+      "name": {
+        "local": "Baralt",
+        "en": "Baralt",
+        "slug": "baralt-ve2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2302",
+        "level": 2,
+        "name": {
+          "local": "Baralt",
+          "en": "Baralt",
+          "slug": "baralt-ve2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.651",
+      "lon": "-70.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230206",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-ve230206"
+    },
+    "code": {
+      "id": "VE230206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2302",
+      "level": 2,
+      "name": {
+        "local": "Baralt",
+        "en": "Baralt",
+        "slug": "baralt-ve2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2302",
+        "level": 2,
+        "name": {
+          "local": "Baralt",
+          "en": "Baralt",
+          "slug": "baralt-ve2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.872",
+      "lon": "-70.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Timoteo",
+      "en": "San Timoteo",
+      "slug": "san-timoteo-ve230201"
+    },
+    "code": {
+      "id": "VE230201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2302",
+      "level": 2,
+      "name": {
+        "local": "Baralt",
+        "en": "Baralt",
+        "slug": "baralt-ve2302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2302",
+        "level": 2,
+        "name": {
+          "local": "Baralt",
+          "en": "Baralt",
+          "slug": "baralt-ve2302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.825",
+      "lon": "-71.043"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

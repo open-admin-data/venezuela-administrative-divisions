@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE230902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Andrés Bello",
+      "en": "Andres Bello",
+      "slug": "andres-bello-ve230902"
+    },
+    "code": {
+      "id": "VE230902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2309",
+      "level": 2,
+      "name": {
+        "local": "La Cañada de Urdaneta",
+        "en": "La Canada de Urdaneta",
+        "slug": "la-canada-de-urdaneta-ve2309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2309",
+        "level": 2,
+        "name": {
+          "local": "La Cañada de Urdaneta",
+          "en": "La Canada de Urdaneta",
+          "slug": "la-canada-de-urdaneta-ve2309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.409",
+      "lon": "-72.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chiquinquira",
+      "en": "Chiquinquira",
+      "slug": "chiquinquira-ve230903"
+    },
+    "code": {
+      "id": "VE230903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2309",
+      "level": 2,
+      "name": {
+        "local": "La Cañada de Urdaneta",
+        "en": "La Canada de Urdaneta",
+        "slug": "la-canada-de-urdaneta-ve2309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2309",
+        "level": 2,
+        "name": {
+          "local": "La Cañada de Urdaneta",
+          "en": "La Canada de Urdaneta",
+          "slug": "la-canada-de-urdaneta-ve2309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.473",
+      "lon": "-71.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Concepción",
+      "en": "Concepcion",
+      "slug": "concepcion-ve230901"
+    },
+    "code": {
+      "id": "VE230901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2309",
+      "level": 2,
+      "name": {
+        "local": "La Cañada de Urdaneta",
+        "en": "La Canada de Urdaneta",
+        "slug": "la-canada-de-urdaneta-ve2309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2309",
+        "level": 2,
+        "name": {
+          "local": "La Cañada de Urdaneta",
+          "en": "La Canada de Urdaneta",
+          "slug": "la-canada-de-urdaneta-ve2309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.417",
+      "lon": "-71.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Carmelo",
+      "en": "El Carmelo",
+      "slug": "el-carmelo-ve230904"
+    },
+    "code": {
+      "id": "VE230904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2309",
+      "level": 2,
+      "name": {
+        "local": "La Cañada de Urdaneta",
+        "en": "La Canada de Urdaneta",
+        "slug": "la-canada-de-urdaneta-ve2309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2309",
+        "level": 2,
+        "name": {
+          "local": "La Cañada de Urdaneta",
+          "en": "La Canada de Urdaneta",
+          "slug": "la-canada-de-urdaneta-ve2309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.353",
+      "lon": "-71.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230905",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Potreritos",
+      "en": "Potreritos",
+      "slug": "potreritos-ve230905"
+    },
+    "code": {
+      "id": "VE230905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2309",
+      "level": 2,
+      "name": {
+        "local": "La Cañada de Urdaneta",
+        "en": "La Canada de Urdaneta",
+        "slug": "la-canada-de-urdaneta-ve2309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2309",
+        "level": 2,
+        "name": {
+          "local": "La Cañada de Urdaneta",
+          "en": "La Canada de Urdaneta",
+          "slug": "la-canada-de-urdaneta-ve2309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.22",
+      "lon": "-71.953"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE090901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "General En Jefe José Laurencio Silva",
+      "en": "General En Jefe Jose Laurencio Silva",
+      "slug": "general-en-jefe-jose-laurencio-silva-ve090901"
+    },
+    "code": {
+      "id": "VE090901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0909",
+      "level": 2,
+      "name": {
+        "local": "Tinaco",
+        "en": "Tinaco",
+        "slug": "tinaco-ve0909"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0909",
+        "level": 2,
+        "name": {
+          "local": "Tinaco",
+          "en": "Tinaco",
+          "slug": "tinaco-ve0909"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.438",
+      "lon": "-68.351"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE200702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alberto Adriani",
+      "en": "Alberto Adriani",
+      "slug": "alberto-adriani-ve200702"
+    },
+    "code": {
+      "id": "VE200702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2007",
+      "level": 2,
+      "name": {
+        "local": "Fernández Feo",
+        "en": "Fernandez Feo",
+        "slug": "fernandez-feo-ve2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2007",
+        "level": 2,
+        "name": {
+          "local": "Fernández Feo",
+          "en": "Fernandez Feo",
+          "slug": "fernandez-feo-ve2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.452",
+      "lon": "-72.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Fernández Feo",
+      "en": "Fernandez Feo",
+      "slug": "fernandez-feo-ve200701"
+    },
+    "code": {
+      "id": "VE200701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2007",
+      "level": 2,
+      "name": {
+        "local": "Fernández Feo",
+        "en": "Fernandez Feo",
+        "slug": "fernandez-feo-ve2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2007",
+        "level": 2,
+        "name": {
+          "local": "Fernández Feo",
+          "en": "Fernandez Feo",
+          "slug": "fernandez-feo-ve2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.596",
+      "lon": "-71.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-ve200703"
+    },
+    "code": {
+      "id": "VE200703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2007",
+      "level": 2,
+      "name": {
+        "local": "Fernández Feo",
+        "en": "Fernandez Feo",
+        "slug": "fernandez-feo-ve2007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2007",
+        "level": 2,
+        "name": {
+          "local": "Fernández Feo",
+          "en": "Fernandez Feo",
+          "slug": "fernandez-feo-ve2007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.631",
+      "lon": "-72.07"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE081201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana San Diego",
+      "en": "Urbana San Diego",
+      "slug": "urbana-san-diego-ve081201"
+    },
+    "code": {
+      "id": "VE081201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0812",
+      "level": 2,
+      "name": {
+        "local": "San Diego",
+        "en": "San Diego",
+        "slug": "san-diego-ve0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0812",
+        "level": 2,
+        "name": {
+          "local": "San Diego",
+          "en": "San Diego",
+          "slug": "san-diego-ve0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.271",
+      "lon": "-67.962"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

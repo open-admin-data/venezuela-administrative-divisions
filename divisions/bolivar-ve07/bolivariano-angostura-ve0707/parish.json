@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE070702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Barceloneta",
+      "en": "Barceloneta",
+      "slug": "barceloneta-ve070702"
+    },
+    "code": {
+      "id": "VE070702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0707",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Angostura",
+        "en": "Bolivariano Angostura",
+        "slug": "bolivariano-angostura-ve0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0707",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Angostura",
+          "en": "Bolivariano Angostura",
+          "slug": "bolivariano-angostura-ve0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.37",
+      "lon": "-63.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Angostura",
+      "en": "Capital Angostura",
+      "slug": "capital-angostura-ve070701"
+    },
+    "code": {
+      "id": "VE070701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0707",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Angostura",
+        "en": "Bolivariano Angostura",
+        "slug": "bolivariano-angostura-ve0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0707",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Angostura",
+          "en": "Bolivariano Angostura",
+          "slug": "bolivariano-angostura-ve0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.679",
+      "lon": "-63.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve070703"
+    },
+    "code": {
+      "id": "VE070703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0707",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Angostura",
+        "en": "Bolivariano Angostura",
+        "slug": "bolivariano-angostura-ve0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0707",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Angostura",
+          "en": "Bolivariano Angostura",
+          "slug": "bolivariano-angostura-ve0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.943",
+      "lon": "-63.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Bárbara",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ve070704"
+    },
+    "code": {
+      "id": "VE070704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0707",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Angostura",
+        "en": "Bolivariano Angostura",
+        "slug": "bolivariano-angostura-ve0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0707",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Angostura",
+          "en": "Bolivariano Angostura",
+          "slug": "bolivariano-angostura-ve0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.288",
+      "lon": "-63.238"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

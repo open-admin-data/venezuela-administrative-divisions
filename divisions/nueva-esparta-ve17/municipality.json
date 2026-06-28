@@ -1,0 +1,519 @@
+[
+  {
+    "id": "VE1701",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Antolín del Campo",
+      "en": "Antolin del Campo",
+      "slug": "antolin-del-campo-ve1701"
+    },
+    "code": {
+      "id": "VE1701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.12",
+      "lon": "-63.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1702",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arismendi",
+      "en": "Arismendi",
+      "slug": "arismendi-ve1702"
+    },
+    "code": {
+      "id": "VE1702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.03",
+      "lon": "-63.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1703",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Díaz",
+      "en": "Diaz",
+      "slug": "diaz-ve1703"
+    },
+    "code": {
+      "id": "VE1703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.971",
+      "lon": "-63.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1704",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "García",
+      "en": "Garcia",
+      "slug": "garcia-ve1704"
+    },
+    "code": {
+      "id": "VE1704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.947",
+      "lon": "-63.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1705",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gómez",
+      "en": "Gomez",
+      "slug": "gomez-ve1705"
+    },
+    "code": {
+      "id": "VE1705",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.08",
+      "lon": "-63.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1709",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Macanao",
+      "en": "Macanao",
+      "slug": "macanao-ve1709"
+    },
+    "code": {
+      "id": "VE1709",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.01",
+      "lon": "-64.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1706",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maneiro",
+      "en": "Maneiro",
+      "slug": "maneiro-ve1706"
+    },
+    "code": {
+      "id": "VE1706",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.006",
+      "lon": "-63.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1707",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Marcano",
+      "en": "Marcano",
+      "slug": "marcano-ve1707"
+    },
+    "code": {
+      "id": "VE1707",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.067",
+      "lon": "-63.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1708",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mariño",
+      "en": "Marino",
+      "slug": "marino-ve1708"
+    },
+    "code": {
+      "id": "VE1708",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.934",
+      "lon": "-63.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1710",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tubores",
+      "en": "Tubores",
+      "slug": "tubores-ve1710"
+    },
+    "code": {
+      "id": "VE1710",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.938",
+      "lon": "-64.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1711",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Villalba",
+      "en": "Villalba",
+      "slug": "villalba-ve1711"
+    },
+    "code": {
+      "id": "VE1711",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.771",
+      "lon": "-63.95"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

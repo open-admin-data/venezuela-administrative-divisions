@@ -1,0 +1,47 @@
+{
+  "id": "VE0602",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Antonio José de Sucre",
+    "en": "Antonio Jose de Sucre",
+    "slug": "antonio-jose-de-sucre-ve0602"
+  },
+  "code": {
+    "id": "VE0602",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE06",
+    "level": 1,
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE06",
+      "level": 1,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve06"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.177",
+    "lon": "-70.775"
+  },
+  "metadata": {},
+  "source": {}
+}

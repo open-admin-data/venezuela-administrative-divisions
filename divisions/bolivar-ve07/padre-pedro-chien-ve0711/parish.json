@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE071101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Padre Pedro Chien",
+      "en": "Seccion Capital Padre Pedro Chien",
+      "slug": "seccion-capital-padre-pedro-chien-ve071101"
+    },
+    "code": {
+      "id": "VE071101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0711",
+      "level": 2,
+      "name": {
+        "local": "Padre Pedro Chien",
+        "en": "Padre Pedro Chien",
+        "slug": "padre-pedro-chien-ve0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0711",
+        "level": 2,
+        "name": {
+          "local": "Padre Pedro Chien",
+          "en": "Padre Pedro Chien",
+          "slug": "padre-pedro-chien-ve0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.004",
+      "lon": "-61.894"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

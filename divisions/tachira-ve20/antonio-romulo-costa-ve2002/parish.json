@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE200201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antonio Rómulo Acosta",
+      "en": "Antonio Romulo Acosta",
+      "slug": "antonio-romulo-acosta-ve200201"
+    },
+    "code": {
+      "id": "VE200201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2002",
+      "level": 2,
+      "name": {
+        "local": "Antonio Rómulo Costa",
+        "en": "Antonio Romulo Costa",
+        "slug": "antonio-romulo-costa-ve2002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2002",
+        "level": 2,
+        "name": {
+          "local": "Antonio Rómulo Costa",
+          "en": "Antonio Romulo Costa",
+          "slug": "antonio-romulo-costa-ve2002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.168",
+      "lon": "-72.165"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

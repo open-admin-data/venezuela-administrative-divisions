@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE141901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santos Marquina",
+      "en": "Santos Marquina",
+      "slug": "santos-marquina-ve141901"
+    },
+    "code": {
+      "id": "VE141901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1419",
+      "level": 2,
+      "name": {
+        "local": "Santos Marquina",
+        "en": "Santos Marquina",
+        "slug": "santos-marquina-ve1419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1419",
+        "level": 2,
+        "name": {
+          "local": "Santos Marquina",
+          "en": "Santos Marquina",
+          "slug": "santos-marquina-ve1419"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.575",
+      "lon": "-70.944"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

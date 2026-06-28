@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE151902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caucaguita",
+      "en": "Caucaguita",
+      "slug": "caucaguita-ve151902"
+    },
+    "code": {
+      "id": "VE151902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1519",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1519"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1519",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1519"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.495",
+      "lon": "-66.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Filas de Mariches",
+      "en": "Filas de Mariches",
+      "slug": "filas-de-mariches-ve151903"
+    },
+    "code": {
+      "id": "VE151903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1519",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1519"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1519",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1519"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.422",
+      "lon": "-66.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Dolorita",
+      "en": "La Dolorita",
+      "slug": "la-dolorita-ve151904"
+    },
+    "code": {
+      "id": "VE151904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1519",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1519"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1519",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1519"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.461",
+      "lon": "-66.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151905",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Leoncio Martínez",
+      "en": "Leoncio Martinez",
+      "slug": "leoncio-martinez-ve151905"
+    },
+    "code": {
+      "id": "VE151905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1519",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1519"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1519",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1519"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.512",
+      "lon": "-66.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Petare",
+      "en": "Petare",
+      "slug": "petare-ve151901"
+    },
+    "code": {
+      "id": "VE151901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1519",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1519"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1519",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1519"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.498",
+      "lon": "-66.79"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

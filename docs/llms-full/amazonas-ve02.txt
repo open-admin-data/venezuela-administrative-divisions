@@ -1,0 +1,132 @@
+# Amazonas — Venezuela Administrative Divisions
+
+> 7 municipalitys, 22 parishs
+> Code: VE02
+> Coordinates: 3.416, -65.781
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Autónomo Alto Orinoco (Autonomo Alto Orinoco)
+
+Code: VE0201, Coordinates: 2.823, -64.937
+Parishs: 4
+
+#### Huachamacare
+
+Code: VE020102, Coordinates: 3.278, -65.669
+
+#### Marawaka
+
+Code: VE020103, Coordinates: 3.6, -65.178
+
+#### Mavaca
+
+Code: VE020104, Coordinates: 2.776, -64.897
+
+#### Sierra Parima
+
+Code: VE020105, Coordinates: 2.546, -64.147
+
+### Autónomo Atabapo (Autonomo Atabapo)
+
+Code: VE0202, Coordinates: 3.782, -66.815
+Parishs: 3
+
+#### Caname
+
+Code: VE020203, Coordinates: 3.461, -67.116
+
+#### Ucata
+
+Code: VE020201, Coordinates: 4.309, -67.719
+
+#### Yacapana
+
+Code: VE020202, Coordinates: 3.782, -66.544
+
+### Autónomo Atures (Autonomo Atures)
+
+Code: VE0203, Coordinates: 5.721, -67.423
+Parishs: 4
+
+#### Fernando Giron Tovar
+
+Code: VE020301, Coordinates: 5.646, -67.323
+
+#### Luis Alberto Gómez (Luis Alberto Gomez)
+
+Code: VE020302, Coordinates: 5.663, -67.618
+
+#### Parhueña (Parhuena)
+
+Code: VE020303, Coordinates: 5.941, -67.31
+
+#### Platanillal
+
+Code: VE020304, Coordinates: 5.389, -67.62
+
+### Autónomo Autana (Autonomo Autana)
+
+Code: VE0204, Coordinates: 4.945, -67.431
+Parishs: 4
+
+#### Guayapo
+
+Code: VE020404, Coordinates: 4.408, -67.35
+
+#### Munduapo
+
+Code: VE020403, Coordinates: 4.856, -67.775
+
+#### Samariapo
+
+Code: VE020401, Coordinates: 5.357, -67.308
+
+#### Sipapo
+
+Code: VE020402, Coordinates: 5.108, -67.331
+
+### Autónomo Maroa (Autonomo Maroa)
+
+Code: VE0205, Coordinates: 2.614, -66.976
+Parishs: 1
+
+#### Comunidad
+
+Code: VE020502, Coordinates: 2.614, -66.976
+
+### Autónomo Rio Negro (Autonomo Rio Negro)
+
+Code: VE0207, Coordinates: 1.76, -66.245
+Parishs: 3
+
+#### Casiquiare
+
+Code: VE020702, Coordinates: 2.354, -66.552
+
+#### Cocuy
+
+Code: VE020703, Coordinates: 1.243, -66.667
+
+#### Solano
+
+Code: VE020701, Coordinates: 1.721, -66.252
+
+### Manapiare
+
+Code: VE0206, Coordinates: 5.034, -66.156
+Parishs: 3
+
+#### Alto Ventuari
+
+Code: VE020601, Coordinates: 4.544, -65.037
+
+#### Bajo Ventuari
+
+Code: VE020603, Coordinates: 4.28, -66.009
+
+#### Medio Ventuari
+
+Code: VE020602, Coordinates: 5.234, -66.143
+

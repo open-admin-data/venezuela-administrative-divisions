@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE051502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana las Peñitas",
+      "en": "No Urbana las Penitas",
+      "slug": "no-urbana-las-penitas-ve051502"
+    },
+    "code": {
+      "id": "VE051502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0515",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve0515"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0515",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve0515"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.48",
+      "lon": "-66.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana San Francisco de Cara",
+      "en": "No Urbana San Francisco de Cara",
+      "slug": "no-urbana-san-francisco-de-cara-ve051503"
+    },
+    "code": {
+      "id": "VE051503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0515",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve0515"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0515",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve0515"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.641",
+      "lon": "-66.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Taguay",
+      "en": "No Urbana Taguay",
+      "slug": "no-urbana-taguay-ve051504"
+    },
+    "code": {
+      "id": "VE051504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0515",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve0515"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0515",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve0515"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.813",
+      "lon": "-66.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urdaneta",
+      "en": "Urdaneta",
+      "slug": "urdaneta-ve051501"
+    },
+    "code": {
+      "id": "VE051501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0515",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve0515"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0515",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve0515"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.426",
+      "lon": "-66.841"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

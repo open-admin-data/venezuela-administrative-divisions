@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE142101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Amparo",
+      "en": "El Amparo",
+      "slug": "el-amparo-ve142101"
+    },
+    "code": {
+      "id": "VE142101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1421",
+      "level": 2,
+      "name": {
+        "local": "Tovar",
+        "en": "Tovar",
+        "slug": "tovar-ve1421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1421",
+        "level": 2,
+        "name": {
+          "local": "Tovar",
+          "en": "Tovar",
+          "slug": "tovar-ve1421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.349",
+      "lon": "-71.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Llano",
+      "en": "El Llano",
+      "slug": "el-llano-ve142102"
+    },
+    "code": {
+      "id": "VE142102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1421",
+      "level": 2,
+      "name": {
+        "local": "Tovar",
+        "en": "Tovar",
+        "slug": "tovar-ve1421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1421",
+        "level": 2,
+        "name": {
+          "local": "Tovar",
+          "en": "Tovar",
+          "slug": "tovar-ve1421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.288",
+      "lon": "-71.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve142103"
+    },
+    "code": {
+      "id": "VE142103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1421",
+      "level": 2,
+      "name": {
+        "local": "Tovar",
+        "en": "Tovar",
+        "slug": "tovar-ve1421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1421",
+        "level": 2,
+        "name": {
+          "local": "Tovar",
+          "en": "Tovar",
+          "slug": "tovar-ve1421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.276",
+      "lon": "-71.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tovar",
+      "en": "Tovar",
+      "slug": "tovar-ve142104"
+    },
+    "code": {
+      "id": "VE142104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1421",
+      "level": 2,
+      "name": {
+        "local": "Tovar",
+        "en": "Tovar",
+        "slug": "tovar-ve1421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1421",
+        "level": 2,
+        "name": {
+          "local": "Tovar",
+          "en": "Tovar",
+          "slug": "tovar-ve1421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.365",
+      "lon": "-71.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

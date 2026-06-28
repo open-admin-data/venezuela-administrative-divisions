@@ -1,0 +1,47 @@
+{
+  "id": "VE0402",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Biruaca",
+    "en": "Biruaca",
+    "slug": "biruaca-ve0402"
+  },
+  "code": {
+    "id": "VE0402",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE04",
+    "level": 1,
+    "name": {
+      "local": "Apure",
+      "en": "Apure",
+      "slug": "apure-ve04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.812",
+    "lon": "-67.673"
+  },
+  "metadata": {},
+  "source": {}
+}

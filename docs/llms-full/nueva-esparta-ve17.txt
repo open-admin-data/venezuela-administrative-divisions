@@ -1,0 +1,152 @@
+# Nueva Esparta — Venezuela Administrative Divisions
+
+> 11 municipalitys, 22 parishs
+> Code: VE17
+> Coordinates: 11.02, -63.91
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Antolín del Campo (Antolin del Campo)
+
+Code: VE1701, Coordinates: 11.12, -63.864
+Parishs: 1
+
+#### Capital Antolín del Campo (Capital Antolin del Campo)
+
+Code: VE170101, Coordinates: 11.12, -63.864
+
+### Arismendi
+
+Code: VE1702, Coordinates: 11.03, -63.856
+Parishs: 1
+
+#### Capital Arismendi
+
+Code: VE170201, Coordinates: 11.03, -63.856
+
+### Díaz (Diaz)
+
+Code: VE1703, Coordinates: 10.971, -63.985
+Parishs: 2
+
+#### Capital Díaz (Capital Diaz)
+
+Code: VE170301, Coordinates: 10.963, -63.966
+
+#### Zabala
+
+Code: VE170302, Coordinates: 10.971, -64.008
+
+### García (Garcia)
+
+Code: VE1704, Coordinates: 10.947, -63.922
+Parishs: 2
+
+#### Capital García (Capital Garcia)
+
+Code: VE170401, Coordinates: 10.978, -63.882
+
+#### Francisco Fajardo
+
+Code: VE170402, Coordinates: 10.94, -63.921
+
+### Gómez (Gomez)
+
+Code: VE1705, Coordinates: 11.08, -63.924
+Parishs: 5
+
+#### Bolívar (Bolivar)
+
+Code: VE170502, Coordinates: 11.047, -63.942
+
+#### Capital Gómez (Capital Gomez)
+
+Code: VE170501, Coordinates: 11.068, -63.924
+
+#### Guevara
+
+Code: VE170503, Coordinates: 11.044, -63.904
+
+#### Matasiete
+
+Code: VE170504, Coordinates: 11.114, -63.914
+
+#### Sucre
+
+Code: VE170505, Coordinates: 11.093, -63.946
+
+### Macanao
+
+Code: VE1709, Coordinates: 11.01, -64.274
+Parishs: 2
+
+#### Capital Península de Macanao (Capital Peninsula de Macanao)
+
+Code: VE170901, Coordinates: 11, -64.222
+
+#### San Francisco
+
+Code: VE170902, Coordinates: 11.008, -64.33
+
+### Maneiro
+
+Code: VE1706, Coordinates: 11.006, -63.819
+Parishs: 2
+
+#### Aguirre
+
+Code: VE170602, Coordinates: 11.001, -63.837
+
+#### Capital Maneiro
+
+Code: VE170601, Coordinates: 11.007, -63.802
+
+### Marcano
+
+Code: VE1707, Coordinates: 11.067, -63.983
+Parishs: 2
+
+#### Adrian
+
+Code: VE170702, Coordinates: 11.046, -63.981
+
+#### Capital Marcano
+
+Code: VE170701, Coordinates: 11.084, -63.968
+
+### Mariño (Marino)
+
+Code: VE1708, Coordinates: 10.934, -63.891
+Parishs: 1
+
+#### Capital Mariño (Capital Marino)
+
+Code: VE170801, Coordinates: 10.934, -63.891
+
+### Tubores
+
+Code: VE1710, Coordinates: 10.938, -64.07
+Parishs: 2
+
+#### Capital Tubores
+
+Code: VE171001, Coordinates: 10.955, -64.081
+
+#### Los Barales
+
+Code: VE171002, Coordinates: 10.905, -64.04
+
+### Villalba
+
+Code: VE1711, Coordinates: 10.771, -63.95
+Parishs: 2
+
+#### Capital Villalba
+
+Code: VE171101, Coordinates: 10.787, -63.967
+
+#### Vicente Fuentes
+
+Code: VE171102, Coordinates: 10.761, -63.929
+

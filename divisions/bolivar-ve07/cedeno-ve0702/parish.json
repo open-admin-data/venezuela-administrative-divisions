@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE070202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ve070202"
+    },
+    "code": {
+      "id": "VE070202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0702",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0702",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.704",
+      "lon": "-65.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ascensión Farreras",
+      "en": "Ascension Farreras",
+      "slug": "ascension-farreras-ve070203"
+    },
+    "code": {
+      "id": "VE070203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0702",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0702",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.766",
+      "lon": "-65.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guainiamo",
+      "en": "Guainiamo",
+      "slug": "guainiamo-ve070204"
+    },
+    "code": {
+      "id": "VE070204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0702",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0702",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.462",
+      "lon": "-65.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Urbana",
+      "en": "La Urbana",
+      "slug": "la-urbana-ve070205"
+    },
+    "code": {
+      "id": "VE070205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0702",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0702",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.517",
+      "lon": "-66.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070206",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pijiguaos",
+      "en": "Pijiguaos",
+      "slug": "pijiguaos-ve070206"
+    },
+    "code": {
+      "id": "VE070206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0702",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0702",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.222",
+      "lon": "-66.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Cedeño",
+      "en": "Seccion Capital Cedeno",
+      "slug": "seccion-capital-cedeno-ve070201"
+    },
+    "code": {
+      "id": "VE070201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0702",
+      "level": 2,
+      "name": {
+        "local": "Cedeño",
+        "en": "Cedeno",
+        "slug": "cedeno-ve0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0702",
+        "level": 2,
+        "name": {
+          "local": "Cedeño",
+          "en": "Cedeno",
+          "slug": "cedeno-ve0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.813",
+      "lon": "-66.15"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

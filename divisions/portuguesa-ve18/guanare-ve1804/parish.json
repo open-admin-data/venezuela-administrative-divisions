@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE180401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Guanare",
+      "en": "Capital Guanare",
+      "slug": "capital-guanare-ve180401"
+    },
+    "code": {
+      "id": "VE180401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1804",
+      "level": 2,
+      "name": {
+        "local": "Guanare",
+        "en": "Guanare",
+        "slug": "guanare-ve1804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1804",
+        "level": 2,
+        "name": {
+          "local": "Guanare",
+          "en": "Guanare",
+          "slug": "guanare-ve1804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.154",
+      "lon": "-69.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ve180402"
+    },
+    "code": {
+      "id": "VE180402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1804",
+      "level": 2,
+      "name": {
+        "local": "Guanare",
+        "en": "Guanare",
+        "slug": "guanare-ve1804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1804",
+        "level": 2,
+        "name": {
+          "local": "Guanare",
+          "en": "Guanare",
+          "slug": "guanare-ve1804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.331",
+      "lon": "-69.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de la Montaña",
+      "en": "San Jose de la Montana",
+      "slug": "san-jose-de-la-montana-ve180403"
+    },
+    "code": {
+      "id": "VE180403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1804",
+      "level": 2,
+      "name": {
+        "local": "Guanare",
+        "en": "Guanare",
+        "slug": "guanare-ve1804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1804",
+        "level": 2,
+        "name": {
+          "local": "Guanare",
+          "en": "Guanare",
+          "slug": "guanare-ve1804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.356",
+      "lon": "-69.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan de Guanaguanare",
+      "en": "San Juan de Guanaguanare",
+      "slug": "san-juan-de-guanaguanare-ve180404"
+    },
+    "code": {
+      "id": "VE180404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1804",
+      "level": 2,
+      "name": {
+        "local": "Guanare",
+        "en": "Guanare",
+        "slug": "guanare-ve1804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1804",
+        "level": 2,
+        "name": {
+          "local": "Guanare",
+          "en": "Guanare",
+          "slug": "guanare-ve1804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.145",
+      "lon": "-69.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Virgen de la Coromoto",
+      "en": "Virgen de la Coromoto",
+      "slug": "virgen-de-la-coromoto-ve180405"
+    },
+    "code": {
+      "id": "VE180405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1804",
+      "level": 2,
+      "name": {
+        "local": "Guanare",
+        "en": "Guanare",
+        "slug": "guanare-ve1804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1804",
+        "level": 2,
+        "name": {
+          "local": "Guanare",
+          "en": "Guanare",
+          "slug": "guanare-ve1804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.935",
+      "lon": "-69.808"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

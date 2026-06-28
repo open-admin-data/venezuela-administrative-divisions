@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE171001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Tubores",
+      "en": "Capital Tubores",
+      "slug": "capital-tubores-ve171001"
+    },
+    "code": {
+      "id": "VE171001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1710",
+      "level": 2,
+      "name": {
+        "local": "Tubores",
+        "en": "Tubores",
+        "slug": "tubores-ve1710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1710",
+        "level": 2,
+        "name": {
+          "local": "Tubores",
+          "en": "Tubores",
+          "slug": "tubores-ve1710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.955",
+      "lon": "-64.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE171002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Barales",
+      "en": "Los Barales",
+      "slug": "los-barales-ve171002"
+    },
+    "code": {
+      "id": "VE171002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1710",
+      "level": 2,
+      "name": {
+        "local": "Tubores",
+        "en": "Tubores",
+        "slug": "tubores-ve1710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1710",
+        "level": 2,
+        "name": {
+          "local": "Tubores",
+          "en": "Tubores",
+          "slug": "tubores-ve1710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.905",
+      "lon": "-64.04"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

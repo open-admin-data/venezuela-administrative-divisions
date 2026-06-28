@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE090802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Ángel Bravo",
+      "en": "Juan Angel Bravo",
+      "slug": "juan-angel-bravo-ve090802"
+    },
+    "code": {
+      "id": "VE090802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0908",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0908",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.888",
+      "lon": "-68.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE090803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Manrique",
+      "en": "Manuel Manrique",
+      "slug": "manuel-manrique-ve090803"
+    },
+    "code": {
+      "id": "VE090803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0908",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0908",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.816",
+      "lon": "-68.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE090801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Carlos de Austria",
+      "en": "San Carlos de Austria",
+      "slug": "san-carlos-de-austria-ve090801"
+    },
+    "code": {
+      "id": "VE090801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0908",
+      "level": 2,
+      "name": {
+        "local": "Ezequiel Zamora",
+        "en": "Ezequiel Zamora",
+        "slug": "ezequiel-zamora-ve0908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0908",
+        "level": 2,
+        "name": {
+          "local": "Ezequiel Zamora",
+          "en": "Ezequiel Zamora",
+          "slug": "ezequiel-zamora-ve0908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.677",
+      "lon": "-68.674"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

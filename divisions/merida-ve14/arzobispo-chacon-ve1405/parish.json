@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE140501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Arzobispo Chacón",
+      "en": "Capital Arzobispo Chacon",
+      "slug": "capital-arzobispo-chacon-ve140501"
+    },
+    "code": {
+      "id": "VE140501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.082",
+      "lon": "-71.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capuri",
+      "en": "Capuri",
+      "slug": "capuri-ve140502"
+    },
+    "code": {
+      "id": "VE140502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.131",
+      "lon": "-71.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chacanta",
+      "en": "Chacanta",
+      "slug": "chacanta-ve140503"
+    },
+    "code": {
+      "id": "VE140503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.233",
+      "lon": "-71.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Molino",
+      "en": "El Molino",
+      "slug": "el-molino-ve140504"
+    },
+    "code": {
+      "id": "VE140504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.192",
+      "lon": "-71.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guaimaral",
+      "en": "Guaimaral",
+      "slug": "guaimaral-ve140505"
+    },
+    "code": {
+      "id": "VE140505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.954",
+      "lon": "-71.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140507",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mucuchachi",
+      "en": "Mucuchachi",
+      "slug": "mucuchachi-ve140507"
+    },
+    "code": {
+      "id": "VE140507",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.043",
+      "lon": "-71.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140506",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mucutuy",
+      "en": "Mucutuy",
+      "slug": "mucutuy-ve140506"
+    },
+    "code": {
+      "id": "VE140506",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1405",
+      "level": 2,
+      "name": {
+        "local": "Arzobispo Chacón",
+        "en": "Arzobispo Chacon",
+        "slug": "arzobispo-chacon-ve1405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1405",
+        "level": 2,
+        "name": {
+          "local": "Arzobispo Chacón",
+          "en": "Arzobispo Chacon",
+          "slug": "arzobispo-chacon-ve1405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.262",
+      "lon": "-71.287"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

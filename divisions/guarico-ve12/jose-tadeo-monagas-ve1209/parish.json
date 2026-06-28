@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE120901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Altagracia de Orituco",
+      "en": "Capital Altagracia de Orituco",
+      "slug": "capital-altagracia-de-orituco-ve120901"
+    },
+    "code": {
+      "id": "VE120901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.927",
+      "lon": "-66.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Lezama",
+      "en": "Lezama",
+      "slug": "lezama-ve120902"
+    },
+    "code": {
+      "id": "VE120902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.649",
+      "lon": "-66.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad de Orituco",
+      "en": "Libertad de Orituco",
+      "slug": "libertad-de-orituco-ve120903"
+    },
+    "code": {
+      "id": "VE120903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.39",
+      "lon": "-66.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Paso Real de Macaira",
+      "en": "Paso Real de Macaira",
+      "slug": "paso-real-de-macaira-ve120904"
+    },
+    "code": {
+      "id": "VE120904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.743",
+      "lon": "-66.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120905",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco de Macaira",
+      "en": "San Francisco de Macaira",
+      "slug": "san-francisco-de-macaira-ve120905"
+    },
+    "code": {
+      "id": "VE120905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.931",
+      "lon": "-66.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120906",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael de Orituco",
+      "en": "San Rafael de Orituco",
+      "slug": "san-rafael-de-orituco-ve120906"
+    },
+    "code": {
+      "id": "VE120906",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.855",
+      "lon": "-66.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE120907",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Soublette",
+      "en": "Soublette",
+      "slug": "soublette-ve120907"
+    },
+    "code": {
+      "id": "VE120907",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1209",
+      "level": 2,
+      "name": {
+        "local": "José Tadeo Monagas",
+        "en": "Jose Tadeo Monagas",
+        "slug": "jose-tadeo-monagas-ve1209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE12",
+        "level": 1,
+        "name": {
+          "local": "Guárico",
+          "en": "Guarico",
+          "slug": "guarico-ve12"
+        }
+      },
+      {
+        "id": "VE1209",
+        "level": 2,
+        "name": {
+          "local": "José Tadeo Monagas",
+          "en": "Jose Tadeo Monagas",
+          "slug": "jose-tadeo-monagas-ve1209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.903",
+      "lon": "-66.045"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

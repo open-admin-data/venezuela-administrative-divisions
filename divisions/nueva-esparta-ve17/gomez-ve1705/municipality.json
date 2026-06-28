@@ -1,0 +1,47 @@
+{
+  "id": "VE1705",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Gómez",
+    "en": "Gomez",
+    "slug": "gomez-ve1705"
+  },
+  "code": {
+    "id": "VE1705",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE17",
+    "level": 1,
+    "name": {
+      "local": "Nueva Esparta",
+      "en": "Nueva Esparta",
+      "slug": "nueva-esparta-ve17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.08",
+    "lon": "-63.924"
+  },
+  "metadata": {},
+  "source": {}
+}

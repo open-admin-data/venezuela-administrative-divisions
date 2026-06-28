@@ -1,0 +1,47 @@
+{
+  "id": "VE0901",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Anzoátegui",
+    "en": "Anzoategui",
+    "slug": "anzoategui-ve0901"
+  },
+  "code": {
+    "id": "VE0901",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.647",
+    "lon": "-68.891"
+  },
+  "metadata": {},
+  "source": {}
+}

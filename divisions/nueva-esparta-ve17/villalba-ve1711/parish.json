@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE171101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Villalba",
+      "en": "Capital Villalba",
+      "slug": "capital-villalba-ve171101"
+    },
+    "code": {
+      "id": "VE171101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1711",
+      "level": 2,
+      "name": {
+        "local": "Villalba",
+        "en": "Villalba",
+        "slug": "villalba-ve1711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1711",
+        "level": 2,
+        "name": {
+          "local": "Villalba",
+          "en": "Villalba",
+          "slug": "villalba-ve1711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.787",
+      "lon": "-63.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE171102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Vicente Fuentes",
+      "en": "Vicente Fuentes",
+      "slug": "vicente-fuentes-ve171102"
+    },
+    "code": {
+      "id": "VE171102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1711",
+      "level": 2,
+      "name": {
+        "local": "Villalba",
+        "en": "Villalba",
+        "slug": "villalba-ve1711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1711",
+        "level": 2,
+        "name": {
+          "local": "Villalba",
+          "en": "Villalba",
+          "slug": "villalba-ve1711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.761",
+      "lon": "-63.929"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

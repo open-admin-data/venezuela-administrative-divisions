@@ -1,0 +1,596 @@
+[
+  {
+    "id": "VE070101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cachamay",
+      "en": "Cachamay",
+      "slug": "cachamay-ve070101"
+    },
+    "code": {
+      "id": "VE070101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.346",
+      "lon": "-62.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chirica",
+      "en": "Chirica",
+      "slug": "chirica-ve070102"
+    },
+    "code": {
+      "id": "VE070102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.307",
+      "lon": "-62.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070111",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cinco de Julio",
+      "en": "Cinco de Julio",
+      "slug": "cinco-de-julio-ve070111"
+    },
+    "code": {
+      "id": "VE070111",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.383",
+      "lon": "-62.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Dalla Costa",
+      "en": "Dalla Costa",
+      "slug": "dalla-costa-ve070103"
+    },
+    "code": {
+      "id": "VE070103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.307",
+      "lon": "-62.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Once de Abril",
+      "en": "Once de Abril",
+      "slug": "once-de-abril-ve070104"
+    },
+    "code": {
+      "id": "VE070104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.4",
+      "lon": "-62.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070109",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pozo Verde",
+      "en": "Pozo Verde",
+      "slug": "pozo-verde-ve070109"
+    },
+    "code": {
+      "id": "VE070109",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.185",
+      "lon": "-62.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Simón Bolívar",
+      "en": "Simon Bolivar",
+      "slug": "simon-bolivar-ve070105"
+    },
+    "code": {
+      "id": "VE070105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.365",
+      "lon": "-62.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Unare",
+      "en": "Unare",
+      "slug": "unare-ve070106"
+    },
+    "code": {
+      "id": "VE070106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.198",
+      "lon": "-62.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070107",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Universidad",
+      "en": "Universidad",
+      "slug": "universidad-ve070107"
+    },
+    "code": {
+      "id": "VE070107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.281",
+      "lon": "-62.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070108",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Vista Al Sol",
+      "en": "Vista Al Sol",
+      "slug": "vista-al-sol-ve070108"
+    },
+    "code": {
+      "id": "VE070108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.332",
+      "lon": "-62.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070110",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Yocoima",
+      "en": "Yocoima",
+      "slug": "yocoima-ve070110"
+    },
+    "code": {
+      "id": "VE070110",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0701",
+      "level": 2,
+      "name": {
+        "local": "Caroní",
+        "en": "Caroni",
+        "slug": "caroni-ve0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0701",
+        "level": 2,
+        "name": {
+          "local": "Caroní",
+          "en": "Caroni",
+          "slug": "caroni-ve0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.314",
+      "lon": "-62.558"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

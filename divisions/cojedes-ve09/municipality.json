@@ -1,0 +1,425 @@
+[
+  {
+    "id": "VE0901",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve0901"
+    },
+    "code": {
+      "id": "VE0901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.647",
+      "lon": "-68.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0908",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ezequiel Zamora",
+      "en": "Ezequiel Zamora",
+      "slug": "ezequiel-zamora-ve0908"
+    },
+    "code": {
+      "id": "VE0908",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.748",
+      "lon": "-68.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0903",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Girardot",
+      "en": "Girardot",
+      "slug": "girardot-ve0903"
+    },
+    "code": {
+      "id": "VE0903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.876",
+      "lon": "-68.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0904",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lima Blanco",
+      "en": "Lima Blanco",
+      "slug": "lima-blanco-ve0904"
+    },
+    "code": {
+      "id": "VE0904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.834",
+      "lon": "-68.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0905",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pao de San Juan Bautista",
+      "en": "Pao de San Juan Bautista",
+      "slug": "pao-de-san-juan-bautista-ve0905"
+    },
+    "code": {
+      "id": "VE0905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.258",
+      "lon": "-68.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0906",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ricaurte",
+      "en": "Ricaurte",
+      "slug": "ricaurte-ve0906"
+    },
+    "code": {
+      "id": "VE0906",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.307",
+      "lon": "-68.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0907",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rómulo Gallegos",
+      "en": "Rómulo Gallegos",
+      "slug": "rmulo-gallegos-ve0907"
+    },
+    "code": {
+      "id": "VE0907",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.337",
+      "lon": "-68.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0909",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tinaco",
+      "en": "Tinaco",
+      "slug": "tinaco-ve0909"
+    },
+    "code": {
+      "id": "VE0909",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.438",
+      "lon": "-68.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0902",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tinaquillo",
+      "en": "Tinaquillo",
+      "slug": "tinaquillo-ve0902"
+    },
+    "code": {
+      "id": "VE0902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.941",
+      "lon": "-68.317"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

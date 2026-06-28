@@ -1,0 +1,434 @@
+[
+  {
+    "id": "VE100402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Vidal Marcano",
+      "en": "Jose Vidal Marcano",
+      "slug": "jose-vidal-marcano-ve100402"
+    },
+    "code": {
+      "id": "VE100402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.448",
+      "lon": "-61.734"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Millán",
+      "en": "Juan Millan",
+      "slug": "juan-millan-ve100403"
+    },
+    "code": {
+      "id": "VE100403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.248",
+      "lon": "-61.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Leonardo Ruiz Pineda",
+      "en": "Leonardo Ruiz Pineda",
+      "slug": "leonardo-ruiz-pineda-ve100404"
+    },
+    "code": {
+      "id": "VE100404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.256",
+      "lon": "-61.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mariscal Antonio José de Sucre",
+      "en": "Mariscal Antonio Jose de Sucre",
+      "slug": "mariscal-antonio-jose-de-sucre-ve100405"
+    },
+    "code": {
+      "id": "VE100405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.974",
+      "lon": "-62.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monseñor Argimiro García",
+      "en": "Monsenor Argimiro Garcia",
+      "slug": "monsenor-argimiro-garcia-ve100406"
+    },
+    "code": {
+      "id": "VE100406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.127",
+      "lon": "-61.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-ve100401"
+    },
+    "code": {
+      "id": "VE100401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.059",
+      "lon": "-62.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael",
+      "en": "San Rafael",
+      "slug": "san-rafael-ve100407"
+    },
+    "code": {
+      "id": "VE100407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.228",
+      "lon": "-62.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100408",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Virgen del Valle",
+      "en": "Virgen del Valle",
+      "slug": "virgen-del-valle-ve100408"
+    },
+    "code": {
+      "id": "VE100408",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1004",
+      "level": 2,
+      "name": {
+        "local": "Tucupita",
+        "en": "Tucupita",
+        "slug": "tucupita-ve1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1004",
+        "level": 2,
+        "name": {
+          "local": "Tucupita",
+          "en": "Tucupita",
+          "slug": "tucupita-ve1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.455",
+      "lon": "-62.036"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

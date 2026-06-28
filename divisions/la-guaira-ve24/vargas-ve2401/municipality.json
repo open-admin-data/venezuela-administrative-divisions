@@ -1,0 +1,47 @@
+{
+  "id": "VE2401",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Vargas",
+    "en": "Vargas",
+    "slug": "vargas-ve2401"
+  },
+  "code": {
+    "id": "VE2401",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE24",
+    "level": 1,
+    "name": {
+      "local": "La Guaira",
+      "en": "La Guaira",
+      "slug": "la-guaira-ve24"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE24",
+      "level": 1,
+      "name": {
+        "local": "La Guaira",
+        "en": "La Guaira",
+        "slug": "la-guaira-ve24"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.509",
+    "lon": "-67.236"
+  },
+  "metadata": {},
+  "source": {}
+}

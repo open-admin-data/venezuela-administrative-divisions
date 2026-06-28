@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "VE2001",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andrés Bello",
+      "en": "Andres Bello",
+      "slug": "andres-bello-ve2001"
+    },
+    "code": {
+      "id": "VE2001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.882",
+      "lon": "-72.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2002",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Antonio Rómulo Costa",
+      "en": "Antonio Romulo Costa",
+      "slug": "antonio-romulo-costa-ve2002"
+    },
+    "code": {
+      "id": "VE2002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.168",
+      "lon": "-72.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2003",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ayacucho",
+      "en": "Ayacucho",
+      "slug": "ayacucho-ve2003"
+    },
+    "code": {
+      "id": "VE2003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.147",
+      "lon": "-72.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2004",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve2004"
+    },
+    "code": {
+      "id": "VE2004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.754",
+      "lon": "-72.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2005",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cárdenas",
+      "en": "Cardenas",
+      "slug": "cardenas-ve2005"
+    },
+    "code": {
+      "id": "VE2005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.784",
+      "lon": "-72.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2006",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Córdoba",
+      "en": "Cordoba",
+      "slug": "cordoba-ve2006"
+    },
+    "code": {
+      "id": "VE2006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.553",
+      "lon": "-72.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2007",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fernández Feo",
+      "en": "Fernandez Feo",
+      "slug": "fernandez-feo-ve2007"
+    },
+    "code": {
+      "id": "VE2007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.548",
+      "lon": "-71.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2008",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Francisco de Miranda",
+      "en": "Francisco de Miranda",
+      "slug": "francisco-de-miranda-ve2008"
+    },
+    "code": {
+      "id": "VE2008",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.927",
+      "lon": "-71.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2009",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "García de Hevia",
+      "en": "Garcia de Hevia",
+      "slug": "garcia-de-hevia-ve2009"
+    },
+    "code": {
+      "id": "VE2009",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.332",
+      "lon": "-72.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2010",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guasimos",
+      "en": "Guasimos",
+      "slug": "guasimos-ve2010"
+    },
+    "code": {
+      "id": "VE2010",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.855",
+      "lon": "-72.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2011",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve2011"
+    },
+    "code": {
+      "id": "VE2011",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.816",
+      "lon": "-72.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2012",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Jáuregui",
+      "en": "Jauregui",
+      "slug": "jauregui-ve2012"
+    },
+    "code": {
+      "id": "VE2012",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.194",
+      "lon": "-71.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2013",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "José María Vargas",
+      "en": "Jose Maria Vargas",
+      "slug": "jose-maria-vargas-ve2013"
+    },
+    "code": {
+      "id": "VE2013",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.02",
+      "lon": "-72.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2014",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Junín",
+      "en": "Junin",
+      "slug": "junin-ve2014"
+    },
+    "code": {
+      "id": "VE2014",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.601",
+      "lon": "-72.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2015",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve2015"
+    },
+    "code": {
+      "id": "VE2015",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.798",
+      "lon": "-72.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2016",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve2016"
+    },
+    "code": {
+      "id": "VE2016",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.659",
+      "lon": "-71.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2017",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lobatera",
+      "en": "Lobatera",
+      "slug": "lobatera-ve2017"
+    },
+    "code": {
+      "id": "VE2017",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.943",
+      "lon": "-72.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2018",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Michelena",
+      "en": "Michelena",
+      "slug": "michelena-ve2018"
+    },
+    "code": {
+      "id": "VE2018",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.01",
+      "lon": "-72.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2019",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Panamericano",
+      "en": "Panamericano",
+      "slug": "panamericano-ve2019"
+    },
+    "code": {
+      "id": "VE2019",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.402",
+      "lon": "-72.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2020",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pedro María Ureña",
+      "en": "Pedro Maria Urena",
+      "slug": "pedro-maria-urena-ve2020"
+    },
+    "code": {
+      "id": "VE2020",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.947",
+      "lon": "-72.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2021",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rafael Urdaneta",
+      "en": "Rafael Urdaneta",
+      "slug": "rafael-urdaneta-ve2021"
+    },
+    "code": {
+      "id": "VE2021",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.552",
+      "lon": "-72.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2022",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samuel Darío Maldonado",
+      "en": "Samuel Dario Maldonado",
+      "slug": "samuel-dario-maldonado-ve2022"
+    },
+    "code": {
+      "id": "VE2022",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.497",
+      "lon": "-71.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2023",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Cristóbal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-ve2023"
+    },
+    "code": {
+      "id": "VE2023",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.739",
+      "lon": "-72.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2029",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Judas Tadeo",
+      "en": "San Judas Tadeo",
+      "slug": "san-judas-tadeo-ve2029"
+    },
+    "code": {
+      "id": "VE2029",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.263",
+      "lon": "-72.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2024",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Seboruco",
+      "en": "Seboruco",
+      "slug": "seboruco-ve2024"
+    },
+    "code": {
+      "id": "VE2024",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.142",
+      "lon": "-72.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2025",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simón Rodríguez",
+      "en": "Simón Rodríguez",
+      "slug": "simn-rodrguez-ve2025"
+    },
+    "code": {
+      "id": "VE2025",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.319",
+      "lon": "-71.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2026",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve2026"
+    },
+    "code": {
+      "id": "VE2026",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.883",
+      "lon": "-72.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2027",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Torbes",
+      "en": "Torbes",
+      "slug": "torbes-ve2027"
+    },
+    "code": {
+      "id": "VE2027",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.66",
+      "lon": "-72.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE2028",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Uribante",
+      "en": "Uribante",
+      "slug": "uribante-ve2028"
+    },
+    "code": {
+      "id": "VE2028",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.905",
+      "lon": "-71.651"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

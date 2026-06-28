@@ -1,0 +1,34 @@
+{
+  "id": "VE06",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Barinas",
+    "en": "Barinas",
+    "slug": "barinas-ve06"
+  },
+  "code": {
+    "id": "VE06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 12,
+    "parish": 54
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.174",
+    "lon": "-69.975"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/barinas-ve06/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

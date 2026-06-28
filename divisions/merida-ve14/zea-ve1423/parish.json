@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE142302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caño el Tigre",
+      "en": "Cano el Tigre",
+      "slug": "cano-el-tigre-ve142302"
+    },
+    "code": {
+      "id": "VE142302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1423",
+      "level": 2,
+      "name": {
+        "local": "Zea",
+        "en": "Zea",
+        "slug": "zea-ve1423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1423",
+        "level": 2,
+        "name": {
+          "local": "Zea",
+          "en": "Zea",
+          "slug": "zea-ve1423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.488",
+      "lon": "-71.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Zea",
+      "en": "Capital Zea",
+      "slug": "capital-zea-ve142301"
+    },
+    "code": {
+      "id": "VE142301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1423",
+      "level": 2,
+      "name": {
+        "local": "Zea",
+        "en": "Zea",
+        "slug": "zea-ve1423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1423",
+        "level": 2,
+        "name": {
+          "local": "Zea",
+          "en": "Zea",
+          "slug": "zea-ve1423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.418",
+      "lon": "-71.77"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

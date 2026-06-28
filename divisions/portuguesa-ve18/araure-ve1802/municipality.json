@@ -1,0 +1,47 @@
+{
+  "id": "VE1802",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Araure",
+    "en": "Araure",
+    "slug": "araure-ve1802"
+  },
+  "code": {
+    "id": "VE1802",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE18",
+    "level": 1,
+    "name": {
+      "local": "Portuguesa",
+      "en": "Portuguesa",
+      "slug": "portuguesa-ve18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.623",
+    "lon": "-69.27"
+  },
+  "metadata": {},
+  "source": {}
+}

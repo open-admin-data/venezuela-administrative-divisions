@@ -1,0 +1,47 @@
+{
+  "id": "VE0710",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Sucre",
+    "en": "Sucre",
+    "slug": "sucre-ve0710"
+  },
+  "code": {
+    "id": "VE0710",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE07",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "5.971",
+    "lon": "-64.593"
+  },
+  "metadata": {},
+  "source": {}
+}

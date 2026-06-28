@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE180702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aparición",
+      "en": "Aparicion",
+      "slug": "aparicion-ve180702"
+    },
+    "code": {
+      "id": "VE180702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1807",
+      "level": 2,
+      "name": {
+        "local": "Ospino",
+        "en": "Ospino",
+        "slug": "ospino-ve1807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1807",
+        "level": 2,
+        "name": {
+          "local": "Ospino",
+          "en": "Ospino",
+          "slug": "ospino-ve1807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.313",
+      "lon": "-69.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Ospino",
+      "en": "Capital Ospino",
+      "slug": "capital-ospino-ve180701"
+    },
+    "code": {
+      "id": "VE180701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1807",
+      "level": 2,
+      "name": {
+        "local": "Ospino",
+        "en": "Ospino",
+        "slug": "ospino-ve1807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1807",
+        "level": 2,
+        "name": {
+          "local": "Ospino",
+          "en": "Ospino",
+          "slug": "ospino-ve1807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.161",
+      "lon": "-69.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE180703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Estación",
+      "en": "La Estacion",
+      "slug": "la-estacion-ve180703"
+    },
+    "code": {
+      "id": "VE180703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1807",
+      "level": 2,
+      "name": {
+        "local": "Ospino",
+        "en": "Ospino",
+        "slug": "ospino-ve1807"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1807",
+        "level": 2,
+        "name": {
+          "local": "Ospino",
+          "en": "Ospino",
+          "slug": "ospino-ve1807"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.458",
+      "lon": "-69.54"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

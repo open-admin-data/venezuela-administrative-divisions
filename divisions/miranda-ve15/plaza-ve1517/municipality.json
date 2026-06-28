@@ -1,0 +1,47 @@
+{
+  "id": "VE1517",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Plaza",
+    "en": "Plaza",
+    "slug": "plaza-ve1517"
+  },
+  "code": {
+    "id": "VE1517",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.473",
+    "lon": "-66.652"
+  },
+  "metadata": {},
+  "source": {}
+}

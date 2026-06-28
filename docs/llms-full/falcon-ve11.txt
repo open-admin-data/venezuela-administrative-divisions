@@ -1,0 +1,466 @@
+# Falcon — Venezuela Administrative Divisions
+
+> 25 municipalitys, 83 parishs
+> Code: VE11
+> Coordinates: 11.248, -69.511
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Acosta
+
+Code: VE1101, Coordinates: 11.161, -68.512
+Parishs: 4
+
+#### Capadare
+
+Code: VE110102, Coordinates: 11.125, -68.576
+
+#### La Pastora
+
+Code: VE110103, Coordinates: 11.254, -68.638
+
+#### Libertador
+
+Code: VE110104, Coordinates: 11.027, -68.453
+
+#### San Juan de los Cayos
+
+Code: VE110101, Coordinates: 11.131, -68.447
+
+### Bolívar (Bolivar)
+
+Code: VE1102, Coordinates: 11.075, -69.647
+Parishs: 3
+
+#### Aracua
+
+Code: VE110202, Coordinates: 11.007, -69.63
+
+#### La Peña (La Pena)
+
+Code: VE110203, Coordinates: 11.158, -69.789
+
+#### San Luis
+
+Code: VE110201, Coordinates: 11.115, -69.678
+
+### Buchivacoa
+
+Code: VE1103, Coordinates: 10.817, -70.784
+Parishs: 6
+
+#### Bariro
+
+Code: VE110302, Coordinates: 10.708, -70.743
+
+#### Borojo
+
+Code: VE110303, Coordinates: 11.006, -70.767
+
+#### Capatarida
+
+Code: VE110301, Coordinates: 10.838, -70.488
+
+#### Guajiro
+
+Code: VE110304, Coordinates: 10.492, -70.737
+
+#### Seque
+
+Code: VE110305, Coordinates: 10.936, -70.819
+
+#### Zazarida
+
+Code: VE110306, Coordinates: 11.115, -70.45
+
+### Cacique Manaure
+
+Code: VE1104, Coordinates: 10.998, -68.549
+Parishs: 1
+
+#### Cacique Manaure
+
+Code: VE110401, Coordinates: 10.998, -68.549
+
+### Carirubana
+
+Code: VE1105, Coordinates: 11.727, -70.014
+Parishs: 4
+
+#### Carirubana
+
+Code: VE110501, Coordinates: 11.712, -70.17
+
+#### Norte
+
+Code: VE110502, Coordinates: 11.723, -70.196
+
+#### Punta Cardón (Punta Cardon)
+
+Code: VE110503, Coordinates: 11.698, -70.099
+
+#### Santa Ana
+
+Code: VE110504, Coordinates: 11.74, -69.928
+
+### Colina
+
+Code: VE1106, Coordinates: 11.314, -69.452
+Parishs: 5
+
+#### Acurigua
+
+Code: VE110602, Coordinates: 11.284, -69.493
+
+#### Guaibacoa
+
+Code: VE110603, Coordinates: 11.412, -69.46
+
+#### La Vela de Coro
+
+Code: VE110601, Coordinates: 11.445, -69.535
+
+#### Las Calderas
+
+Code: VE110604, Coordinates: 11.408, -69.601
+
+#### Macoruca
+
+Code: VE110605, Coordinates: 11.213, -69.454
+
+### Dabajuro
+
+Code: VE1107, Coordinates: 10.708, -70.619
+Parishs: 1
+
+#### Dabajuro
+
+Code: VE110701, Coordinates: 10.708, -70.619
+
+### Democracia
+
+Code: VE1108, Coordinates: 10.88, -70.249
+Parishs: 5
+
+#### Agua Clara
+
+Code: VE110802, Coordinates: 11.136, -69.952
+
+#### Avaria
+
+Code: VE110803, Coordinates: 10.721, -70.389
+
+#### Pedregal
+
+Code: VE110801, Coordinates: 10.977, -70.154
+
+#### Piedra Grande
+
+Code: VE110804, Coordinates: 10.818, -69.946
+
+#### Purureche
+
+Code: VE110805, Coordinates: 10.753, -70.152
+
+### Falcón (Falcon)
+
+Code: VE1109, Coordinates: 11.853, -69.991
+Parishs: 9
+
+#### Adaure
+
+Code: VE110907, Coordinates: 11.899, -69.99
+
+#### Adicora
+
+Code: VE110902, Coordinates: 11.996, -69.853
+
+#### Baraived
+
+Code: VE110903, Coordinates: 11.726, -69.798
+
+#### Buena Vista
+
+Code: VE110904, Coordinates: 11.876, -69.926
+
+#### El Hato
+
+Code: VE110908, Coordinates: 11.964, -69.855
+
+#### El Vinculo
+
+Code: VE110909, Coordinates: 12.11, -69.976
+
+#### Jadacaquiva
+
+Code: VE110905, Coordinates: 11.997, -70.135
+
+#### Moruy
+
+Code: VE110906, Coordinates: 11.805, -70.056
+
+#### Pueblo Nuevo
+
+Code: VE110901, Coordinates: 11.961, -69.947
+
+### Federación (Federacion)
+
+Code: VE1110, Coordinates: 10.825, -69.577
+Parishs: 5
+
+#### Agua Larga
+
+Code: VE111002, Coordinates: 10.851, -69.731
+
+#### Churuguara
+
+Code: VE111001, Coordinates: 10.832, -69.535
+
+#### El Paují (El Pauji)
+
+Code: VE111003, Coordinates: 10.793, -69.662
+
+#### Independencia
+
+Code: VE111004, Coordinates: 10.758, -69.759
+
+#### Maparari
+
+Code: VE111005, Coordinates: 10.815, -69.398
+
+### Jacura
+
+Code: VE1111, Coordinates: 10.974, -68.898
+Parishs: 3
+
+#### Agua Linda
+
+Code: VE111102, Coordinates: 10.991, -69.07
+
+#### Araurima
+
+Code: VE111103, Coordinates: 10.907, -68.809
+
+#### Jacura
+
+Code: VE111101, Coordinates: 11.085, -68.888
+
+### Los Taques
+
+Code: VE1112, Coordinates: 11.837, -70.222
+Parishs: 2
+
+#### Judibana
+
+Code: VE111202, Coordinates: 11.784, -70.15
+
+#### Los Taques
+
+Code: VE111201, Coordinates: 11.837, -70.222
+
+### Mauroa
+
+Code: VE1113, Coordinates: 10.784, -70.99
+Parishs: 3
+
+#### Casigua
+
+Code: VE111302, Coordinates: 10.869, -70.984
+
+#### Mene de Mauroa
+
+Code: VE111301, Coordinates: 10.59, -70.924
+
+#### San Félix (San Felix)
+
+Code: VE111303, Coordinates: 10.874, -71.158
+
+### Miranda
+
+Code: VE1114, Coordinates: 11.335, -69.86
+Parishs: 7
+
+#### Guzmán Guillermo (Guzman Guillermo)
+
+Code: VE111404, Coordinates: 11.284, -69.66
+
+#### Mitare
+
+Code: VE111405, Coordinates: 11.417, -70.008
+
+#### Rio Seco
+
+Code: VE111406, Coordinates: 11.299, -70.193
+
+#### Sabaneta
+
+Code: VE111407, Coordinates: 11.226, -69.999
+
+#### San Antonio
+
+Code: VE111401, Coordinates: 11.323, -69.801
+
+#### San Gabriel
+
+Code: VE111402, Coordinates: 11.473, -69.672
+
+#### Santa Ana
+
+Code: VE111403, Coordinates: 11.407, -69.771
+
+### Monseñor Iturriza (Monsenor Iturriza)
+
+Code: VE1115, Coordinates: 10.855, -68.661
+Parishs: 3
+
+#### Boca de Tocuyo
+
+Code: VE111502, Coordinates: 11.033, -68.34
+
+#### Chichiriviche
+
+Code: VE111501, Coordinates: 10.94, -68.328
+
+#### Tocuyo de la Costa
+
+Code: VE111503, Coordinates: 10.852, -68.665
+
+### Palmasola
+
+Code: VE1116, Coordinates: 10.671, -68.56
+Parishs: 1
+
+#### Palmasola
+
+Code: VE111601, Coordinates: 10.671, -68.56
+
+### Petit
+
+Code: VE1117, Coordinates: 11.071, -69.405
+Parishs: 3
+
+#### Cabure
+
+Code: VE111701, Coordinates: 11.068, -69.49
+
+#### Colina
+
+Code: VE111702, Coordinates: 11.134, -69.299
+
+#### Curimagua
+
+Code: VE111703, Coordinates: 11.188, -69.66
+
+### Piritu
+
+Code: VE1118, Coordinates: 11.341, -68.989
+Parishs: 2
+
+#### Piritu
+
+Code: VE111801, Coordinates: 11.344, -69.118
+
+#### San José de la Costa (San Jose de la Costa)
+
+Code: VE111802, Coordinates: 11.339, -68.869
+
+### San Francisco
+
+Code: VE1119, Coordinates: 11.158, -68.716
+Parishs: 1
+
+#### San Francisco
+
+Code: VE111901, Coordinates: 11.158, -68.716
+
+### Silva
+
+Code: VE1120, Coordinates: 10.727, -68.403
+Parishs: 2
+
+#### Boca de Aroa
+
+Code: VE112002, Coordinates: 10.66, -68.386
+
+#### Tucacas
+
+Code: VE112001, Coordinates: 10.794, -68.466
+
+### Sucre
+
+Code: VE1121, Coordinates: 11.003, -69.869
+Parishs: 2
+
+#### Pecaya
+
+Code: VE112102, Coordinates: 11.013, -69.927
+
+#### Sucre
+
+Code: VE112101, Coordinates: 11.04, -69.735
+
+### Tocopero
+
+Code: VE1122, Coordinates: 11.491, -69.228
+Parishs: 1
+
+#### Tocopero
+
+Code: VE112201, Coordinates: 11.491, -69.228
+
+### Unión (Union)
+
+Code: VE1123, Coordinates: 10.863, -69.251
+Parishs: 3
+
+#### El Charal
+
+Code: VE112302, Coordinates: 10.93, -69.228
+
+#### Las Vegas Deltuy
+
+Code: VE112303, Coordinates: 10.762, -69.025
+
+#### Santa Cruz de Bucaral
+
+Code: VE112301, Coordinates: 10.851, -69.286
+
+### Urumaco
+
+Code: VE1124, Coordinates: 11.125, -70.247
+Parishs: 2
+
+#### Bruzual
+
+Code: VE112402, Coordinates: 11.015, -70.321
+
+#### Urumaco
+
+Code: VE112401, Coordinates: 11.214, -70.241
+
+### Zamora
+
+Code: VE1125, Coordinates: 11.312, -69.326
+Parishs: 5
+
+#### La Ciénaga (La Cienaga)
+
+Code: VE112502, Coordinates: 11.453, -69.355
+
+#### La Soledad
+
+Code: VE112503, Coordinates: 11.4, -69.389
+
+#### Pueblo Cumarebo
+
+Code: VE112504, Coordinates: 11.437, -69.257
+
+#### Puerto Cumarebo
+
+Code: VE112501, Coordinates: 11.416, -69.34
+
+#### Zazarida
+
+Code: VE112505, Coordinates: 11.242, -69.315
+

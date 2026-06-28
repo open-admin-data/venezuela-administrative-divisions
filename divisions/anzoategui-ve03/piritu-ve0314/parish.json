@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE031401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Piritu",
+      "en": "Capital Piritu",
+      "slug": "capital-piritu-ve031401"
+    },
+    "code": {
+      "id": "VE031401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0314",
+      "level": 2,
+      "name": {
+        "local": "Piritu",
+        "en": "Piritu",
+        "slug": "piritu-ve0314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0314",
+        "level": 2,
+        "name": {
+          "local": "Piritu",
+          "en": "Piritu",
+          "slug": "piritu-ve0314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.951",
+      "lon": "-65.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve031402"
+    },
+    "code": {
+      "id": "VE031402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0314",
+      "level": 2,
+      "name": {
+        "local": "Piritu",
+        "en": "Piritu",
+        "slug": "piritu-ve0314"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0314",
+        "level": 2,
+        "name": {
+          "local": "Piritu",
+          "en": "Piritu",
+          "slug": "piritu-ve0314"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.839",
+      "lon": "-65.062"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE1711",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Villalba",
+    "en": "Villalba",
+    "slug": "villalba-ve1711"
+  },
+  "code": {
+    "id": "VE1711",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE17",
+    "level": 1,
+    "name": {
+      "local": "Nueva Esparta",
+      "en": "Nueva Esparta",
+      "slug": "nueva-esparta-ve17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.771",
+    "lon": "-63.95"
+  },
+  "metadata": {},
+  "source": {}
+}

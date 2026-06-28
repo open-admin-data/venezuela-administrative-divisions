@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE112002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boca de Aroa",
+      "en": "Boca de Aroa",
+      "slug": "boca-de-aroa-ve112002"
+    },
+    "code": {
+      "id": "VE112002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1120",
+      "level": 2,
+      "name": {
+        "local": "Silva",
+        "en": "Silva",
+        "slug": "silva-ve1120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1120",
+        "level": 2,
+        "name": {
+          "local": "Silva",
+          "en": "Silva",
+          "slug": "silva-ve1120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.66",
+      "lon": "-68.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tucacas",
+      "en": "Tucacas",
+      "slug": "tucacas-ve112001"
+    },
+    "code": {
+      "id": "VE112001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1120",
+      "level": 2,
+      "name": {
+        "local": "Silva",
+        "en": "Silva",
+        "slug": "silva-ve1120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1120",
+        "level": 2,
+        "name": {
+          "local": "Silva",
+          "en": "Silva",
+          "slug": "silva-ve1120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.794",
+      "lon": "-68.466"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

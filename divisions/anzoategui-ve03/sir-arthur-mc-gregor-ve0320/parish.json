@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE032001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Sir Arthur Mc Gregor",
+      "en": "Capital Sir Arthur Mc Gregor",
+      "slug": "capital-sir-arthur-mc-gregor-ve032001"
+    },
+    "code": {
+      "id": "VE032001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0320",
+      "level": 2,
+      "name": {
+        "local": "Sir Arthur Mc Gregor",
+        "en": "Sir Arthur Mc Gregor",
+        "slug": "sir-arthur-mc-gregor-ve0320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0320",
+        "level": 2,
+        "name": {
+          "local": "Sir Arthur Mc Gregor",
+          "en": "Sir Arthur Mc Gregor",
+          "slug": "sir-arthur-mc-gregor-ve0320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.144",
+      "lon": "-64.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE032002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tomas Alfaro Calatrava",
+      "en": "Tomas Alfaro Calatrava",
+      "slug": "tomas-alfaro-calatrava-ve032002"
+    },
+    "code": {
+      "id": "VE032002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0320",
+      "level": 2,
+      "name": {
+        "local": "Sir Arthur Mc Gregor",
+        "en": "Sir Arthur Mc Gregor",
+        "slug": "sir-arthur-mc-gregor-ve0320"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0320",
+        "level": 2,
+        "name": {
+          "local": "Sir Arthur Mc Gregor",
+          "en": "Sir Arthur Mc Gregor",
+          "slug": "sir-arthur-mc-gregor-ve0320"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.39",
+      "lon": "-65.169"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

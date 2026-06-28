@@ -1,0 +1,464 @@
+# Merida — Venezuela Administrative Divisions
+
+> 23 municipalitys, 85 parishs
+> Code: VE14
+> Coordinates: 8.429, -71.322
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Alberto Adriani
+
+Code: VE1401, Coordinates: 8.631, -71.737
+Parishs: 7
+
+#### Gabriel Picón González (Gabriel Picon Gonzalez)
+
+Code: VE140104, Coordinates: 8.551, -71.611
+
+#### Héctor Amable Mora (Hector Amable Mora)
+
+Code: VE140105, Coordinates: 8.691, -71.573
+
+#### José Nucete Sardi (Jose Nucete Sardi)
+
+Code: VE140106, Coordinates: 8.687, -71.653
+
+#### Presidente Betancourt
+
+Code: VE140101, Coordinates: 8.658, -71.683
+
+#### Presidente Páez (Presidente Paez)
+
+Code: VE140102, Coordinates: 8.594, -71.795
+
+#### Presidente Rómulo Gallegos (Presidente Romulo Gallegos)
+
+Code: VE140103, Coordinates: 8.554, -71.704
+
+#### Pulido Méndez (Pulido Mendez)
+
+Code: VE140107, Coordinates: 8.602, -71.598
+
+### Andrés Bello (Andres Bello)
+
+Code: VE1402, Coordinates: 8.704, -71.37
+Parishs: 1
+
+#### Andrés Bello (Andres Bello)
+
+Code: VE140201, Coordinates: 8.704, -71.37
+
+### Antonio Pinto Salinas
+
+Code: VE1403, Coordinates: 8.409, -71.625
+Parishs: 3
+
+#### Capital Pinto Salinas
+
+Code: VE140301, Coordinates: 8.409, -71.645
+
+#### Mesa de Bolívar (Mesa de Bolivar)
+
+Code: VE140302, Coordinates: 8.483, -71.601
+
+#### Mesa de las Palmas
+
+Code: VE140303, Coordinates: 8.403, -71.578
+
+### Aricagua
+
+Code: VE1404, Coordinates: 8.145, -71.153
+Parishs: 2
+
+#### Capital Aricagua
+
+Code: VE140401, Coordinates: 8.21, -71.112
+
+#### San Antonio
+
+Code: VE140402, Coordinates: 8.064, -71.188
+
+### Arzobispo Chacón (Arzobispo Chacon)
+
+Code: VE1405, Coordinates: 8.105, -71.411
+Parishs: 7
+
+#### Capital Arzobispo Chacón (Capital Arzobispo Chacon)
+
+Code: VE140501, Coordinates: 8.082, -71.482
+
+#### Capuri
+
+Code: VE140502, Coordinates: 8.131, -71.612
+
+#### Chacanta
+
+Code: VE140503, Coordinates: 8.233, -71.444
+
+#### El Molino
+
+Code: VE140504, Coordinates: 8.192, -71.529
+
+#### Guaimaral
+
+Code: VE140505, Coordinates: 7.954, -71.469
+
+#### Mucuchachi
+
+Code: VE140507, Coordinates: 8.043, -71.348
+
+#### Mucutuy
+
+Code: VE140506, Coordinates: 8.262, -71.287
+
+### Campo Elías (Campo Elias)
+
+Code: VE1406, Coordinates: 8.518, -71.272
+Parishs: 7
+
+#### Acequias
+
+Code: VE140604, Coordinates: 8.41, -71.24
+
+#### Fernández Peña (Fernandez Pena)
+
+Code: VE140601, Coordinates: 8.504, -71.268
+
+#### Jaji
+
+Code: VE140605, Coordinates: 8.613, -71.332
+
+#### La Mesa
+
+Code: VE140606, Coordinates: 8.557, -71.29
+
+#### Matriz
+
+Code: VE140602, Coordinates: 8.562, -71.258
+
+#### Montalbán (Montalban)
+
+Code: VE140603, Coordinates: 8.634, -71.238
+
+#### San José del Sur (San Jose del Sur)
+
+Code: VE140607, Coordinates: 8.386, -71.296
+
+### Caracciolo Parra Olmedo
+
+Code: VE1407, Coordinates: 8.83, -71.182
+Parishs: 2
+
+#### Capital Caracciolo Parra Olmedo
+
+Code: VE140701, Coordinates: 8.841, -71.131
+
+#### Florencio Ramírez (Florencio Ramirez)
+
+Code: VE140702, Coordinates: 8.817, -71.279
+
+### Cardenal Quintero
+
+Code: VE1408, Coordinates: 8.879, -70.672
+Parishs: 2
+
+#### Capital Cardenal Quintero
+
+Code: VE140801, Coordinates: 8.832, -70.739
+
+#### Las Piedras
+
+Code: VE140802, Coordinates: 8.918, -70.602
+
+### Guaraque
+
+Code: VE1409, Coordinates: 8.152, -71.722
+Parishs: 3
+
+#### Capital Guaraque
+
+Code: VE140901, Coordinates: 8.15, -71.762
+
+#### Mesa de Quintero
+
+Code: VE140902, Coordinates: 8.066, -71.634
+
+#### Rio Negro
+
+Code: VE140903, Coordinates: 8.207, -71.659
+
+### Julio Cesar Sala
+
+Code: VE1410, Coordinates: 9.123, -70.877
+Parishs: 1
+
+#### Palmira
+
+Code: VE141002, Coordinates: 9.123, -70.877
+
+### Justo Briceño (Justo Briceno)
+
+Code: VE1411, Coordinates: 8.97, -70.951
+Parishs: 2
+
+#### Capital Justo Briceño (Capital Justo Briceno)
+
+Code: VE141101, Coordinates: 8.959, -70.951
+
+#### San Cristóbal de Torondoy (San Cristobal de Torondoy)
+
+Code: VE141102, Coordinates: 9.1, -70.916
+
+### Libertador
+
+Code: VE1412, Coordinates: 8.554, -71.106
+Parishs: 15
+
+#### Antonio Spinetti Dini
+
+Code: VE141201, Coordinates: 8.608, -71.151
+
+#### Arias
+
+Code: VE141202, Coordinates: 8.573, -71.067
+
+#### Caracciolo Parra Perez
+
+Code: VE141203, Coordinates: 8.59, -71.181
+
+#### Domingo Peña (Domingo Pena)
+
+Code: VE141204, Coordinates: 8.577, -71.161
+
+#### El Llano
+
+Code: VE141205, Coordinates: 8.587, -71.157
+
+#### El Morro
+
+Code: VE141214, Coordinates: 8.414, -71.022
+
+#### Gonzalo Picón Febres (Gonzalo Picon Febres)
+
+Code: VE141206, Coordinates: 8.724, -71.11
+
+#### Jacinto Plaza
+
+Code: VE141207, Coordinates: 8.539, -71.16
+
+#### Juan Rodríguez Suarez (Juan Rodriguez Suarez)
+
+Code: VE141208, Coordinates: 8.563, -71.189
+
+#### Lasso de la Vega
+
+Code: VE141209, Coordinates: 8.622, -71.196
+
+#### Los Nevados
+
+Code: VE141215, Coordinates: 8.493, -71.044
+
+#### Mariano Picón Salas (Mariano Picon Salas)
+
+Code: VE141210, Coordinates: 8.603, -71.17
+
+#### Milla
+
+Code: VE141211, Coordinates: 8.663, -71.166
+
+#### Osuna Rodríguez (Osuna Rodriguez)
+
+Code: VE141212, Coordinates: 8.59, -71.209
+
+#### Sagrario
+
+Code: VE141213, Coordinates: 8.595, -71.142
+
+### Miranda
+
+Code: VE1413, Coordinates: 8.973, -70.78
+Parishs: 4
+
+#### Andrés Eloy Blanco (Andres Eloy Blanco)
+
+Code: VE141302, Coordinates: 8.927, -70.756
+
+#### Capital Miranda
+
+Code: VE141301, Coordinates: 8.994, -70.751
+
+#### La Venta
+
+Code: VE141303, Coordinates: 8.892, -70.816
+
+#### Piñango (Pinango)
+
+Code: VE141304, Coordinates: 9.009, -70.86
+
+### Obispo Ramos de Lora
+
+Code: VE1414, Coordinates: 8.825, -71.431
+Parishs: 3
+
+#### Capital Obispo Ramos de Lora
+
+Code: VE141401, Coordinates: 8.833, -71.438
+
+#### Eloy Paredes
+
+Code: VE141402, Coordinates: 8.774, -71.538
+
+#### San Rafael de Alcázar (San Rafael de Alcazar)
+
+Code: VE141403, Coordinates: 8.851, -71.369
+
+### Padre Noguera
+
+Code: VE1415, Coordinates: 7.785, -71.487
+Parishs: 1
+
+#### Padre Noguera
+
+Code: VE141501, Coordinates: 7.785, -71.487
+
+### Pueblo Llano
+
+Code: VE1416, Coordinates: 8.961, -70.649
+Parishs: 1
+
+#### Pueblo Llano
+
+Code: VE141601, Coordinates: 8.961, -70.649
+
+### Rangel
+
+Code: VE1417, Coordinates: 8.74, -70.89
+Parishs: 5
+
+#### Cacute
+
+Code: VE141702, Coordinates: 8.691, -71.018
+
+#### Capital Rangel
+
+Code: VE141701, Coordinates: 8.716, -70.872
+
+#### La Toma
+
+Code: VE141703, Coordinates: 8.804, -70.9
+
+#### Mucuruba
+
+Code: VE141704, Coordinates: 8.721, -70.979
+
+#### San Rafael
+
+Code: VE141705, Coordinates: 8.797, -70.843
+
+### Rivas Dávila (Rivas Davila)
+
+Code: VE1418, Coordinates: 8.24, -71.819
+Parishs: 2
+
+#### Capital Rivas Dávila (Capital Rivas Davila)
+
+Code: VE141801, Coordinates: 8.239, -71.839
+
+#### Gerónimo Maldonado (Geronimo Maldonado)
+
+Code: VE141802, Coordinates: 8.274, -71.781
+
+### Santos Marquina
+
+Code: VE1419, Coordinates: 8.575, -70.944
+Parishs: 1
+
+#### Santos Marquina
+
+Code: VE141901, Coordinates: 8.575, -70.944
+
+### Sucre
+
+Code: VE1420, Coordinates: 8.436, -71.448
+Parishs: 6
+
+#### Capital Sucre
+
+Code: VE142001, Coordinates: 8.51, -71.428
+
+#### Chiguara
+
+Code: VE142002, Coordinates: 8.547, -71.534
+
+#### Estanquez
+
+Code: VE142003, Coordinates: 8.359, -71.525
+
+#### La Trampa
+
+Code: VE142004, Coordinates: 8.587, -71.463
+
+#### Pueblo Nuevo del Sur
+
+Code: VE142005, Coordinates: 8.376, -71.417
+
+#### San Juan
+
+Code: VE142006, Coordinates: 8.48, -71.341
+
+### Tovar
+
+Code: VE1421, Coordinates: 8.337, -71.738
+Parishs: 4
+
+#### El Amparo
+
+Code: VE142101, Coordinates: 8.349, -71.772
+
+#### El Llano
+
+Code: VE142102, Coordinates: 8.288, -71.766
+
+#### San Francisco
+
+Code: VE142103, Coordinates: 8.276, -71.726
+
+#### Tovar
+
+Code: VE142104, Coordinates: 8.365, -71.717
+
+### Tulio Febres Cordero
+
+Code: VE1422, Coordinates: 9.111, -70.978
+Parishs: 4
+
+#### Capital Tulio Febres Cordero
+
+Code: VE142201, Coordinates: 9.1, -71.075
+
+#### Independencia
+
+Code: VE142202, Coordinates: 9.14, -71.166
+
+#### María de la Concepción Palacios Blanco (Maria de la Concepcion Palacios Blanco)
+
+Code: VE142203, Coordinates: 9.111, -70.978
+
+#### Santa Apolonia
+
+Code: VE142204, Coordinates: 8.966, -71.119
+
+### Zea
+
+Code: VE1423, Coordinates: 8.44, -71.751
+Parishs: 2
+
+#### Caño el Tigre (Cano el Tigre)
+
+Code: VE142302, Coordinates: 8.488, -71.762
+
+#### Capital Zea
+
+Code: VE142301, Coordinates: 8.418, -71.77
+

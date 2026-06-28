@@ -1,0 +1,34 @@
+{
+  "id": "VE20",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Táchira",
+    "en": "Tachira",
+    "slug": "tachira-ve20"
+  },
+  "code": {
+    "id": "VE20",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 29,
+    "parish": 66
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.005",
+    "lon": "-72.01"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/tachira-ve20/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE111202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Judibana",
+      "en": "Judibana",
+      "slug": "judibana-ve111202"
+    },
+    "code": {
+      "id": "VE111202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1112",
+      "level": 2,
+      "name": {
+        "local": "Los Taques",
+        "en": "Los Taques",
+        "slug": "los-taques-ve1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1112",
+        "level": 2,
+        "name": {
+          "local": "Los Taques",
+          "en": "Los Taques",
+          "slug": "los-taques-ve1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.784",
+      "lon": "-70.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Taques",
+      "en": "Los Taques",
+      "slug": "los-taques-ve111201"
+    },
+    "code": {
+      "id": "VE111201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1112",
+      "level": 2,
+      "name": {
+        "local": "Los Taques",
+        "en": "Los Taques",
+        "slug": "los-taques-ve1112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1112",
+        "level": 2,
+        "name": {
+          "local": "Los Taques",
+          "en": "Los Taques",
+          "slug": "los-taques-ve1112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.837",
+      "lon": "-70.222"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

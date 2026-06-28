@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE150402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Curiepe",
+      "en": "Curiepe",
+      "slug": "curiepe-ve150402"
+    },
+    "code": {
+      "id": "VE150402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1504",
+      "level": 2,
+      "name": {
+        "local": "Brión",
+        "en": "Brion",
+        "slug": "brion-ve1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1504",
+        "level": 2,
+        "name": {
+          "local": "Brión",
+          "en": "Brion",
+          "slug": "brion-ve1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.466",
+      "lon": "-66.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Higuerote",
+      "en": "Higuerote",
+      "slug": "higuerote-ve150401"
+    },
+    "code": {
+      "id": "VE150401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1504",
+      "level": 2,
+      "name": {
+        "local": "Brión",
+        "en": "Brion",
+        "slug": "brion-ve1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1504",
+        "level": 2,
+        "name": {
+          "local": "Brión",
+          "en": "Brion",
+          "slug": "brion-ve1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.515",
+      "lon": "-66.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tacarigua",
+      "en": "Tacarigua",
+      "slug": "tacarigua-ve150403"
+    },
+    "code": {
+      "id": "VE150403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1504",
+      "level": 2,
+      "name": {
+        "local": "Brión",
+        "en": "Brion",
+        "slug": "brion-ve1504"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1504",
+        "level": 2,
+        "name": {
+          "local": "Brión",
+          "en": "Brion",
+          "slug": "brion-ve1504"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.401",
+      "lon": "-66.163"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

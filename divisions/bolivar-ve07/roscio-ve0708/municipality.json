@@ -1,0 +1,47 @@
+{
+  "id": "VE0708",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Roscio",
+    "en": "Roscio",
+    "slug": "roscio-ve0708"
+  },
+  "code": {
+    "id": "VE0708",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE07",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.148",
+    "lon": "-62.122"
+  },
+  "metadata": {},
+  "source": {}
+}

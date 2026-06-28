@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE140701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Caracciolo Parra Olmedo",
+      "en": "Capital Caracciolo Parra Olmedo",
+      "slug": "capital-caracciolo-parra-olmedo-ve140701"
+    },
+    "code": {
+      "id": "VE140701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1407",
+      "level": 2,
+      "name": {
+        "local": "Caracciolo Parra Olmedo",
+        "en": "Caracciolo Parra Olmedo",
+        "slug": "caracciolo-parra-olmedo-ve1407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1407",
+        "level": 2,
+        "name": {
+          "local": "Caracciolo Parra Olmedo",
+          "en": "Caracciolo Parra Olmedo",
+          "slug": "caracciolo-parra-olmedo-ve1407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.841",
+      "lon": "-71.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Florencio Ramírez",
+      "en": "Florencio Ramirez",
+      "slug": "florencio-ramirez-ve140702"
+    },
+    "code": {
+      "id": "VE140702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1407",
+      "level": 2,
+      "name": {
+        "local": "Caracciolo Parra Olmedo",
+        "en": "Caracciolo Parra Olmedo",
+        "slug": "caracciolo-parra-olmedo-ve1407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1407",
+        "level": 2,
+        "name": {
+          "local": "Caracciolo Parra Olmedo",
+          "en": "Caracciolo Parra Olmedo",
+          "slug": "caracciolo-parra-olmedo-ve1407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.817",
+      "lon": "-71.279"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

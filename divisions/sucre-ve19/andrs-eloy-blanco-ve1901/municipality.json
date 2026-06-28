@@ -1,0 +1,47 @@
+{
+  "id": "VE1901",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Andrés Eloy Blanco",
+    "en": "Andrés Eloy Blanco",
+    "slug": "andrs-eloy-blanco-ve1901"
+  },
+  "code": {
+    "id": "VE1901",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE19",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.394",
+    "lon": "-63.34"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE051001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San Sebastián",
+      "en": "Capital San Sebastian",
+      "slug": "capital-san-sebastian-ve051001"
+    },
+    "code": {
+      "id": "VE051001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0510",
+      "level": 2,
+      "name": {
+        "local": "San Sebastián",
+        "en": "San Sebastian",
+        "slug": "san-sebastian-ve0510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0510",
+        "level": 2,
+        "name": {
+          "local": "San Sebastián",
+          "en": "San Sebastian",
+          "slug": "san-sebastian-ve0510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.966",
+      "lon": "-67.201"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE211902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cabimbu",
+      "en": "Cabimbu",
+      "slug": "cabimbu-ve211902"
+    },
+    "code": {
+      "id": "VE211902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2119",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve2119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2119",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve2119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.174",
+      "lon": "-70.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jajo",
+      "en": "Jajo",
+      "slug": "jajo-ve211903"
+    },
+    "code": {
+      "id": "VE211903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2119",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve2119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2119",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve2119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.117",
+      "lon": "-70.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Mesa",
+      "en": "La Mesa",
+      "slug": "la-mesa-ve211904"
+    },
+    "code": {
+      "id": "VE211904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2119",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve2119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2119",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve2119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.037",
+      "lon": "-70.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Quebrada",
+      "en": "La Quebrada",
+      "slug": "la-quebrada-ve211901"
+    },
+    "code": {
+      "id": "VE211901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2119",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve2119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2119",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve2119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.162",
+      "lon": "-70.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211905",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santiago",
+      "en": "Santiago",
+      "slug": "santiago-ve211905"
+    },
+    "code": {
+      "id": "VE211905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2119",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve2119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2119",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve2119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.229",
+      "lon": "-70.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211906",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tuñame",
+      "en": "Tuname",
+      "slug": "tuname-ve211906"
+    },
+    "code": {
+      "id": "VE211906",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2119",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve2119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2119",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve2119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.046",
+      "lon": "-70.592"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

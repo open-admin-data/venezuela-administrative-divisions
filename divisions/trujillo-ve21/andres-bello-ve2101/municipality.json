@@ -1,0 +1,47 @@
+{
+  "id": "VE2101",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Andrés Bello",
+    "en": "Andres Bello",
+    "slug": "andres-bello-ve2101"
+  },
+  "code": {
+    "id": "VE2101",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.654",
+    "lon": "-70.725"
+  },
+  "metadata": {},
+  "source": {}
+}

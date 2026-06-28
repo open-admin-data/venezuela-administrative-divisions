@@ -1,0 +1,47 @@
+{
+  "id": "VE0315",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San José de Guanipa",
+    "en": "San Jose de Guanipa",
+    "slug": "san-jose-de-guanipa-ve0315"
+  },
+  "code": {
+    "id": "VE0315",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.745",
+    "lon": "-63.874"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "VE0711",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Padre Pedro Chien",
+    "en": "Padre Pedro Chien",
+    "slug": "padre-pedro-chien-ve0711"
+  },
+  "code": {
+    "id": "VE0711",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE07",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.004",
+    "lon": "-61.894"
+  },
+  "metadata": {},
+  "source": {}
+}

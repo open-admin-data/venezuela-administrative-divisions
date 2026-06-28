@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE090602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Amparo",
+      "en": "El Amparo",
+      "slug": "el-amparo-ve090602"
+    },
+    "code": {
+      "id": "VE090602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0906",
+      "level": 2,
+      "name": {
+        "local": "Ricaurte",
+        "en": "Ricaurte",
+        "slug": "ricaurte-ve0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0906",
+        "level": 2,
+        "name": {
+          "local": "Ricaurte",
+          "en": "Ricaurte",
+          "slug": "ricaurte-ve0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.321",
+      "lon": "-68.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE090601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad de Cojedes",
+      "en": "Libertad de Cojedes",
+      "slug": "libertad-de-cojedes-ve090601"
+    },
+    "code": {
+      "id": "VE090601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0906",
+      "level": 2,
+      "name": {
+        "local": "Ricaurte",
+        "en": "Ricaurte",
+        "slug": "ricaurte-ve0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE09",
+        "level": 1,
+        "name": {
+          "local": "Cojedes",
+          "en": "Cojedes",
+          "slug": "cojedes-ve09"
+        }
+      },
+      {
+        "id": "VE0906",
+        "level": 2,
+        "name": {
+          "local": "Ricaurte",
+          "en": "Ricaurte",
+          "slug": "ricaurte-ve0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.307",
+      "lon": "-68.617"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

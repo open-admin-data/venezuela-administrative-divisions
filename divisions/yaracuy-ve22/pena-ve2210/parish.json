@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE221001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Peña",
+      "en": "Capital Pena",
+      "slug": "capital-pena-ve221001"
+    },
+    "code": {
+      "id": "VE221001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2210",
+      "level": 2,
+      "name": {
+        "local": "Peña",
+        "en": "Pena",
+        "slug": "pena-ve2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2210",
+        "level": 2,
+        "name": {
+          "local": "Peña",
+          "en": "Pena",
+          "slug": "pena-ve2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.053",
+      "lon": "-69.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE221002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Andrés",
+      "en": "San Andres",
+      "slug": "san-andres-ve221002"
+    },
+    "code": {
+      "id": "VE221002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2210",
+      "level": 2,
+      "name": {
+        "local": "Peña",
+        "en": "Pena",
+        "slug": "pena-ve2210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2210",
+        "level": 2,
+        "name": {
+          "local": "Peña",
+          "en": "Pena",
+          "slug": "pena-ve2210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.11",
+      "lon": "-69.18"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

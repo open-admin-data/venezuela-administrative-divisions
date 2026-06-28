@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE151701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guarenas",
+      "en": "Guarenas",
+      "slug": "guarenas-ve151701"
+    },
+    "code": {
+      "id": "VE151701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1517",
+      "level": 2,
+      "name": {
+        "local": "Plaza",
+        "en": "Plaza",
+        "slug": "plaza-ve1517"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1517",
+        "level": 2,
+        "name": {
+          "local": "Plaza",
+          "en": "Plaza",
+          "slug": "plaza-ve1517"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.473",
+      "lon": "-66.652"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

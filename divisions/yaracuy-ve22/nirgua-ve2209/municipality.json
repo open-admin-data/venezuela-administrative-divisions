@@ -1,0 +1,47 @@
+{
+  "id": "VE2209",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Nirgua",
+    "en": "Nirgua",
+    "slug": "nirgua-ve2209"
+  },
+  "code": {
+    "id": "VE2209",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE22",
+    "level": 1,
+    "name": {
+      "local": "Yaracuy",
+      "en": "Yaracuy",
+      "slug": "yaracuy-ve22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE22",
+      "level": 1,
+      "name": {
+        "local": "Yaracuy",
+        "en": "Yaracuy",
+        "slug": "yaracuy-ve22"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.101",
+    "lon": "-68.584"
+  },
+  "metadata": {},
+  "source": {}
+}

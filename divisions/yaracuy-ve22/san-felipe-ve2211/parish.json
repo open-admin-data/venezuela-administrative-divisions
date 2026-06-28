@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE221102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Albarico",
+      "en": "Albarico",
+      "slug": "albarico-ve221102"
+    },
+    "code": {
+      "id": "VE221102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2211",
+      "level": 2,
+      "name": {
+        "local": "San Felipe",
+        "en": "San Felipe",
+        "slug": "san-felipe-ve2211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2211",
+        "level": 2,
+        "name": {
+          "local": "San Felipe",
+          "en": "San Felipe",
+          "slug": "san-felipe-ve2211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.488",
+      "lon": "-68.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE221101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San Felipe",
+      "en": "Capital San Felipe",
+      "slug": "capital-san-felipe-ve221101"
+    },
+    "code": {
+      "id": "VE221101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2211",
+      "level": 2,
+      "name": {
+        "local": "San Felipe",
+        "en": "San Felipe",
+        "slug": "san-felipe-ve2211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2211",
+        "level": 2,
+        "name": {
+          "local": "San Felipe",
+          "en": "San Felipe",
+          "slug": "san-felipe-ve2211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.356",
+      "lon": "-68.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE221103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Javier",
+      "en": "San Javier",
+      "slug": "san-javier-ve221103"
+    },
+    "code": {
+      "id": "VE221103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2211",
+      "level": 2,
+      "name": {
+        "local": "San Felipe",
+        "en": "San Felipe",
+        "slug": "san-felipe-ve2211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2211",
+        "level": 2,
+        "name": {
+          "local": "San Felipe",
+          "en": "San Felipe",
+          "slug": "san-felipe-ve2211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.302",
+      "lon": "-68.653"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE031101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Libertad",
+      "en": "Capital Libertad",
+      "slug": "capital-libertad-ve031101"
+    },
+    "code": {
+      "id": "VE031101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0311",
+      "level": 2,
+      "name": {
+        "local": "Libertad",
+        "en": "Libertad",
+        "slug": "libertad-ve0311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0311",
+        "level": 2,
+        "name": {
+          "local": "Libertad",
+          "en": "Libertad",
+          "slug": "libertad-ve0311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.751",
+      "lon": "-64.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Carito",
+      "en": "El Carito",
+      "slug": "el-carito-ve031102"
+    },
+    "code": {
+      "id": "VE031102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0311",
+      "level": 2,
+      "name": {
+        "local": "Libertad",
+        "en": "Libertad",
+        "slug": "libertad-ve0311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0311",
+        "level": 2,
+        "name": {
+          "local": "Libertad",
+          "en": "Libertad",
+          "slug": "libertad-ve0311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.789",
+      "lon": "-64.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Inés",
+      "en": "Santa Ines",
+      "slug": "santa-ines-ve031103"
+    },
+    "code": {
+      "id": "VE031103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0311",
+      "level": 2,
+      "name": {
+        "local": "Libertad",
+        "en": "Libertad",
+        "slug": "libertad-ve0311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0311",
+        "level": 2,
+        "name": {
+          "local": "Libertad",
+          "en": "Libertad",
+          "slug": "libertad-ve0311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.921",
+      "lon": "-64.327"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

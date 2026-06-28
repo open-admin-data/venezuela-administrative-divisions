@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE141501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Padre Noguera",
+      "en": "Padre Noguera",
+      "slug": "padre-noguera-ve141501"
+    },
+    "code": {
+      "id": "VE141501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1415",
+      "level": 2,
+      "name": {
+        "local": "Padre Noguera",
+        "en": "Padre Noguera",
+        "slug": "padre-noguera-ve1415"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1415",
+        "level": 2,
+        "name": {
+          "local": "Padre Noguera",
+          "en": "Padre Noguera",
+          "slug": "padre-noguera-ve1415"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.785",
+      "lon": "-71.487"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

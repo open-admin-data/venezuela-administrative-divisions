@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE170602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aguirre",
+      "en": "Aguirre",
+      "slug": "aguirre-ve170602"
+    },
+    "code": {
+      "id": "VE170602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1706",
+      "level": 2,
+      "name": {
+        "local": "Maneiro",
+        "en": "Maneiro",
+        "slug": "maneiro-ve1706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1706",
+        "level": 2,
+        "name": {
+          "local": "Maneiro",
+          "en": "Maneiro",
+          "slug": "maneiro-ve1706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.001",
+      "lon": "-63.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Maneiro",
+      "en": "Capital Maneiro",
+      "slug": "capital-maneiro-ve170601"
+    },
+    "code": {
+      "id": "VE170601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1706",
+      "level": 2,
+      "name": {
+        "local": "Maneiro",
+        "en": "Maneiro",
+        "slug": "maneiro-ve1706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1706",
+        "level": 2,
+        "name": {
+          "local": "Maneiro",
+          "en": "Maneiro",
+          "slug": "maneiro-ve1706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.007",
+      "lon": "-63.802"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE2315",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Indígena Bolivariano Guajira",
+    "en": "Indigena Bolivariano Guajira",
+    "slug": "indigena-bolivariano-guajira-ve2315"
+  },
+  "code": {
+    "id": "VE2315",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.418",
+    "lon": "-72.028"
+  },
+  "metadata": {},
+  "source": {}
+}

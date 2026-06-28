@@ -1,0 +1,10 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE0901,Anzoátegui,Anzoategui,anzoategui-ve0901,VE0901,2,9.647,-68.891
+VE0908,Ezequiel Zamora,Ezequiel Zamora,ezequiel-zamora-ve0908,VE0908,3,9.748,-68.658
+VE0903,Girardot,Girardot,girardot-ve0903,VE0903,2,8.876,-68.308
+VE0904,Lima Blanco,Lima Blanco,lima-blanco-ve0904,VE0904,2,9.834,-68.437
+VE0905,Pao de San Juan Bautista,Pao de San Juan Bautista,pao-de-san-juan-bautista-ve0905,VE0905,1,9.258,-68.118
+VE0906,Ricaurte,Ricaurte,ricaurte-ve0906,VE0906,2,9.307,-68.654
+VE0907,Rómulo Gallegos,Rómulo Gallegos,rmulo-gallegos-ve0907,VE0907,1,9.337,-68.489
+VE0909,Tinaco,Tinaco,tinaco-ve0909,VE0909,1,9.438,-68.351
+VE0902,Tinaquillo,Tinaquillo,tinaquillo-ve0902,VE0902,1,9.941,-68.317

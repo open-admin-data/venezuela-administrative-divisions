@@ -1,0 +1,47 @@
+{
+  "id": "VE0202",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Autónomo Atabapo",
+    "en": "Autonomo Atabapo",
+    "slug": "autonomo-atabapo-ve0202"
+  },
+  "code": {
+    "id": "VE0202",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "3.782",
+    "lon": "-66.815"
+  },
+  "metadata": {},
+  "source": {}
+}

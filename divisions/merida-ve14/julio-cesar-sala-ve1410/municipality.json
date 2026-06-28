@@ -1,0 +1,47 @@
+{
+  "id": "VE1410",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Julio Cesar Sala",
+    "en": "Julio Cesar Sala",
+    "slug": "julio-cesar-sala-ve1410"
+  },
+  "code": {
+    "id": "VE1410",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.123",
+    "lon": "-70.877"
+  },
+  "metadata": {},
+  "source": {}
+}

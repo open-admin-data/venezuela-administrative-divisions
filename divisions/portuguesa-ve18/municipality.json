@@ -1,0 +1,660 @@
+[
+  {
+    "id": "VE1801",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agua Blanca",
+      "en": "Agua Blanca",
+      "slug": "agua-blanca-ve1801"
+    },
+    "code": {
+      "id": "VE1801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.604",
+      "lon": "-69.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1802",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Araure",
+      "en": "Araure",
+      "slug": "araure-ve1802"
+    },
+    "code": {
+      "id": "VE1802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.623",
+      "lon": "-69.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1803",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Esteller",
+      "en": "Esteller",
+      "slug": "esteller-ve1803"
+    },
+    "code": {
+      "id": "VE1803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.204",
+      "lon": "-69.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1804",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guanare",
+      "en": "Guanare",
+      "slug": "guanare-ve1804"
+    },
+    "code": {
+      "id": "VE1804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.15",
+      "lon": "-69.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1805",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guanarito",
+      "en": "Guanarito",
+      "slug": "guanarito-ve1805"
+    },
+    "code": {
+      "id": "VE1805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.443",
+      "lon": "-68.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1806",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Monseñor José Vicente de Und",
+      "en": "Monsenor Jose Vicente de Und",
+      "slug": "monsenor-jose-vicente-de-und-ve1806"
+    },
+    "code": {
+      "id": "VE1806",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.462",
+      "lon": "-69.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1807",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ospino",
+      "en": "Ospino",
+      "slug": "ospino-ve1807"
+    },
+    "code": {
+      "id": "VE1807",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.24",
+      "lon": "-69.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1808",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Páez",
+      "en": "Paez",
+      "slug": "paez-ve1808"
+    },
+    "code": {
+      "id": "VE1808",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.462",
+      "lon": "-68.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1809",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Papelón",
+      "en": "Papelon",
+      "slug": "papelon-ve1809"
+    },
+    "code": {
+      "id": "VE1809",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.864",
+      "lon": "-69.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1810",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Genaro de Boconoito",
+      "en": "San Genaro de Boconoito",
+      "slug": "san-genaro-de-boconoito-ve1810"
+    },
+    "code": {
+      "id": "VE1810",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.943",
+      "lon": "-69.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1811",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Rafael de Onoto",
+      "en": "San Rafael de Onoto",
+      "slug": "san-rafael-de-onoto-ve1811"
+    },
+    "code": {
+      "id": "VE1811",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.663",
+      "lon": "-69.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1812",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Rosalía",
+      "en": "Santa Rosalia",
+      "slug": "santa-rosalia-ve1812"
+    },
+    "code": {
+      "id": "VE1812",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.026",
+      "lon": "-68.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1813",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve1813"
+    },
+    "code": {
+      "id": "VE1813",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.296",
+      "lon": "-70.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE1814",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Turen",
+      "en": "Turen",
+      "slug": "turen-ve1814"
+    },
+    "code": {
+      "id": "VE1814",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.222",
+      "lon": "-68.882"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

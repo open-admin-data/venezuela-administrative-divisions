@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE111302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Casigua",
+      "en": "Casigua",
+      "slug": "casigua-ve111302"
+    },
+    "code": {
+      "id": "VE111302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1113",
+      "level": 2,
+      "name": {
+        "local": "Mauroa",
+        "en": "Mauroa",
+        "slug": "mauroa-ve1113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1113",
+        "level": 2,
+        "name": {
+          "local": "Mauroa",
+          "en": "Mauroa",
+          "slug": "mauroa-ve1113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.869",
+      "lon": "-70.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mene de Mauroa",
+      "en": "Mene de Mauroa",
+      "slug": "mene-de-mauroa-ve111301"
+    },
+    "code": {
+      "id": "VE111301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1113",
+      "level": 2,
+      "name": {
+        "local": "Mauroa",
+        "en": "Mauroa",
+        "slug": "mauroa-ve1113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1113",
+        "level": 2,
+        "name": {
+          "local": "Mauroa",
+          "en": "Mauroa",
+          "slug": "mauroa-ve1113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.59",
+      "lon": "-70.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Félix",
+      "en": "San Felix",
+      "slug": "san-felix-ve111303"
+    },
+    "code": {
+      "id": "VE111303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1113",
+      "level": 2,
+      "name": {
+        "local": "Mauroa",
+        "en": "Mauroa",
+        "slug": "mauroa-ve1113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1113",
+        "level": 2,
+        "name": {
+          "local": "Mauroa",
+          "en": "Mauroa",
+          "slug": "mauroa-ve1113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.874",
+      "lon": "-71.158"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

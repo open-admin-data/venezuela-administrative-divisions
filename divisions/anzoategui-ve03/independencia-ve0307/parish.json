@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve030701"
+    },
+    "code": {
+      "id": "VE030701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0307",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0307",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.49",
+      "lon": "-63.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mamo",
+      "en": "Mamo",
+      "slug": "mamo-ve030702"
+    },
+    "code": {
+      "id": "VE030702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0307",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve0307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0307",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve0307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.498",
+      "lon": "-63.101"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

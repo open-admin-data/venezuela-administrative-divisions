@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE142001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Sucre",
+      "en": "Capital Sucre",
+      "slug": "capital-sucre-ve142001"
+    },
+    "code": {
+      "id": "VE142001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1420",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1420"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1420",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1420"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.51",
+      "lon": "-71.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chiguara",
+      "en": "Chiguara",
+      "slug": "chiguara-ve142002"
+    },
+    "code": {
+      "id": "VE142002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1420",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1420"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1420",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1420"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.547",
+      "lon": "-71.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Estanquez",
+      "en": "Estanquez",
+      "slug": "estanquez-ve142003"
+    },
+    "code": {
+      "id": "VE142003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1420",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1420"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1420",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1420"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.359",
+      "lon": "-71.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Trampa",
+      "en": "La Trampa",
+      "slug": "la-trampa-ve142004"
+    },
+    "code": {
+      "id": "VE142004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1420",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1420"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1420",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1420"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.587",
+      "lon": "-71.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pueblo Nuevo del Sur",
+      "en": "Pueblo Nuevo del Sur",
+      "slug": "pueblo-nuevo-del-sur-ve142005"
+    },
+    "code": {
+      "id": "VE142005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1420",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1420"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1420",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1420"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.376",
+      "lon": "-71.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142006",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ve142006"
+    },
+    "code": {
+      "id": "VE142006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1420",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve1420"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1420",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve1420"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.48",
+      "lon": "-71.341"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

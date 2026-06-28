@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE142201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Tulio Febres Cordero",
+      "en": "Capital Tulio Febres Cordero",
+      "slug": "capital-tulio-febres-cordero-ve142201"
+    },
+    "code": {
+      "id": "VE142201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1422",
+      "level": 2,
+      "name": {
+        "local": "Tulio Febres Cordero",
+        "en": "Tulio Febres Cordero",
+        "slug": "tulio-febres-cordero-ve1422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1422",
+        "level": 2,
+        "name": {
+          "local": "Tulio Febres Cordero",
+          "en": "Tulio Febres Cordero",
+          "slug": "tulio-febres-cordero-ve1422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.1",
+      "lon": "-71.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve142202"
+    },
+    "code": {
+      "id": "VE142202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1422",
+      "level": 2,
+      "name": {
+        "local": "Tulio Febres Cordero",
+        "en": "Tulio Febres Cordero",
+        "slug": "tulio-febres-cordero-ve1422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1422",
+        "level": 2,
+        "name": {
+          "local": "Tulio Febres Cordero",
+          "en": "Tulio Febres Cordero",
+          "slug": "tulio-febres-cordero-ve1422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.14",
+      "lon": "-71.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "María de la Concepción Palacios Blanco",
+      "en": "Maria de la Concepcion Palacios Blanco",
+      "slug": "maria-de-la-concepcion-palacios-blanco-ve142203"
+    },
+    "code": {
+      "id": "VE142203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1422",
+      "level": 2,
+      "name": {
+        "local": "Tulio Febres Cordero",
+        "en": "Tulio Febres Cordero",
+        "slug": "tulio-febres-cordero-ve1422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1422",
+        "level": 2,
+        "name": {
+          "local": "Tulio Febres Cordero",
+          "en": "Tulio Febres Cordero",
+          "slug": "tulio-febres-cordero-ve1422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.111",
+      "lon": "-70.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE142204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Apolonia",
+      "en": "Santa Apolonia",
+      "slug": "santa-apolonia-ve142204"
+    },
+    "code": {
+      "id": "VE142204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1422",
+      "level": 2,
+      "name": {
+        "local": "Tulio Febres Cordero",
+        "en": "Tulio Febres Cordero",
+        "slug": "tulio-febres-cordero-ve1422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1422",
+        "level": 2,
+        "name": {
+          "local": "Tulio Febres Cordero",
+          "en": "Tulio Febres Cordero",
+          "slug": "tulio-febres-cordero-ve1422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.966",
+      "lon": "-71.119"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

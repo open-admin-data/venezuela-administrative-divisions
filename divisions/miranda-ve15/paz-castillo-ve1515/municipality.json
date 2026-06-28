@@ -1,0 +1,47 @@
+{
+  "id": "VE1515",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Paz Castillo",
+    "en": "Paz Castillo",
+    "slug": "paz-castillo-ve1515"
+  },
+  "code": {
+    "id": "VE1515",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.317",
+    "lon": "-66.658"
+  },
+  "metadata": {},
+  "source": {}
+}

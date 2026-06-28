@@ -1,0 +1,47 @@
+{
+  "id": "VE2002",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Antonio Rómulo Costa",
+    "en": "Antonio Romulo Costa",
+    "slug": "antonio-romulo-costa-ve2002"
+  },
+  "code": {
+    "id": "VE2002",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.168",
+    "lon": "-72.165"
+  },
+  "metadata": {},
+  "source": {}
+}

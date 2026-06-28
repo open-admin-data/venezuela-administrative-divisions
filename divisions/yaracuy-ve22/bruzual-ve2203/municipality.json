@@ -1,0 +1,47 @@
+{
+  "id": "VE2203",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bruzual",
+    "en": "Bruzual",
+    "slug": "bruzual-ve2203"
+  },
+  "code": {
+    "id": "VE2203",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE22",
+    "level": 1,
+    "name": {
+      "local": "Yaracuy",
+      "en": "Yaracuy",
+      "slug": "yaracuy-ve22"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE22",
+      "level": 1,
+      "name": {
+        "local": "Yaracuy",
+        "en": "Yaracuy",
+        "slug": "yaracuy-ve22"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.196",
+    "lon": "-68.894"
+  },
+  "metadata": {},
+  "source": {}
+}

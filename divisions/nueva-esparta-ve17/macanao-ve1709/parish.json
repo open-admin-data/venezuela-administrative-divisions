@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE170901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Península de Macanao",
+      "en": "Capital Peninsula de Macanao",
+      "slug": "capital-peninsula-de-macanao-ve170901"
+    },
+    "code": {
+      "id": "VE170901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1709",
+      "level": 2,
+      "name": {
+        "local": "Macanao",
+        "en": "Macanao",
+        "slug": "macanao-ve1709"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1709",
+        "level": 2,
+        "name": {
+          "local": "Macanao",
+          "en": "Macanao",
+          "slug": "macanao-ve1709"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11",
+      "lon": "-64.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve170902"
+    },
+    "code": {
+      "id": "VE170902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1709",
+      "level": 2,
+      "name": {
+        "local": "Macanao",
+        "en": "Macanao",
+        "slug": "macanao-ve1709"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1709",
+        "level": 2,
+        "name": {
+          "local": "Macanao",
+          "en": "Macanao",
+          "slug": "macanao-ve1709"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.008",
+      "lon": "-64.33"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

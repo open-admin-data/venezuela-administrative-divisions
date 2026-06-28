@@ -1,0 +1,47 @@
+{
+  "id": "VE1405",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arzobispo Chacón",
+    "en": "Arzobispo Chacon",
+    "slug": "arzobispo-chacon-ve1405"
+  },
+  "code": {
+    "id": "VE1405",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.105",
+    "lon": "-71.411"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE112201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tocopero",
+      "en": "Tocopero",
+      "slug": "tocopero-ve112201"
+    },
+    "code": {
+      "id": "VE112201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1122",
+      "level": 2,
+      "name": {
+        "local": "Tocopero",
+        "en": "Tocopero",
+        "slug": "tocopero-ve1122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1122",
+        "level": 2,
+        "name": {
+          "local": "Tocopero",
+          "en": "Tocopero",
+          "slug": "tocopero-ve1122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.491",
+      "lon": "-69.228"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

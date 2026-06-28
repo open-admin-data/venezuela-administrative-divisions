@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE080403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Yagua",
+      "en": "No Urbana Yagua",
+      "slug": "no-urbana-yagua-ve080403"
+    },
+    "code": {
+      "id": "VE080403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0804",
+      "level": 2,
+      "name": {
+        "local": "Guacara",
+        "en": "Guacara",
+        "slug": "guacara-ve0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0804",
+        "level": 2,
+        "name": {
+          "local": "Guacara",
+          "en": "Guacara",
+          "slug": "guacara-ve0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.27",
+      "lon": "-67.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Ciudad Alianza",
+      "en": "Urbana Ciudad Alianza",
+      "slug": "urbana-ciudad-alianza-ve080401"
+    },
+    "code": {
+      "id": "VE080401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0804",
+      "level": 2,
+      "name": {
+        "local": "Guacara",
+        "en": "Guacara",
+        "slug": "guacara-ve0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0804",
+        "level": 2,
+        "name": {
+          "local": "Guacara",
+          "en": "Guacara",
+          "slug": "guacara-ve0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.19",
+      "lon": "-67.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Guacara",
+      "en": "Urbana Guacara",
+      "slug": "urbana-guacara-ve080402"
+    },
+    "code": {
+      "id": "VE080402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0804",
+      "level": 2,
+      "name": {
+        "local": "Guacara",
+        "en": "Guacara",
+        "slug": "guacara-ve0804"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0804",
+        "level": 2,
+        "name": {
+          "local": "Guacara",
+          "en": "Guacara",
+          "slug": "guacara-ve0804"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.265",
+      "lon": "-67.877"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

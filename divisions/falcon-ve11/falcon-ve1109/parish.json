@@ -1,0 +1,488 @@
+[
+  {
+    "id": "VE110907",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Adaure",
+      "en": "Adaure",
+      "slug": "adaure-ve110907"
+    },
+    "code": {
+      "id": "VE110907",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.899",
+      "lon": "-69.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Adicora",
+      "en": "Adicora",
+      "slug": "adicora-ve110902"
+    },
+    "code": {
+      "id": "VE110902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.996",
+      "lon": "-69.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Baraived",
+      "en": "Baraived",
+      "slug": "baraived-ve110903"
+    },
+    "code": {
+      "id": "VE110903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.726",
+      "lon": "-69.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Buena Vista",
+      "en": "Buena Vista",
+      "slug": "buena-vista-ve110904"
+    },
+    "code": {
+      "id": "VE110904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.876",
+      "lon": "-69.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110908",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Hato",
+      "en": "El Hato",
+      "slug": "el-hato-ve110908"
+    },
+    "code": {
+      "id": "VE110908",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.964",
+      "lon": "-69.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110909",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Vinculo",
+      "en": "El Vinculo",
+      "slug": "el-vinculo-ve110909"
+    },
+    "code": {
+      "id": "VE110909",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.11",
+      "lon": "-69.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110905",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jadacaquiva",
+      "en": "Jadacaquiva",
+      "slug": "jadacaquiva-ve110905"
+    },
+    "code": {
+      "id": "VE110905",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.997",
+      "lon": "-70.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110906",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Moruy",
+      "en": "Moruy",
+      "slug": "moruy-ve110906"
+    },
+    "code": {
+      "id": "VE110906",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.805",
+      "lon": "-70.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-ve110901"
+    },
+    "code": {
+      "id": "VE110901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1109",
+      "level": 2,
+      "name": {
+        "local": "Falcón",
+        "en": "Falcon",
+        "slug": "falcon-ve1109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1109",
+        "level": 2,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve1109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.961",
+      "lon": "-69.947"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

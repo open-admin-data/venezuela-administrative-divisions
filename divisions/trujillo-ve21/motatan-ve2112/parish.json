@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE211202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Baño",
+      "en": "El Bano",
+      "slug": "el-bano-ve211202"
+    },
+    "code": {
+      "id": "VE211202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2112",
+      "level": 2,
+      "name": {
+        "local": "Motatan",
+        "en": "Motatan",
+        "slug": "motatan-ve2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2112",
+        "level": 2,
+        "name": {
+          "local": "Motatan",
+          "en": "Motatan",
+          "slug": "motatan-ve2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.399",
+      "lon": "-70.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jalisco",
+      "en": "Jalisco",
+      "slug": "jalisco-ve211203"
+    },
+    "code": {
+      "id": "VE211203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2112",
+      "level": 2,
+      "name": {
+        "local": "Motatan",
+        "en": "Motatan",
+        "slug": "motatan-ve2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2112",
+        "level": 2,
+        "name": {
+          "local": "Motatan",
+          "en": "Motatan",
+          "slug": "motatan-ve2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.489",
+      "lon": "-70.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Motatan",
+      "en": "Motatan",
+      "slug": "motatan-ve211201"
+    },
+    "code": {
+      "id": "VE211201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2112",
+      "level": 2,
+      "name": {
+        "local": "Motatan",
+        "en": "Motatan",
+        "slug": "motatan-ve2112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2112",
+        "level": 2,
+        "name": {
+          "local": "Motatan",
+          "en": "Motatan",
+          "slug": "motatan-ve2112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.389",
+      "lon": "-70.605"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

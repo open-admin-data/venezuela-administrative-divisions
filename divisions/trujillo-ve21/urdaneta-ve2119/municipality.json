@@ -1,0 +1,47 @@
+{
+  "id": "VE2119",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Urdaneta",
+    "en": "Urdaneta",
+    "slug": "urdaneta-ve2119"
+  },
+  "code": {
+    "id": "VE2119",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE21",
+    "level": 1,
+    "name": {
+      "local": "Trujillo",
+      "en": "Trujillo",
+      "slug": "trujillo-ve21"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE21",
+      "level": 1,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve21"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.134",
+    "lon": "-70.552"
+  },
+  "metadata": {},
+  "source": {}
+}

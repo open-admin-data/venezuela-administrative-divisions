@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE111901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-ve111901"
+    },
+    "code": {
+      "id": "VE111901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1119",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-ve1119"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1119",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-ve1119"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.158",
+      "lon": "-68.716"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

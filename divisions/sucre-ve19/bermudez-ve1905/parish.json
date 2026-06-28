@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE190501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve190501"
+    },
+    "code": {
+      "id": "VE190501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1905",
+      "level": 2,
+      "name": {
+        "local": "Bermúdez",
+        "en": "Bermudez",
+        "slug": "bermudez-ve1905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1905",
+        "level": 2,
+        "name": {
+          "local": "Bermúdez",
+          "en": "Bermudez",
+          "slug": "bermudez-ve1905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.657",
+      "lon": "-63.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Macarapana",
+      "en": "Macarapana",
+      "slug": "macarapana-ve190502"
+    },
+    "code": {
+      "id": "VE190502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1905",
+      "level": 2,
+      "name": {
+        "local": "Bermúdez",
+        "en": "Bermudez",
+        "slug": "bermudez-ve1905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1905",
+        "level": 2,
+        "name": {
+          "local": "Bermúdez",
+          "en": "Bermudez",
+          "slug": "bermudez-ve1905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.65",
+      "lon": "-63.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Catalina",
+      "en": "Santa Catalina",
+      "slug": "santa-catalina-ve190503"
+    },
+    "code": {
+      "id": "VE190503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1905",
+      "level": 2,
+      "name": {
+        "local": "Bermúdez",
+        "en": "Bermudez",
+        "slug": "bermudez-ve1905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1905",
+        "level": 2,
+        "name": {
+          "local": "Bermúdez",
+          "en": "Bermudez",
+          "slug": "bermudez-ve1905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.603",
+      "lon": "-63.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-ve190504"
+    },
+    "code": {
+      "id": "VE190504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1905",
+      "level": 2,
+      "name": {
+        "local": "Bermúdez",
+        "en": "Bermudez",
+        "slug": "bermudez-ve1905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1905",
+        "level": 2,
+        "name": {
+          "local": "Bermúdez",
+          "en": "Bermudez",
+          "slug": "bermudez-ve1905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.645",
+      "lon": "-63.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Teresa",
+      "en": "Santa Teresa",
+      "slug": "santa-teresa-ve190505"
+    },
+    "code": {
+      "id": "VE190505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1905",
+      "level": 2,
+      "name": {
+        "local": "Bermúdez",
+        "en": "Bermudez",
+        "slug": "bermudez-ve1905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1905",
+        "level": 2,
+        "name": {
+          "local": "Bermúdez",
+          "en": "Bermudez",
+          "slug": "bermudez-ve1905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.677",
+      "lon": "-63.211"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

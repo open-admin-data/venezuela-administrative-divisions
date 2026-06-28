@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE032101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Diego Bautista Urbaneja",
+      "en": "Capital Diego Bautista Urbaneja",
+      "slug": "capital-diego-bautista-urbaneja-ve032101"
+    },
+    "code": {
+      "id": "VE032101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0321",
+      "level": 2,
+      "name": {
+        "local": "Diego Bautista Urbaneja",
+        "en": "Diego Bautista Urbaneja",
+        "slug": "diego-bautista-urbaneja-ve0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0321",
+        "level": 2,
+        "name": {
+          "local": "Diego Bautista Urbaneja",
+          "en": "Diego Bautista Urbaneja",
+          "slug": "diego-bautista-urbaneja-ve0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.189",
+      "lon": "-64.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE032102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Morro",
+      "en": "El Morro",
+      "slug": "el-morro-ve032102"
+    },
+    "code": {
+      "id": "VE032102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0321",
+      "level": 2,
+      "name": {
+        "local": "Diego Bautista Urbaneja",
+        "en": "Diego Bautista Urbaneja",
+        "slug": "diego-bautista-urbaneja-ve0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0321",
+        "level": 2,
+        "name": {
+          "local": "Diego Bautista Urbaneja",
+          "en": "Diego Bautista Urbaneja",
+          "slug": "diego-bautista-urbaneja-ve0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.291",
+      "lon": "-64.745"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

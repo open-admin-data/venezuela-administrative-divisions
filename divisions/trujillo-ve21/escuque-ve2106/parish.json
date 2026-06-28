@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE210601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Escuque",
+      "en": "Escuque",
+      "slug": "escuque-ve210601"
+    },
+    "code": {
+      "id": "VE210601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2106",
+      "level": 2,
+      "name": {
+        "local": "Escuque",
+        "en": "Escuque",
+        "slug": "escuque-ve2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2106",
+        "level": 2,
+        "name": {
+          "local": "Escuque",
+          "en": "Escuque",
+          "slug": "escuque-ve2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.254",
+      "lon": "-70.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Unión",
+      "en": "La Union",
+      "slug": "la-union-ve210602"
+    },
+    "code": {
+      "id": "VE210602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2106",
+      "level": 2,
+      "name": {
+        "local": "Escuque",
+        "en": "Escuque",
+        "slug": "escuque-ve2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2106",
+        "level": 2,
+        "name": {
+          "local": "Escuque",
+          "en": "Escuque",
+          "slug": "escuque-ve2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.305",
+      "lon": "-70.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabana Libre",
+      "en": "Sabana Libre",
+      "slug": "sabana-libre-ve210603"
+    },
+    "code": {
+      "id": "VE210603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2106",
+      "level": 2,
+      "name": {
+        "local": "Escuque",
+        "en": "Escuque",
+        "slug": "escuque-ve2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2106",
+        "level": 2,
+        "name": {
+          "local": "Escuque",
+          "en": "Escuque",
+          "slug": "escuque-ve2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.351",
+      "lon": "-70.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210604",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rita",
+      "en": "Santa Rita",
+      "slug": "santa-rita-ve210604"
+    },
+    "code": {
+      "id": "VE210604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2106",
+      "level": 2,
+      "name": {
+        "local": "Escuque",
+        "en": "Escuque",
+        "slug": "escuque-ve2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2106",
+        "level": 2,
+        "name": {
+          "local": "Escuque",
+          "en": "Escuque",
+          "slug": "escuque-ve2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.318",
+      "lon": "-70.654"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

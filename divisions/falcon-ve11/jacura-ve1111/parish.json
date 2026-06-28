@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE111102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Linda",
+      "en": "Agua Linda",
+      "slug": "agua-linda-ve111102"
+    },
+    "code": {
+      "id": "VE111102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1111",
+      "level": 2,
+      "name": {
+        "local": "Jacura",
+        "en": "Jacura",
+        "slug": "jacura-ve1111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1111",
+        "level": 2,
+        "name": {
+          "local": "Jacura",
+          "en": "Jacura",
+          "slug": "jacura-ve1111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.991",
+      "lon": "-69.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Araurima",
+      "en": "Araurima",
+      "slug": "araurima-ve111103"
+    },
+    "code": {
+      "id": "VE111103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1111",
+      "level": 2,
+      "name": {
+        "local": "Jacura",
+        "en": "Jacura",
+        "slug": "jacura-ve1111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1111",
+        "level": 2,
+        "name": {
+          "local": "Jacura",
+          "en": "Jacura",
+          "slug": "jacura-ve1111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.907",
+      "lon": "-68.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jacura",
+      "en": "Jacura",
+      "slug": "jacura-ve111101"
+    },
+    "code": {
+      "id": "VE111101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1111",
+      "level": 2,
+      "name": {
+        "local": "Jacura",
+        "en": "Jacura",
+        "slug": "jacura-ve1111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1111",
+        "level": 2,
+        "name": {
+          "local": "Jacura",
+          "en": "Jacura",
+          "slug": "jacura-ve1111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.085",
+      "lon": "-68.888"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

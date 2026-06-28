@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE100102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Almirante Luis Brión",
+      "en": "Almirante Luis Brion",
+      "slug": "almirante-luis-brion-ve100102"
+    },
+    "code": {
+      "id": "VE100102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1001",
+      "level": 2,
+      "name": {
+        "local": "Antonio Díaz",
+        "en": "Antonio Diaz",
+        "slug": "antonio-diaz-ve1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1001",
+        "level": 2,
+        "name": {
+          "local": "Antonio Díaz",
+          "en": "Antonio Diaz",
+          "slug": "antonio-diaz-ve1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.197",
+      "lon": "-61.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Curiapo",
+      "en": "Curiapo",
+      "slug": "curiapo-ve100101"
+    },
+    "code": {
+      "id": "VE100101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1001",
+      "level": 2,
+      "name": {
+        "local": "Antonio Díaz",
+        "en": "Antonio Diaz",
+        "slug": "antonio-diaz-ve1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1001",
+        "level": 2,
+        "name": {
+          "local": "Antonio Díaz",
+          "en": "Antonio Diaz",
+          "slug": "antonio-diaz-ve1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.296",
+      "lon": "-61.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco Aniceto Lugo",
+      "en": "Francisco Aniceto Lugo",
+      "slug": "francisco-aniceto-lugo-ve100103"
+    },
+    "code": {
+      "id": "VE100103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1001",
+      "level": 2,
+      "name": {
+        "local": "Antonio Díaz",
+        "en": "Antonio Diaz",
+        "slug": "antonio-diaz-ve1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1001",
+        "level": 2,
+        "name": {
+          "local": "Antonio Díaz",
+          "en": "Antonio Diaz",
+          "slug": "antonio-diaz-ve1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.274",
+      "lon": "-60.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Renaud",
+      "en": "Manuel Renaud",
+      "slug": "manuel-renaud-ve100104"
+    },
+    "code": {
+      "id": "VE100104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1001",
+      "level": 2,
+      "name": {
+        "local": "Antonio Díaz",
+        "en": "Antonio Diaz",
+        "slug": "antonio-diaz-ve1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1001",
+        "level": 2,
+        "name": {
+          "local": "Antonio Díaz",
+          "en": "Antonio Diaz",
+          "slug": "antonio-diaz-ve1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.15",
+      "lon": "-61.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Padre Barral",
+      "en": "Padre Barral",
+      "slug": "padre-barral-ve100105"
+    },
+    "code": {
+      "id": "VE100105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1001",
+      "level": 2,
+      "name": {
+        "local": "Antonio Díaz",
+        "en": "Antonio Diaz",
+        "slug": "antonio-diaz-ve1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1001",
+        "level": 2,
+        "name": {
+          "local": "Antonio Díaz",
+          "en": "Antonio Diaz",
+          "slug": "antonio-diaz-ve1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.864",
+      "lon": "-60.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santos de Abelgas",
+      "en": "Santos de Abelgas",
+      "slug": "santos-de-abelgas-ve100106"
+    },
+    "code": {
+      "id": "VE100106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1001",
+      "level": 2,
+      "name": {
+        "local": "Antonio Díaz",
+        "en": "Antonio Diaz",
+        "slug": "antonio-diaz-ve1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1001",
+        "level": 2,
+        "name": {
+          "local": "Antonio Díaz",
+          "en": "Antonio Diaz",
+          "slug": "antonio-diaz-ve1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.82",
+      "lon": "-61.305"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

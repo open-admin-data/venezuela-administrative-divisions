@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE210501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carache",
+      "en": "Carache",
+      "slug": "carache-ve210501"
+    },
+    "code": {
+      "id": "VE210501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2105",
+      "level": 2,
+      "name": {
+        "local": "Carache",
+        "en": "Carache",
+        "slug": "carache-ve2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2105",
+        "level": 2,
+        "name": {
+          "local": "Carache",
+          "en": "Carache",
+          "slug": "carache-ve2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.604",
+      "lon": "-70.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cuicas",
+      "en": "Cuicas",
+      "slug": "cuicas-ve210502"
+    },
+    "code": {
+      "id": "VE210502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2105",
+      "level": 2,
+      "name": {
+        "local": "Carache",
+        "en": "Carache",
+        "slug": "carache-ve2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2105",
+        "level": 2,
+        "name": {
+          "local": "Carache",
+          "en": "Carache",
+          "slug": "carache-ve2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.733",
+      "lon": "-70.291"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Concepción",
+      "en": "La Concepcion",
+      "slug": "la-concepcion-ve210503"
+    },
+    "code": {
+      "id": "VE210503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2105",
+      "level": 2,
+      "name": {
+        "local": "Carache",
+        "en": "Carache",
+        "slug": "carache-ve2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2105",
+        "level": 2,
+        "name": {
+          "local": "Carache",
+          "en": "Carache",
+          "slug": "carache-ve2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.504",
+      "lon": "-70.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Panamericana",
+      "en": "Panamericana",
+      "slug": "panamericana-ve210504"
+    },
+    "code": {
+      "id": "VE210504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2105",
+      "level": 2,
+      "name": {
+        "local": "Carache",
+        "en": "Carache",
+        "slug": "carache-ve2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2105",
+        "level": 2,
+        "name": {
+          "local": "Carache",
+          "en": "Carache",
+          "slug": "carache-ve2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.739",
+      "lon": "-70.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-ve210505"
+    },
+    "code": {
+      "id": "VE210505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2105",
+      "level": 2,
+      "name": {
+        "local": "Carache",
+        "en": "Carache",
+        "slug": "carache-ve2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2105",
+        "level": 2,
+        "name": {
+          "local": "Carache",
+          "en": "Carache",
+          "slug": "carache-ve2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.753",
+      "lon": "-70.166"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE110802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Clara",
+      "en": "Agua Clara",
+      "slug": "agua-clara-ve110802"
+    },
+    "code": {
+      "id": "VE110802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1108",
+      "level": 2,
+      "name": {
+        "local": "Democracia",
+        "en": "Democracia",
+        "slug": "democracia-ve1108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1108",
+        "level": 2,
+        "name": {
+          "local": "Democracia",
+          "en": "Democracia",
+          "slug": "democracia-ve1108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.136",
+      "lon": "-69.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Avaria",
+      "en": "Avaria",
+      "slug": "avaria-ve110803"
+    },
+    "code": {
+      "id": "VE110803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1108",
+      "level": 2,
+      "name": {
+        "local": "Democracia",
+        "en": "Democracia",
+        "slug": "democracia-ve1108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1108",
+        "level": 2,
+        "name": {
+          "local": "Democracia",
+          "en": "Democracia",
+          "slug": "democracia-ve1108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.721",
+      "lon": "-70.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedregal",
+      "en": "Pedregal",
+      "slug": "pedregal-ve110801"
+    },
+    "code": {
+      "id": "VE110801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1108",
+      "level": 2,
+      "name": {
+        "local": "Democracia",
+        "en": "Democracia",
+        "slug": "democracia-ve1108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1108",
+        "level": 2,
+        "name": {
+          "local": "Democracia",
+          "en": "Democracia",
+          "slug": "democracia-ve1108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.977",
+      "lon": "-70.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Piedra Grande",
+      "en": "Piedra Grande",
+      "slug": "piedra-grande-ve110804"
+    },
+    "code": {
+      "id": "VE110804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1108",
+      "level": 2,
+      "name": {
+        "local": "Democracia",
+        "en": "Democracia",
+        "slug": "democracia-ve1108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1108",
+        "level": 2,
+        "name": {
+          "local": "Democracia",
+          "en": "Democracia",
+          "slug": "democracia-ve1108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.818",
+      "lon": "-69.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110805",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Purureche",
+      "en": "Purureche",
+      "slug": "purureche-ve110805"
+    },
+    "code": {
+      "id": "VE110805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1108",
+      "level": 2,
+      "name": {
+        "local": "Democracia",
+        "en": "Democracia",
+        "slug": "democracia-ve1108"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1108",
+        "level": 2,
+        "name": {
+          "local": "Democracia",
+          "en": "Democracia",
+          "slug": "democracia-ve1108"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.753",
+      "lon": "-70.152"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE151002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altagracia de la Montaña",
+      "en": "Altagracia de la Montana",
+      "slug": "altagracia-de-la-montana-ve151002"
+    },
+    "code": {
+      "id": "VE151002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.13",
+      "lon": "-67.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cecilio Acosta",
+      "en": "Cecilio Acosta",
+      "slug": "cecilio-acosta-ve151003"
+    },
+    "code": {
+      "id": "VE151003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.339",
+      "lon": "-66.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Jarillo",
+      "en": "El Jarillo",
+      "slug": "el-jarillo-ve151004"
+    },
+    "code": {
+      "id": "VE151004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.374",
+      "lon": "-67.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Teques",
+      "en": "Los Teques",
+      "slug": "los-teques-ve151001"
+    },
+    "code": {
+      "id": "VE151001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.315",
+      "lon": "-67.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Paracotos",
+      "en": "Paracotos",
+      "slug": "paracotos-ve151005"
+    },
+    "code": {
+      "id": "VE151005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.27",
+      "lon": "-66.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151006",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-ve151006"
+    },
+    "code": {
+      "id": "VE151006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.343",
+      "lon": "-67.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151007",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tacata",
+      "en": "Tacata",
+      "slug": "tacata-ve151007"
+    },
+    "code": {
+      "id": "VE151007",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1510",
+      "level": 2,
+      "name": {
+        "local": "Bolivariano Guaicaipuro",
+        "en": "Bolivariano Guaicaipuro",
+        "slug": "bolivariano-guaicaipuro-ve1510"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1510",
+        "level": 2,
+        "name": {
+          "local": "Bolivariano Guaicaipuro",
+          "en": "Bolivariano Guaicaipuro",
+          "slug": "bolivariano-guaicaipuro-ve1510"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.185",
+      "lon": "-66.992"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

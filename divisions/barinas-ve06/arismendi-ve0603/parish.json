@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE060301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arismendi",
+      "en": "Arismendi",
+      "slug": "arismendi-ve060301"
+    },
+    "code": {
+      "id": "VE060301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0603",
+      "level": 2,
+      "name": {
+        "local": "Arismendi",
+        "en": "Arismendi",
+        "slug": "arismendi-ve0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0603",
+        "level": 2,
+        "name": {
+          "local": "Arismendi",
+          "en": "Arismendi",
+          "slug": "arismendi-ve0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.36",
+      "lon": "-68.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guadarrama",
+      "en": "Guadarrama",
+      "slug": "guadarrama-ve060302"
+    },
+    "code": {
+      "id": "VE060302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0603",
+      "level": 2,
+      "name": {
+        "local": "Arismendi",
+        "en": "Arismendi",
+        "slug": "arismendi-ve0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0603",
+        "level": 2,
+        "name": {
+          "local": "Arismendi",
+          "en": "Arismendi",
+          "slug": "arismendi-ve0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.431",
+      "lon": "-68.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Unión",
+      "en": "La Union",
+      "slug": "la-union-ve060303"
+    },
+    "code": {
+      "id": "VE060303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0603",
+      "level": 2,
+      "name": {
+        "local": "Arismendi",
+        "en": "Arismendi",
+        "slug": "arismendi-ve0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0603",
+        "level": 2,
+        "name": {
+          "local": "Arismendi",
+          "en": "Arismendi",
+          "slug": "arismendi-ve0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.109",
+      "lon": "-67.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-ve060304"
+    },
+    "code": {
+      "id": "VE060304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0603",
+      "level": 2,
+      "name": {
+        "local": "Arismendi",
+        "en": "Arismendi",
+        "slug": "arismendi-ve0603"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0603",
+        "level": 2,
+        "name": {
+          "local": "Arismendi",
+          "en": "Arismendi",
+          "slug": "arismendi-ve0603"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.052",
+      "lon": "-68.386"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE0205",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Autónomo Maroa",
+    "en": "Autonomo Maroa",
+    "slug": "autonomo-maroa-ve0205"
+  },
+  "code": {
+    "id": "VE0205",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.614",
+    "lon": "-66.976"
+  },
+  "metadata": {},
+  "source": {}
+}

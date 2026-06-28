@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE031803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bergantín",
+      "en": "Bergantin",
+      "slug": "bergantin-ve031803"
+    },
+    "code": {
+      "id": "VE031803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0318",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simon Bolivar",
+        "slug": "simon-bolivar-ve0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0318",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simon Bolivar",
+          "slug": "simon-bolivar-ve0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.019",
+      "lon": "-64.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caigua",
+      "en": "Caigua",
+      "slug": "caigua-ve031804"
+    },
+    "code": {
+      "id": "VE031804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0318",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simon Bolivar",
+        "slug": "simon-bolivar-ve0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0318",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simon Bolivar",
+          "slug": "simon-bolivar-ve0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.884",
+      "lon": "-64.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-ve031801"
+    },
+    "code": {
+      "id": "VE031801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0318",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simon Bolivar",
+        "slug": "simon-bolivar-ve0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0318",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simon Bolivar",
+          "slug": "simon-bolivar-ve0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.133",
+      "lon": "-64.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031805",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Pilar",
+      "en": "El Pilar",
+      "slug": "el-pilar-ve031805"
+    },
+    "code": {
+      "id": "VE031805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0318",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simon Bolivar",
+        "slug": "simon-bolivar-ve0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0318",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simon Bolivar",
+          "slug": "simon-bolivar-ve0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.944",
+      "lon": "-64.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031806",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Naricual",
+      "en": "Naricual",
+      "slug": "naricual-ve031806"
+    },
+    "code": {
+      "id": "VE031806",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0318",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simon Bolivar",
+        "slug": "simon-bolivar-ve0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0318",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simon Bolivar",
+          "slug": "simon-bolivar-ve0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.024",
+      "lon": "-64.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Cristóbal",
+      "en": "San Cristobal",
+      "slug": "san-cristobal-ve031802"
+    },
+    "code": {
+      "id": "VE031802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0318",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simon Bolivar",
+        "slug": "simon-bolivar-ve0318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0318",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simon Bolivar",
+          "slug": "simon-bolivar-ve0318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.029",
+      "lon": "-64.701"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

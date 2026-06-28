@@ -1,0 +1,47 @@
+{
+  "id": "VE0905",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pao de San Juan Bautista",
+    "en": "Pao de San Juan Bautista",
+    "slug": "pao-de-san-juan-bautista-ve0905"
+  },
+  "code": {
+    "id": "VE0905",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.258",
+    "lon": "-68.118"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE130902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Moroturo",
+      "en": "Moroturo",
+      "slug": "moroturo-ve130902"
+    },
+    "code": {
+      "id": "VE130902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1309",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1309",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.579",
+      "lon": "-69.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-ve130903"
+    },
+    "code": {
+      "id": "VE130903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1309",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1309",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.593",
+      "lon": "-69.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Siquisique",
+      "en": "Siquisique",
+      "slug": "siquisique-ve130901"
+    },
+    "code": {
+      "id": "VE130901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1309",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1309",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.562",
+      "lon": "-69.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Xaguas",
+      "en": "Xaguas",
+      "slug": "xaguas-ve130904"
+    },
+    "code": {
+      "id": "VE130904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1309",
+      "level": 2,
+      "name": {
+        "local": "Urdaneta",
+        "en": "Urdaneta",
+        "slug": "urdaneta-ve1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1309",
+        "level": 2,
+        "name": {
+          "local": "Urdaneta",
+          "en": "Urdaneta",
+          "slug": "urdaneta-ve1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.587",
+      "lon": "-70.068"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

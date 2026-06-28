@@ -1,0 +1,47 @@
+{
+  "id": "VE0603",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arismendi",
+    "en": "Arismendi",
+    "slug": "arismendi-ve0603"
+  },
+  "code": {
+    "id": "VE0603",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE06",
+    "level": 1,
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE06",
+      "level": 1,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve06"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.241",
+    "lon": "-68.294"
+  },
+  "metadata": {},
+  "source": {}
+}

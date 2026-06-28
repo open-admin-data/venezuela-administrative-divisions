@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE210302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cheregue",
+      "en": "Cheregue",
+      "slug": "cheregue-ve210302"
+    },
+    "code": {
+      "id": "VE210302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2103",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2103",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.328",
+      "lon": "-70.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Granados",
+      "en": "Granados",
+      "slug": "granados-ve210303"
+    },
+    "code": {
+      "id": "VE210303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2103",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2103",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.393",
+      "lon": "-70.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabana Grande",
+      "en": "Sabana Grande",
+      "slug": "sabana-grande-ve210301"
+    },
+    "code": {
+      "id": "VE210301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2103",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve2103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2103",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve2103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.422",
+      "lon": "-70.827"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

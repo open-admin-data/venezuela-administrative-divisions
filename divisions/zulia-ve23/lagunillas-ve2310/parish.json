@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE231001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alonso de Ojeda",
+      "en": "Alonso de Ojeda",
+      "slug": "alonso-de-ojeda-ve231001"
+    },
+    "code": {
+      "id": "VE231001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2310",
+      "level": 2,
+      "name": {
+        "local": "Lagunillas",
+        "en": "Lagunillas",
+        "slug": "lagunillas-ve2310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2310",
+        "level": 2,
+        "name": {
+          "local": "Lagunillas",
+          "en": "Lagunillas",
+          "slug": "lagunillas-ve2310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.201",
+      "lon": "-71.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Campo Lara",
+      "en": "Campo Lara",
+      "slug": "campo-lara-ve231003"
+    },
+    "code": {
+      "id": "VE231003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2310",
+      "level": 2,
+      "name": {
+        "local": "Lagunillas",
+        "en": "Lagunillas",
+        "slug": "lagunillas-ve2310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2310",
+        "level": 2,
+        "name": {
+          "local": "Lagunillas",
+          "en": "Lagunillas",
+          "slug": "lagunillas-ve2310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.158",
+      "lon": "-71.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231006",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Danto",
+      "en": "El Danto",
+      "slug": "el-danto-ve231006"
+    },
+    "code": {
+      "id": "VE231006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2310",
+      "level": 2,
+      "name": {
+        "local": "Lagunillas",
+        "en": "Lagunillas",
+        "slug": "lagunillas-ve2310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2310",
+        "level": 2,
+        "name": {
+          "local": "Lagunillas",
+          "en": "Lagunillas",
+          "slug": "lagunillas-ve2310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.208",
+      "lon": "-71.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Eleazar López Contreras",
+      "en": "Eleazar Lopez Contreras",
+      "slug": "eleazar-lopez-contreras-ve231004"
+    },
+    "code": {
+      "id": "VE231004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2310",
+      "level": 2,
+      "name": {
+        "local": "Lagunillas",
+        "en": "Lagunillas",
+        "slug": "lagunillas-ve2310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2310",
+        "level": 2,
+        "name": {
+          "local": "Lagunillas",
+          "en": "Lagunillas",
+          "slug": "lagunillas-ve2310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.327",
+      "lon": "-71.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve231002"
+    },
+    "code": {
+      "id": "VE231002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2310",
+      "level": 2,
+      "name": {
+        "local": "Lagunillas",
+        "en": "Lagunillas",
+        "slug": "lagunillas-ve2310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2310",
+        "level": 2,
+        "name": {
+          "local": "Lagunillas",
+          "en": "Lagunillas",
+          "slug": "lagunillas-ve2310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.233",
+      "lon": "-71.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Venezuela",
+      "en": "Venezuela",
+      "slug": "venezuela-ve231005"
+    },
+    "code": {
+      "id": "VE231005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2310",
+      "level": 2,
+      "name": {
+        "local": "Lagunillas",
+        "en": "Lagunillas",
+        "slug": "lagunillas-ve2310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2310",
+        "level": 2,
+        "name": {
+          "local": "Lagunillas",
+          "en": "Lagunillas",
+          "slug": "lagunillas-ve2310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.1",
+      "lon": "-71.201"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

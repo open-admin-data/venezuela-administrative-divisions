@@ -1,0 +1,47 @@
+{
+  "id": "VE1710",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tubores",
+    "en": "Tubores",
+    "slug": "tubores-ve1710"
+  },
+  "code": {
+    "id": "VE1710",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE17",
+    "level": 1,
+    "name": {
+      "local": "Nueva Esparta",
+      "en": "Nueva Esparta",
+      "slug": "nueva-esparta-ve17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.938",
+    "lon": "-64.07"
+  },
+  "metadata": {},
+  "source": {}
+}

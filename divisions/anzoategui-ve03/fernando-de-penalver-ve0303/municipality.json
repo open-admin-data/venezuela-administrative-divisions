@@ -1,0 +1,47 @@
+{
+  "id": "VE0303",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Fernando de Peñalver",
+    "en": "Fernando de Penalver",
+    "slug": "fernando-de-penalver-ve0303"
+  },
+  "code": {
+    "id": "VE0303",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.962",
+    "lon": "-64.984"
+  },
+  "metadata": {},
+  "source": {}
+}

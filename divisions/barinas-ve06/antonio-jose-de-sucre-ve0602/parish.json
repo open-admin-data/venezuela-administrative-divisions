@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE060202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Andrés Bello",
+      "en": "Andres Bello",
+      "slug": "andres-bello-ve060202"
+    },
+    "code": {
+      "id": "VE060202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0602",
+      "level": 2,
+      "name": {
+        "local": "Antonio José de Sucre",
+        "en": "Antonio Jose de Sucre",
+        "slug": "antonio-jose-de-sucre-ve0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0602",
+        "level": 2,
+        "name": {
+          "local": "Antonio José de Sucre",
+          "en": "Antonio Jose de Sucre",
+          "slug": "antonio-jose-de-sucre-ve0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.367",
+      "lon": "-70.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Nicolás Pulido",
+      "en": "Nicolas Pulido",
+      "slug": "nicolas-pulido-ve060203"
+    },
+    "code": {
+      "id": "VE060203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0602",
+      "level": 2,
+      "name": {
+        "local": "Antonio José de Sucre",
+        "en": "Antonio Jose de Sucre",
+        "slug": "antonio-jose-de-sucre-ve0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0602",
+        "level": 2,
+        "name": {
+          "local": "Antonio José de Sucre",
+          "en": "Antonio Jose de Sucre",
+          "slug": "antonio-jose-de-sucre-ve0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.036",
+      "lon": "-70.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ticoporo",
+      "en": "Ticoporo",
+      "slug": "ticoporo-ve060201"
+    },
+    "code": {
+      "id": "VE060201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0602",
+      "level": 2,
+      "name": {
+        "local": "Antonio José de Sucre",
+        "en": "Antonio Jose de Sucre",
+        "slug": "antonio-jose-de-sucre-ve0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0602",
+        "level": 2,
+        "name": {
+          "local": "Antonio José de Sucre",
+          "en": "Antonio Jose de Sucre",
+          "slug": "antonio-jose-de-sucre-ve0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.087",
+      "lon": "-70.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

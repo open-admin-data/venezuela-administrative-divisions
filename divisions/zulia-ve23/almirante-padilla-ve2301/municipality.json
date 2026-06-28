@@ -1,0 +1,47 @@
+{
+  "id": "VE2301",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Almirante Padilla",
+    "en": "Almirante Padilla",
+    "slug": "almirante-padilla-ve2301"
+  },
+  "code": {
+    "id": "VE2301",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.055",
+    "lon": "-71.76"
+  },
+  "metadata": {},
+  "source": {}
+}

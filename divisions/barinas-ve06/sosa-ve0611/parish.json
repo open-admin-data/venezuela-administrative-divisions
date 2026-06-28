@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE061101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ciudad de Nutrias",
+      "en": "Ciudad de Nutrias",
+      "slug": "ciudad-de-nutrias-ve061101"
+    },
+    "code": {
+      "id": "VE061101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0611",
+      "level": 2,
+      "name": {
+        "local": "Sosa",
+        "en": "Sosa",
+        "slug": "sosa-ve0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0611",
+        "level": 2,
+        "name": {
+          "local": "Sosa",
+          "en": "Sosa",
+          "slug": "sosa-ve0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.186",
+      "lon": "-69.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Regalo",
+      "en": "El Regalo",
+      "slug": "el-regalo-ve061102"
+    },
+    "code": {
+      "id": "VE061102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0611",
+      "level": 2,
+      "name": {
+        "local": "Sosa",
+        "en": "Sosa",
+        "slug": "sosa-ve0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0611",
+        "level": 2,
+        "name": {
+          "local": "Sosa",
+          "en": "Sosa",
+          "slug": "sosa-ve0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.339",
+      "lon": "-69.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Puerto de Nutrias",
+      "en": "Puerto de Nutrias",
+      "slug": "puerto-de-nutrias-ve061103"
+    },
+    "code": {
+      "id": "VE061103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0611",
+      "level": 2,
+      "name": {
+        "local": "Sosa",
+        "en": "Sosa",
+        "slug": "sosa-ve0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0611",
+        "level": 2,
+        "name": {
+          "local": "Sosa",
+          "en": "Sosa",
+          "slug": "sosa-ve0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.042",
+      "lon": "-69.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Catalina",
+      "en": "Santa Catalina",
+      "slug": "santa-catalina-ve061104"
+    },
+    "code": {
+      "id": "VE061104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0611",
+      "level": 2,
+      "name": {
+        "local": "Sosa",
+        "en": "Sosa",
+        "slug": "sosa-ve0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0611",
+        "level": 2,
+        "name": {
+          "local": "Sosa",
+          "en": "Sosa",
+          "slug": "sosa-ve0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.055",
+      "lon": "-68.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Simón Bolívar",
+      "en": "Simon Bolivar",
+      "slug": "simon-bolivar-ve061105"
+    },
+    "code": {
+      "id": "VE061105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0611",
+      "level": 2,
+      "name": {
+        "local": "Sosa",
+        "en": "Sosa",
+        "slug": "sosa-ve0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0611",
+        "level": 2,
+        "name": {
+          "local": "Sosa",
+          "en": "Sosa",
+          "slug": "sosa-ve0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.429",
+      "lon": "-69.378"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

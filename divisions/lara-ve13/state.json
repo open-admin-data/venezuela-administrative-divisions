@@ -1,0 +1,34 @@
+{
+  "id": "VE13",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Lara",
+    "en": "Lara",
+    "slug": "lara-ve13"
+  },
+  "code": {
+    "id": "VE13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 9,
+    "parish": 57
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.073",
+    "lon": "-70.025"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/lara-ve13/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

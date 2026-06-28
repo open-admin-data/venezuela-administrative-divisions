@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE201603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Doradas",
+      "en": "Doradas",
+      "slug": "doradas-ve201603"
+    },
+    "code": {
+      "id": "VE201603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2016",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve2016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2016",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve2016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.571",
+      "lon": "-71.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Emeterio Ochoa",
+      "en": "Emeterio Ochoa",
+      "slug": "emeterio-ochoa-ve201602"
+    },
+    "code": {
+      "id": "VE201602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2016",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve2016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2016",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve2016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.542",
+      "lon": "-71.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve201601"
+    },
+    "code": {
+      "id": "VE201601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2016",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve2016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2016",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve2016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.684",
+      "lon": "-71.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE201604",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Joaquín de Navay",
+      "en": "San Joaquin de Navay",
+      "slug": "san-joaquin-de-navay-ve201604"
+    },
+    "code": {
+      "id": "VE201604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2016",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve2016"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2016",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve2016"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.712",
+      "lon": "-71.718"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

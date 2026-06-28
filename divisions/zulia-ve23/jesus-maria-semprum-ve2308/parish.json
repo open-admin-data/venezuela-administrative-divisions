@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE230802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bari",
+      "en": "Bari",
+      "slug": "bari-ve230802"
+    },
+    "code": {
+      "id": "VE230802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2308",
+      "level": 2,
+      "name": {
+        "local": "Jesús María Semprum",
+        "en": "Jesus Maria Semprum",
+        "slug": "jesus-maria-semprum-ve2308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2308",
+        "level": 2,
+        "name": {
+          "local": "Jesús María Semprum",
+          "en": "Jesus Maria Semprum",
+          "slug": "jesus-maria-semprum-ve2308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.298",
+      "lon": "-72.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jesús María Semprum",
+      "en": "Jesus Maria Semprum",
+      "slug": "jesus-maria-semprum-ve230801"
+    },
+    "code": {
+      "id": "VE230801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2308",
+      "level": 2,
+      "name": {
+        "local": "Jesús María Semprum",
+        "en": "Jesus Maria Semprum",
+        "slug": "jesus-maria-semprum-ve2308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2308",
+        "level": 2,
+        "name": {
+          "local": "Jesús María Semprum",
+          "en": "Jesus Maria Semprum",
+          "slug": "jesus-maria-semprum-ve2308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.799",
+      "lon": "-72.566"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

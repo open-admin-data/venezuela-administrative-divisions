@@ -1,0 +1,812 @@
+[
+  {
+    "id": "VE141201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antonio Spinetti Dini",
+      "en": "Antonio Spinetti Dini",
+      "slug": "antonio-spinetti-dini-ve141201"
+    },
+    "code": {
+      "id": "VE141201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.608",
+      "lon": "-71.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arias",
+      "en": "Arias",
+      "slug": "arias-ve141202"
+    },
+    "code": {
+      "id": "VE141202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.573",
+      "lon": "-71.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caracciolo Parra Perez",
+      "en": "Caracciolo Parra Perez",
+      "slug": "caracciolo-parra-perez-ve141203"
+    },
+    "code": {
+      "id": "VE141203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.59",
+      "lon": "-71.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Domingo Peña",
+      "en": "Domingo Pena",
+      "slug": "domingo-pena-ve141204"
+    },
+    "code": {
+      "id": "VE141204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.577",
+      "lon": "-71.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Llano",
+      "en": "El Llano",
+      "slug": "el-llano-ve141205"
+    },
+    "code": {
+      "id": "VE141205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.587",
+      "lon": "-71.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141214",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Morro",
+      "en": "El Morro",
+      "slug": "el-morro-ve141214"
+    },
+    "code": {
+      "id": "VE141214",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.414",
+      "lon": "-71.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141206",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Gonzalo Picón Febres",
+      "en": "Gonzalo Picon Febres",
+      "slug": "gonzalo-picon-febres-ve141206"
+    },
+    "code": {
+      "id": "VE141206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.724",
+      "lon": "-71.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141207",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Jacinto Plaza",
+      "en": "Jacinto Plaza",
+      "slug": "jacinto-plaza-ve141207"
+    },
+    "code": {
+      "id": "VE141207",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.539",
+      "lon": "-71.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141208",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Rodríguez Suarez",
+      "en": "Juan Rodriguez Suarez",
+      "slug": "juan-rodriguez-suarez-ve141208"
+    },
+    "code": {
+      "id": "VE141208",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.563",
+      "lon": "-71.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141209",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Lasso de la Vega",
+      "en": "Lasso de la Vega",
+      "slug": "lasso-de-la-vega-ve141209"
+    },
+    "code": {
+      "id": "VE141209",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.622",
+      "lon": "-71.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141215",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Nevados",
+      "en": "Los Nevados",
+      "slug": "los-nevados-ve141215"
+    },
+    "code": {
+      "id": "VE141215",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.493",
+      "lon": "-71.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141210",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mariano Picón Salas",
+      "en": "Mariano Picon Salas",
+      "slug": "mariano-picon-salas-ve141210"
+    },
+    "code": {
+      "id": "VE141210",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.603",
+      "lon": "-71.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141211",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Milla",
+      "en": "Milla",
+      "slug": "milla-ve141211"
+    },
+    "code": {
+      "id": "VE141211",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.663",
+      "lon": "-71.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141212",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Osuna Rodríguez",
+      "en": "Osuna Rodriguez",
+      "slug": "osuna-rodriguez-ve141212"
+    },
+    "code": {
+      "id": "VE141212",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.59",
+      "lon": "-71.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141213",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sagrario",
+      "en": "Sagrario",
+      "slug": "sagrario-ve141213"
+    },
+    "code": {
+      "id": "VE141213",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1412",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1412",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.595",
+      "lon": "-71.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

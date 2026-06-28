@@ -1,0 +1,285 @@
+# Barinas — Venezuela Administrative Divisions
+
+> 12 municipalitys, 54 parishs
+> Code: VE06
+> Coordinates: 8.174, -69.975
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Alberto Arvelo Torrealba
+
+Code: VE0601, Coordinates: 8.834, -70.044
+Parishs: 2
+
+#### Rodríguez Domínguez (Rodriguez Dominguez)
+
+Code: VE060102, Coordinates: 8.891, -70.1
+
+#### Sabaneta
+
+Code: VE060101, Coordinates: 8.719, -69.893
+
+### Andrés Eloy Blanco (Andres Eloy Blanco)
+
+Code: VE0612, Coordinates: 7.471, -71.423
+Parishs: 3
+
+#### El Cantón (El Canton)
+
+Code: VE061201, Coordinates: 7.527, -70.862
+
+#### Puerto Vivas
+
+Code: VE061203, Coordinates: 7.482, -71.636
+
+#### Santa Cruz de Guacas
+
+Code: VE061202, Coordinates: 7.398, -70.967
+
+### Antonio José de Sucre (Antonio Jose de Sucre)
+
+Code: VE0602, Coordinates: 8.177, -70.775
+Parishs: 3
+
+#### Andrés Bello (Andres Bello)
+
+Code: VE060202, Coordinates: 8.367, -70.728
+
+#### Nicolás Pulido (Nicolas Pulido)
+
+Code: VE060203, Coordinates: 8.036, -70.82
+
+#### Ticoporo
+
+Code: VE060201, Coordinates: 8.087, -70.614
+
+### Arismendi
+
+Code: VE0603, Coordinates: 8.241, -68.294
+Parishs: 4
+
+#### Arismendi
+
+Code: VE060301, Coordinates: 8.36, -68.407
+
+#### Guadarrama
+
+Code: VE060302, Coordinates: 8.431, -68.089
+
+#### La Unión (La Union)
+
+Code: VE060303, Coordinates: 8.109, -67.83
+
+#### San Antonio
+
+Code: VE060304, Coordinates: 8.052, -68.386
+
+### Barinas
+
+Code: VE0604, Coordinates: 8.335, -70.09
+Parishs: 14
+
+#### Alfredo Arvelo Larriva
+
+Code: VE060402, Coordinates: 8.699, -70.33
+
+#### Alto Barinas
+
+Code: VE060411, Coordinates: 8.522, -70.238
+
+#### Barinas
+
+Code: VE060401, Coordinates: 8.634, -70.211
+
+#### Corazón de Jesús (Corazon de Jesus)
+
+Code: VE060409, Coordinates: 8.589, -70.161
+
+#### Dominga Ortiz de Páez (Dominga Ortiz de Paez)
+
+Code: VE060414, Coordinates: 8.567, -70.43
+
+#### Don Rómulo Betancourt (Don Romulo Betancourt)
+
+Code: VE060408, Coordinates: 8.656, -70.249
+
+#### El Carmen
+
+Code: VE060407, Coordinates: 8.627, -70.228
+
+#### Juan Antonio Rodríguez Domínguez (Juan Antonio Rodriguez Dominguez)
+
+Code: VE060413, Coordinates: 8.505, -70.373
+
+#### Manuel Palacio Fajardo
+
+Code: VE060412, Coordinates: 8.565, -70.304
+
+#### Ramón Ignacio Méndez (Ramon Ignacio Mendez)
+
+Code: VE060410, Coordinates: 8.578, -70.187
+
+#### San Silvestre
+
+Code: VE060403, Coordinates: 8.195, -70.102
+
+#### Santa Inés (Santa Ines)
+
+Code: VE060404, Coordinates: 8.246, -69.945
+
+#### Santa Lucia
+
+Code: VE060405, Coordinates: 8.081, -69.685
+
+#### Torunos
+
+Code: VE060406, Coordinates: 8.4, -70.084
+
+### Bolívar (Bolivar)
+
+Code: VE0605, Coordinates: 8.804, -70.522
+Parishs: 3
+
+#### Altamira
+
+Code: VE060502, Coordinates: 8.83, -70.562
+
+#### Barinitas
+
+Code: VE060501, Coordinates: 8.72, -70.561
+
+#### Calderas
+
+Code: VE060503, Coordinates: 8.904, -70.446
+
+### Cruz Paredes
+
+Code: VE0606, Coordinates: 8.879, -70.264
+Parishs: 3
+
+#### Barrancas
+
+Code: VE060601, Coordinates: 8.819, -70.155
+
+#### El Socorro
+
+Code: VE060602, Coordinates: 8.814, -70.293
+
+#### Masparrito
+
+Code: VE060603, Coordinates: 8.99, -70.323
+
+### Ezequiel Zamora
+
+Code: VE0607, Coordinates: 7.811, -71.068
+Parishs: 4
+
+#### José Ignacio del Pumar Pedraza (Jose Ignacio del Pumar Pedraza)
+
+Code: VE060702, Coordinates: 7.909, -70.995
+
+#### Pedro Briceño Méndez (Pedro Briceno Mendez)
+
+Code: VE060703, Coordinates: 7.986, -70.958
+
+#### Ramón Ignacio Méndez (Ramon Ignacio Mendez)
+
+Code: VE060704, Coordinates: 7.685, -71.397
+
+#### Santa Barbará (Santa Barbara)
+
+Code: VE060701, Coordinates: 7.724, -71.032
+
+### Obispos
+
+Code: VE0608, Coordinates: 8.406, -69.884
+Parishs: 4
+
+#### El Real
+
+Code: VE060803, Coordinates: 8.437, -69.979
+
+#### Guasimitos
+
+Code: VE060804, Coordinates: 8.706, -70.22
+
+#### La Luz
+
+Code: VE060802, Coordinates: 8.264, -69.732
+
+#### Obispos
+
+Code: VE060801, Coordinates: 8.569, -69.999
+
+### Pedraza
+
+Code: VE0609, Coordinates: 8.075, -70.261
+Parishs: 4
+
+#### Ciudad Bolivia
+
+Code: VE060901, Coordinates: 8.197, -70.392
+
+#### Ignacio Briceño (Ignacio Briceno)
+
+Code: VE060902, Coordinates: 7.607, -70.515
+
+#### José Félix Ribas (Jose Felix Ribas)
+
+Code: VE060903, Coordinates: 8.474, -70.52
+
+#### Páez (Paez)
+
+Code: VE060904, Coordinates: 7.938, -69.852
+
+### Rojas
+
+Code: VE0610, Coordinates: 8.437, -69.647
+Parishs: 5
+
+#### Dolores
+
+Code: VE061002, Coordinates: 8.312, -69.548
+
+#### Libertad
+
+Code: VE061001, Coordinates: 8.379, -69.603
+
+#### Palacios Fajardo
+
+Code: VE061003, Coordinates: 8.628, -69.764
+
+#### Santa Rosa
+
+Code: VE061004, Coordinates: 8.469, -69.649
+
+#### Simón Rodríguez (Simon Rodriguez)
+
+Code: VE061005, Coordinates: 8.629, -69.582
+
+### Sosa
+
+Code: VE0611, Coordinates: 8.297, -69.291
+Parishs: 5
+
+#### Ciudad de Nutrias
+
+Code: VE061101, Coordinates: 8.186, -69.228
+
+#### El Regalo
+
+Code: VE061102, Coordinates: 8.339, -69.186
+
+#### Puerto de Nutrias
+
+Code: VE061103, Coordinates: 8.042, -69.062
+
+#### Santa Catalina
+
+Code: VE061104, Coordinates: 8.055, -68.848
+
+#### Simón Bolívar (Simon Bolivar)
+
+Code: VE061105, Coordinates: 8.429, -69.378
+

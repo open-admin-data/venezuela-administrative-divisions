@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE221401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Veroes",
+      "en": "Capital Veroes",
+      "slug": "capital-veroes-ve221401"
+    },
+    "code": {
+      "id": "VE221401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2214",
+      "level": 2,
+      "name": {
+        "local": "Veroes",
+        "en": "Veroes",
+        "slug": "veroes-ve2214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2214",
+        "level": 2,
+        "name": {
+          "local": "Veroes",
+          "en": "Veroes",
+          "slug": "veroes-ve2214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.5",
+      "lon": "-68.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE221402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Guayabo",
+      "en": "El Guayabo",
+      "slug": "el-guayabo-ve221402"
+    },
+    "code": {
+      "id": "VE221402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2214",
+      "level": 2,
+      "name": {
+        "local": "Veroes",
+        "en": "Veroes",
+        "slug": "veroes-ve2214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2214",
+        "level": 2,
+        "name": {
+          "local": "Veroes",
+          "en": "Veroes",
+          "slug": "veroes-ve2214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.371",
+      "lon": "-68.514"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

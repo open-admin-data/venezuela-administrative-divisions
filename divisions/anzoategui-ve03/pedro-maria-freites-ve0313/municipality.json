@@ -1,0 +1,47 @@
+{
+  "id": "VE0313",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Pedro María Freites",
+    "en": "Pedro Maria Freites",
+    "slug": "pedro-maria-freites-ve0313"
+  },
+  "code": {
+    "id": "VE0313",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.464",
+    "lon": "-64.136"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "VE0605",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Bolívar",
+    "en": "Bolivar",
+    "slug": "bolivar-ve0605"
+  },
+  "code": {
+    "id": "VE0605",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE06",
+    "level": 1,
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE06",
+      "level": 1,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve06"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.804",
+    "lon": "-70.522"
+  },
+  "metadata": {},
+  "source": {}
+}

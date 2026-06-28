@@ -1,0 +1,47 @@
+{
+  "id": "VE1808",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Páez",
+    "en": "Paez",
+    "slug": "paez-ve1808"
+  },
+  "code": {
+    "id": "VE1808",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE18",
+    "level": 1,
+    "name": {
+      "local": "Portuguesa",
+      "en": "Portuguesa",
+      "slug": "portuguesa-ve18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.462",
+    "lon": "-68.984"
+  },
+  "metadata": {},
+  "source": {}
+}

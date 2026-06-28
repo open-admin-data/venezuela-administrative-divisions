@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE212001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Ignacio Montilla",
+      "en": "Juan Ignacio Montilla",
+      "slug": "juan-ignacio-montilla-ve212001"
+    },
+    "code": {
+      "id": "VE212001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2120",
+      "level": 2,
+      "name": {
+        "local": "Valera",
+        "en": "Valera",
+        "slug": "valera-ve2120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2120",
+        "level": 2,
+        "name": {
+          "local": "Valera",
+          "en": "Valera",
+          "slug": "valera-ve2120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.308",
+      "lon": "-70.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE212002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Beatriz",
+      "en": "La Beatriz",
+      "slug": "la-beatriz-ve212002"
+    },
+    "code": {
+      "id": "VE212002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2120",
+      "level": 2,
+      "name": {
+        "local": "Valera",
+        "en": "Valera",
+        "slug": "valera-ve2120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2120",
+        "level": 2,
+        "name": {
+          "local": "Valera",
+          "en": "Valera",
+          "slug": "valera-ve2120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.258",
+      "lon": "-70.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE212005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Puerta",
+      "en": "La Puerta",
+      "slug": "la-puerta-ve212005"
+    },
+    "code": {
+      "id": "VE212005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2120",
+      "level": 2,
+      "name": {
+        "local": "Valera",
+        "en": "Valera",
+        "slug": "valera-ve2120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2120",
+        "level": 2,
+        "name": {
+          "local": "Valera",
+          "en": "Valera",
+          "slug": "valera-ve2120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.111",
+      "lon": "-70.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE212006",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-ve212006"
+    },
+    "code": {
+      "id": "VE212006",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2120",
+      "level": 2,
+      "name": {
+        "local": "Valera",
+        "en": "Valera",
+        "slug": "valera-ve2120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2120",
+        "level": 2,
+        "name": {
+          "local": "Valera",
+          "en": "Valera",
+          "slug": "valera-ve2120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.214",
+      "lon": "-70.678"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE212003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mercedes Díaz",
+      "en": "Mercedes Diaz",
+      "slug": "mercedes-diaz-ve212003"
+    },
+    "code": {
+      "id": "VE212003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2120",
+      "level": 2,
+      "name": {
+        "local": "Valera",
+        "en": "Valera",
+        "slug": "valera-ve2120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2120",
+        "level": 2,
+        "name": {
+          "local": "Valera",
+          "en": "Valera",
+          "slug": "valera-ve2120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.3",
+      "lon": "-70.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE212004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Luis",
+      "en": "San Luis",
+      "slug": "san-luis-ve212004"
+    },
+    "code": {
+      "id": "VE212004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2120",
+      "level": 2,
+      "name": {
+        "local": "Valera",
+        "en": "Valera",
+        "slug": "valera-ve2120"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2120",
+        "level": 2,
+        "name": {
+          "local": "Valera",
+          "en": "Valera",
+          "slug": "valera-ve2120"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.347",
+      "lon": "-70.613"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

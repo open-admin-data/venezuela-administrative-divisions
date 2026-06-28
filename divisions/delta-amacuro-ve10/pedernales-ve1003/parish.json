@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE100302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Luis Beltrán Prieto Figueroa",
+      "en": "Luis Beltran Prieto Figueroa",
+      "slug": "luis-beltran-prieto-figueroa-ve100302"
+    },
+    "code": {
+      "id": "VE100302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1003",
+      "level": 2,
+      "name": {
+        "local": "Pedernales",
+        "en": "Pedernales",
+        "slug": "pedernales-ve1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1003",
+        "level": 2,
+        "name": {
+          "local": "Pedernales",
+          "en": "Pedernales",
+          "slug": "pedernales-ve1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.773",
+      "lon": "-62.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedernales",
+      "en": "Pedernales",
+      "slug": "pedernales-ve100301"
+    },
+    "code": {
+      "id": "VE100301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1003",
+      "level": 2,
+      "name": {
+        "local": "Pedernales",
+        "en": "Pedernales",
+        "slug": "pedernales-ve1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1003",
+        "level": 2,
+        "name": {
+          "local": "Pedernales",
+          "en": "Pedernales",
+          "slug": "pedernales-ve1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.692",
+      "lon": "-62.267"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

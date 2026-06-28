@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE141401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Obispo Ramos de Lora",
+      "en": "Capital Obispo Ramos de Lora",
+      "slug": "capital-obispo-ramos-de-lora-ve141401"
+    },
+    "code": {
+      "id": "VE141401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1414",
+      "level": 2,
+      "name": {
+        "local": "Obispo Ramos de Lora",
+        "en": "Obispo Ramos de Lora",
+        "slug": "obispo-ramos-de-lora-ve1414"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1414",
+        "level": 2,
+        "name": {
+          "local": "Obispo Ramos de Lora",
+          "en": "Obispo Ramos de Lora",
+          "slug": "obispo-ramos-de-lora-ve1414"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.833",
+      "lon": "-71.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Eloy Paredes",
+      "en": "Eloy Paredes",
+      "slug": "eloy-paredes-ve141402"
+    },
+    "code": {
+      "id": "VE141402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1414",
+      "level": 2,
+      "name": {
+        "local": "Obispo Ramos de Lora",
+        "en": "Obispo Ramos de Lora",
+        "slug": "obispo-ramos-de-lora-ve1414"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1414",
+        "level": 2,
+        "name": {
+          "local": "Obispo Ramos de Lora",
+          "en": "Obispo Ramos de Lora",
+          "slug": "obispo-ramos-de-lora-ve1414"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.774",
+      "lon": "-71.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Rafael de Alcázar",
+      "en": "San Rafael de Alcazar",
+      "slug": "san-rafael-de-alcazar-ve141403"
+    },
+    "code": {
+      "id": "VE141403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1414",
+      "level": 2,
+      "name": {
+        "local": "Obispo Ramos de Lora",
+        "en": "Obispo Ramos de Lora",
+        "slug": "obispo-ramos-de-lora-ve1414"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1414",
+        "level": 2,
+        "name": {
+          "local": "Obispo Ramos de Lora",
+          "en": "Obispo Ramos de Lora",
+          "slug": "obispo-ramos-de-lora-ve1414"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.851",
+      "lon": "-71.369"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

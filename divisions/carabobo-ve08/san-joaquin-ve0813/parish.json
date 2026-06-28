@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE081301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana San Joaquín",
+      "en": "Urbana San Joaquin",
+      "slug": "urbana-san-joaquin-ve081301"
+    },
+    "code": {
+      "id": "VE081301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0813",
+      "level": 2,
+      "name": {
+        "local": "San Joaquín",
+        "en": "San Joaquin",
+        "slug": "san-joaquin-ve0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0813",
+        "level": 2,
+        "name": {
+          "local": "San Joaquín",
+          "en": "San Joaquin",
+          "slug": "san-joaquin-ve0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.277",
+      "lon": "-67.798"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

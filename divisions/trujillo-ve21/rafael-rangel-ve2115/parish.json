@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE211501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Betijoque",
+      "en": "Betijoque",
+      "slug": "betijoque-ve211501"
+    },
+    "code": {
+      "id": "VE211501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2115",
+      "level": 2,
+      "name": {
+        "local": "Rafael Rangel",
+        "en": "Rafael Rangel",
+        "slug": "rafael-rangel-ve2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2115",
+        "level": 2,
+        "name": {
+          "local": "Rafael Rangel",
+          "en": "Rafael Rangel",
+          "slug": "rafael-rangel-ve2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.34",
+      "lon": "-70.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Gregorio Hernández",
+      "en": "Jose Gregorio Hernandez",
+      "slug": "jose-gregorio-hernandez-ve211504"
+    },
+    "code": {
+      "id": "VE211504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2115",
+      "level": 2,
+      "name": {
+        "local": "Rafael Rangel",
+        "en": "Rafael Rangel",
+        "slug": "rafael-rangel-ve2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2115",
+        "level": 2,
+        "name": {
+          "local": "Rafael Rangel",
+          "en": "Rafael Rangel",
+          "slug": "rafael-rangel-ve2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.367",
+      "lon": "-70.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Pueblita",
+      "en": "La Pueblita",
+      "slug": "la-pueblita-ve211502"
+    },
+    "code": {
+      "id": "VE211502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2115",
+      "level": 2,
+      "name": {
+        "local": "Rafael Rangel",
+        "en": "Rafael Rangel",
+        "slug": "rafael-rangel-ve2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2115",
+        "level": 2,
+        "name": {
+          "local": "Rafael Rangel",
+          "en": "Rafael Rangel",
+          "slug": "rafael-rangel-ve2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.392",
+      "lon": "-70.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Cedros",
+      "en": "Los Cedros",
+      "slug": "los-cedros-ve211503"
+    },
+    "code": {
+      "id": "VE211503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2115",
+      "level": 2,
+      "name": {
+        "local": "Rafael Rangel",
+        "en": "Rafael Rangel",
+        "slug": "rafael-rangel-ve2115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2115",
+        "level": 2,
+        "name": {
+          "local": "Rafael Rangel",
+          "en": "Rafael Rangel",
+          "slug": "rafael-rangel-ve2115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.331",
+      "lon": "-70.725"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

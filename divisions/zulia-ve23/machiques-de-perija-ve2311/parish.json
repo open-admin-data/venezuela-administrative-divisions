@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE231102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bartolomé de las Casas",
+      "en": "Bartolome de las Casas",
+      "slug": "bartolome-de-las-casas-ve231102"
+    },
+    "code": {
+      "id": "VE231102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2311",
+      "level": 2,
+      "name": {
+        "local": "Machiques de Perija",
+        "en": "Machiques de Perija",
+        "slug": "machiques-de-perija-ve2311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2311",
+        "level": 2,
+        "name": {
+          "local": "Machiques de Perija",
+          "en": "Machiques de Perija",
+          "slug": "machiques-de-perija-ve2311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.854",
+      "lon": "-72.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve231101"
+    },
+    "code": {
+      "id": "VE231101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2311",
+      "level": 2,
+      "name": {
+        "local": "Machiques de Perija",
+        "en": "Machiques de Perija",
+        "slug": "machiques-de-perija-ve2311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2311",
+        "level": 2,
+        "name": {
+          "local": "Machiques de Perija",
+          "en": "Machiques de Perija",
+          "slug": "machiques-de-perija-ve2311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.89",
+      "lon": "-72.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rio Negro",
+      "en": "Rio Negro",
+      "slug": "rio-negro-ve231103"
+    },
+    "code": {
+      "id": "VE231103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2311",
+      "level": 2,
+      "name": {
+        "local": "Machiques de Perija",
+        "en": "Machiques de Perija",
+        "slug": "machiques-de-perija-ve2311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2311",
+        "level": 2,
+        "name": {
+          "local": "Machiques de Perija",
+          "en": "Machiques de Perija",
+          "slug": "machiques-de-perija-ve2311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.527",
+      "lon": "-72.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de Perija",
+      "en": "San Jose de Perija",
+      "slug": "san-jose-de-perija-ve231104"
+    },
+    "code": {
+      "id": "VE231104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2311",
+      "level": 2,
+      "name": {
+        "local": "Machiques de Perija",
+        "en": "Machiques de Perija",
+        "slug": "machiques-de-perija-ve2311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2311",
+        "level": 2,
+        "name": {
+          "local": "Machiques de Perija",
+          "en": "Machiques de Perija",
+          "slug": "machiques-de-perija-ve2311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.929",
+      "lon": "-72.322"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

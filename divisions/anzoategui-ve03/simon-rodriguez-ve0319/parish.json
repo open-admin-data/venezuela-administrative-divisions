@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE031901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Edmundo Barrios",
+      "en": "Edmundo Barrios",
+      "slug": "edmundo-barrios-ve031901"
+    },
+    "code": {
+      "id": "VE031901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0319",
+      "level": 2,
+      "name": {
+        "local": "Simón Rodríguez",
+        "en": "Simon Rodriguez",
+        "slug": "simon-rodriguez-ve0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0319",
+        "level": 2,
+        "name": {
+          "local": "Simón Rodríguez",
+          "en": "Simon Rodriguez",
+          "slug": "simon-rodriguez-ve0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.914",
+      "lon": "-64.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Miguel Otero Silva",
+      "en": "Miguel Otero Silva",
+      "slug": "miguel-otero-silva-ve031902"
+    },
+    "code": {
+      "id": "VE031902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0319",
+      "level": 2,
+      "name": {
+        "local": "Simón Rodríguez",
+        "en": "Simon Rodriguez",
+        "slug": "simon-rodriguez-ve0319"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0319",
+        "level": 2,
+        "name": {
+          "local": "Simón Rodríguez",
+          "en": "Simon Rodriguez",
+          "slug": "simon-rodriguez-ve0319"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.757",
+      "lon": "-64.147"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

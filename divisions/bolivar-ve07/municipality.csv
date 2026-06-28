@@ -1,0 +1,12 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE0705,Angostura del Orinoco,Angostura del Orinoco,angostura-del-orinoco-ve0705,VE0705,9,7.881,-63.788
+VE0707,Bolivariano Angostura,Bolivariano Angostura,bolivariano-angostura-ve0707,VE0707,4,5.776,-63.489
+VE0701,Caroní,Caroni,caroni-ve0701,VE0701,11,8.165,-62.783
+VE0702,Cedeño,Cedeno,cedeno-ve0702,VE0702,6,6.771,-65.931
+VE0703,El Callao,El Callao,el-callao-ve0703,VE0703,1,7.21,-61.768
+VE0704,Gran Sabana,Gran Sabana,gran-sabana-ve0704,VE0704,2,5.203,-61.599
+VE0711,Padre Pedro Chien,Padre Pedro Chien,padre-pedro-chien-ve0711,VE0711,1,8.004,-61.894
+VE0706,Piar,Piar,piar-ve0706,VE0706,3,7.305,-62.536
+VE0708,Roscio,Roscio,roscio-ve0708,VE0708,2,7.148,-62.122
+VE0709,Sifontes,Sifontes,sifontes-ve0709,VE0709,3,6.903,-61.056
+VE0710,Sucre,Sucre,sucre-ve0710,VE0710,5,5.971,-64.593

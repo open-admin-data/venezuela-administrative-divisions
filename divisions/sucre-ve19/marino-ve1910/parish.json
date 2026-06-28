@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE191002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Campo Claro",
+      "en": "Campo Claro",
+      "slug": "campo-claro-ve191002"
+    },
+    "code": {
+      "id": "VE191002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1910",
+      "level": 2,
+      "name": {
+        "local": "Mariño",
+        "en": "Marino",
+        "slug": "marino-ve1910"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1910",
+        "level": 2,
+        "name": {
+          "local": "Mariño",
+          "en": "Marino",
+          "slug": "marino-ve1910"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.601",
+      "lon": "-62.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Irapa",
+      "en": "Irapa",
+      "slug": "irapa-ve191001"
+    },
+    "code": {
+      "id": "VE191001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1910",
+      "level": 2,
+      "name": {
+        "local": "Mariño",
+        "en": "Marino",
+        "slug": "marino-ve1910"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1910",
+        "level": 2,
+        "name": {
+          "local": "Mariño",
+          "en": "Marino",
+          "slug": "marino-ve1910"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.627",
+      "lon": "-62.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Marabal",
+      "en": "Marabal",
+      "slug": "marabal-ve191003"
+    },
+    "code": {
+      "id": "VE191003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1910",
+      "level": 2,
+      "name": {
+        "local": "Mariño",
+        "en": "Marino",
+        "slug": "marino-ve1910"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1910",
+        "level": 2,
+        "name": {
+          "local": "Mariño",
+          "en": "Marino",
+          "slug": "marino-ve1910"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.655",
+      "lon": "-62.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio de Irapa",
+      "en": "San Antonio de Irapa",
+      "slug": "san-antonio-de-irapa-ve191004"
+    },
+    "code": {
+      "id": "VE191004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1910",
+      "level": 2,
+      "name": {
+        "local": "Mariño",
+        "en": "Marino",
+        "slug": "marino-ve1910"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1910",
+        "level": 2,
+        "name": {
+          "local": "Mariño",
+          "en": "Marino",
+          "slug": "marino-ve1910"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.626",
+      "lon": "-62.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Soro",
+      "en": "Soro",
+      "slug": "soro-ve191005"
+    },
+    "code": {
+      "id": "VE191005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1910",
+      "level": 2,
+      "name": {
+        "local": "Mariño",
+        "en": "Marino",
+        "slug": "marino-ve1910"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1910",
+        "level": 2,
+        "name": {
+          "local": "Mariño",
+          "en": "Marino",
+          "slug": "marino-ve1910"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.614",
+      "lon": "-62.465"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

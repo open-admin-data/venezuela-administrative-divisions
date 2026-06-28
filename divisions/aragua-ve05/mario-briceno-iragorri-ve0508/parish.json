@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE050801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mario Briceño Iragorry",
+      "en": "Mario Briceno Iragorry",
+      "slug": "mario-briceno-iragorry-ve050801"
+    },
+    "code": {
+      "id": "VE050801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0508",
+      "level": 2,
+      "name": {
+        "local": "Mario Briceño Iragorri",
+        "en": "Mario Briceno Iragorri",
+        "slug": "mario-briceno-iragorri-ve0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0508",
+        "level": 2,
+        "name": {
+          "local": "Mario Briceño Iragorri",
+          "en": "Mario Briceno Iragorri",
+          "slug": "mario-briceno-iragorri-ve0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.322",
+      "lon": "-67.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Caña de Azúcar",
+      "en": "Urbana Cana de Azucar",
+      "slug": "urbana-cana-de-azucar-ve050802"
+    },
+    "code": {
+      "id": "VE050802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0508",
+      "level": 2,
+      "name": {
+        "local": "Mario Briceño Iragorri",
+        "en": "Mario Briceno Iragorri",
+        "slug": "mario-briceno-iragorri-ve0508"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0508",
+        "level": 2,
+        "name": {
+          "local": "Mario Briceño Iragorri",
+          "en": "Mario Briceno Iragorri",
+          "slug": "mario-briceno-iragorri-ve0508"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.277",
+      "lon": "-67.635"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

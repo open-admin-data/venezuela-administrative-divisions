@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE040502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Codazzi",
+      "en": "Codazzi",
+      "slug": "codazzi-ve040502"
+    },
+    "code": {
+      "id": "VE040502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0405",
+      "level": 2,
+      "name": {
+        "local": "Pedro Camejo",
+        "en": "Pedro Camejo",
+        "slug": "pedro-camejo-ve0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0405",
+        "level": 2,
+        "name": {
+          "local": "Pedro Camejo",
+          "en": "Pedro Camejo",
+          "slug": "pedro-camejo-ve0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.406",
+      "lon": "-68.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cunaviche",
+      "en": "Cunaviche",
+      "slug": "cunaviche-ve040503"
+    },
+    "code": {
+      "id": "VE040503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0405",
+      "level": 2,
+      "name": {
+        "local": "Pedro Camejo",
+        "en": "Pedro Camejo",
+        "slug": "pedro-camejo-ve0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0405",
+        "level": 2,
+        "name": {
+          "local": "Pedro Camejo",
+          "en": "Pedro Camejo",
+          "slug": "pedro-camejo-ve0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.058",
+      "lon": "-67.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan de Payara",
+      "en": "San Juan de Payara",
+      "slug": "san-juan-de-payara-ve040501"
+    },
+    "code": {
+      "id": "VE040501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0405",
+      "level": 2,
+      "name": {
+        "local": "Pedro Camejo",
+        "en": "Pedro Camejo",
+        "slug": "pedro-camejo-ve0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0405",
+        "level": 2,
+        "name": {
+          "local": "Pedro Camejo",
+          "en": "Pedro Camejo",
+          "slug": "pedro-camejo-ve0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.621",
+      "lon": "-67.566"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

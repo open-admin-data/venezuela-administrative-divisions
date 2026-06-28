@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE191202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arenas",
+      "en": "Arenas",
+      "slug": "arenas-ve191202"
+    },
+    "code": {
+      "id": "VE191202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1912",
+      "level": 2,
+      "name": {
+        "local": "Montes",
+        "en": "Montes",
+        "slug": "montes-ve1912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1912",
+        "level": 2,
+        "name": {
+          "local": "Montes",
+          "en": "Montes",
+          "slug": "montes-ve1912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.266",
+      "lon": "-64.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Aricagua",
+      "en": "Aricagua",
+      "slug": "aricagua-ve191203"
+    },
+    "code": {
+      "id": "VE191203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1912",
+      "level": 2,
+      "name": {
+        "local": "Montes",
+        "en": "Montes",
+        "slug": "montes-ve1912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1912",
+        "level": 2,
+        "name": {
+          "local": "Montes",
+          "en": "Montes",
+          "slug": "montes-ve1912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.243",
+      "lon": "-63.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cocollar",
+      "en": "Cocollar",
+      "slug": "cocollar-ve191204"
+    },
+    "code": {
+      "id": "VE191204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1912",
+      "level": 2,
+      "name": {
+        "local": "Montes",
+        "en": "Montes",
+        "slug": "montes-ve1912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1912",
+        "level": 2,
+        "name": {
+          "local": "Montes",
+          "en": "Montes",
+          "slug": "montes-ve1912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.167",
+      "lon": "-63.831"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cumanacoa",
+      "en": "Cumanacoa",
+      "slug": "cumanacoa-ve191201"
+    },
+    "code": {
+      "id": "VE191201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1912",
+      "level": 2,
+      "name": {
+        "local": "Montes",
+        "en": "Montes",
+        "slug": "montes-ve1912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1912",
+        "level": 2,
+        "name": {
+          "local": "Montes",
+          "en": "Montes",
+          "slug": "montes-ve1912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.212",
+      "lon": "-64.014"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Fernando",
+      "en": "San Fernando",
+      "slug": "san-fernando-ve191205"
+    },
+    "code": {
+      "id": "VE191205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1912",
+      "level": 2,
+      "name": {
+        "local": "Montes",
+        "en": "Montes",
+        "slug": "montes-ve1912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1912",
+        "level": 2,
+        "name": {
+          "local": "Montes",
+          "en": "Montes",
+          "slug": "montes-ve1912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.233",
+      "lon": "-64.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE191206",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-ve191206"
+    },
+    "code": {
+      "id": "VE191206",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1912",
+      "level": 2,
+      "name": {
+        "local": "Montes",
+        "en": "Montes",
+        "slug": "montes-ve1912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1912",
+        "level": 2,
+        "name": {
+          "local": "Montes",
+          "en": "Montes",
+          "slug": "montes-ve1912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.165",
+      "lon": "-63.939"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

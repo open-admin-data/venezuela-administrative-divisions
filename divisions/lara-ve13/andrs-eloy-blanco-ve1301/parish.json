@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE130101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pio Tamayo",
+      "en": "Pio Tamayo",
+      "slug": "pio-tamayo-ve130101"
+    },
+    "code": {
+      "id": "VE130101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1301",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andrés Eloy Blanco",
+        "slug": "andrs-eloy-blanco-ve1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1301",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andrés Eloy Blanco",
+          "slug": "andrs-eloy-blanco-ve1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.687",
+      "lon": "-69.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Quebrada Honda de Guache",
+      "en": "Quebrada Honda de Guache",
+      "slug": "quebrada-honda-de-guache-ve130102"
+    },
+    "code": {
+      "id": "VE130102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1301",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andrés Eloy Blanco",
+        "slug": "andrs-eloy-blanco-ve1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1301",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andrés Eloy Blanco",
+          "slug": "andrs-eloy-blanco-ve1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.607",
+      "lon": "-69.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Yacambu",
+      "en": "Yacambu",
+      "slug": "yacambu-ve130103"
+    },
+    "code": {
+      "id": "VE130103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1301",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andrés Eloy Blanco",
+        "slug": "andrs-eloy-blanco-ve1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1301",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andrés Eloy Blanco",
+          "slug": "andrs-eloy-blanco-ve1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.696",
+      "lon": "-69.441"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

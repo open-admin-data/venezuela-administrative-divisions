@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE170401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital García",
+      "en": "Capital Garcia",
+      "slug": "capital-garcia-ve170401"
+    },
+    "code": {
+      "id": "VE170401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1704",
+      "level": 2,
+      "name": {
+        "local": "García",
+        "en": "Garcia",
+        "slug": "garcia-ve1704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1704",
+        "level": 2,
+        "name": {
+          "local": "García",
+          "en": "Garcia",
+          "slug": "garcia-ve1704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.978",
+      "lon": "-63.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE170402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco Fajardo",
+      "en": "Francisco Fajardo",
+      "slug": "francisco-fajardo-ve170402"
+    },
+    "code": {
+      "id": "VE170402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1704",
+      "level": 2,
+      "name": {
+        "local": "García",
+        "en": "Garcia",
+        "slug": "garcia-ve1704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1704",
+        "level": 2,
+        "name": {
+          "local": "García",
+          "en": "Garcia",
+          "slug": "garcia-ve1704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.94",
+      "lon": "-63.921"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

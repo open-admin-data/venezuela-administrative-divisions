@@ -1,0 +1,434 @@
+[
+  {
+    "id": "VE130407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cabo José Dorante",
+      "en": "Cabo Jose Dorante",
+      "slug": "cabo-jose-dorante-ve130407"
+    },
+    "code": {
+      "id": "VE130407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.884",
+      "lon": "-69.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130408",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Coronel Mariano Peraza",
+      "en": "Coronel Mariano Peraza",
+      "slug": "coronel-mariano-peraza-ve130408"
+    },
+    "code": {
+      "id": "VE130408",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.993",
+      "lon": "-69.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cuara",
+      "en": "Cuara",
+      "slug": "cuara-ve130402"
+    },
+    "code": {
+      "id": "VE130402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.865",
+      "lon": "-69.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Diego de Lozada",
+      "en": "Diego de Lozada",
+      "slug": "diego-de-lozada-ve130403"
+    },
+    "code": {
+      "id": "VE130403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.8",
+      "lon": "-69.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Bautista Rodríguez",
+      "en": "Juan Bautista Rodriguez",
+      "slug": "juan-bautista-rodriguez-ve130401"
+    },
+    "code": {
+      "id": "VE130401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.97",
+      "lon": "-69.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Paraíso de San José",
+      "en": "Paraiso de San Jose",
+      "slug": "paraiso-de-san-jose-ve130404"
+    },
+    "code": {
+      "id": "VE130404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.801",
+      "lon": "-69.511"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-ve130405"
+    },
+    "code": {
+      "id": "VE130405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.848",
+      "lon": "-69.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tintorero",
+      "en": "Tintorero",
+      "slug": "tintorero-ve130406"
+    },
+    "code": {
+      "id": "VE130406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1304",
+      "level": 2,
+      "name": {
+        "local": "Jiménez",
+        "en": "Jimenez",
+        "slug": "jimenez-ve1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1304",
+        "level": 2,
+        "name": {
+          "local": "Jiménez",
+          "en": "Jimenez",
+          "slug": "jimenez-ve1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.024",
+      "lon": "-69.582"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

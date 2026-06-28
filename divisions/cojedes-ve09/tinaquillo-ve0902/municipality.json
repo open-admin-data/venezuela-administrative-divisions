@@ -1,0 +1,47 @@
+{
+  "id": "VE0902",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Tinaquillo",
+    "en": "Tinaquillo",
+    "slug": "tinaquillo-ve0902"
+  },
+  "code": {
+    "id": "VE0902",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.941",
+    "lon": "-68.317"
+  },
+  "metadata": {},
+  "source": {}
+}

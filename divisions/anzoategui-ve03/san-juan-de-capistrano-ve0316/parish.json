@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE031602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boca de Chávez",
+      "en": "Boca de Chavez",
+      "slug": "boca-de-chavez-ve031602"
+    },
+    "code": {
+      "id": "VE031602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0316",
+      "level": 2,
+      "name": {
+        "local": "San Juan de Capistrano",
+        "en": "San Juan de Capistrano",
+        "slug": "san-juan-de-capistrano-ve0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0316",
+        "level": 2,
+        "name": {
+          "local": "San Juan de Capistrano",
+          "en": "San Juan de Capistrano",
+          "slug": "san-juan-de-capistrano-ve0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.078",
+      "lon": "-65.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San Juan de Capistrano",
+      "en": "Capital San Juan de Capistrano",
+      "slug": "capital-san-juan-de-capistrano-ve031601"
+    },
+    "code": {
+      "id": "VE031601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0316",
+      "level": 2,
+      "name": {
+        "local": "San Juan de Capistrano",
+        "en": "San Juan de Capistrano",
+        "slug": "san-juan-de-capistrano-ve0316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0316",
+        "level": 2,
+        "name": {
+          "local": "San Juan de Capistrano",
+          "en": "San Juan de Capistrano",
+          "slug": "san-juan-de-capistrano-ve0316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.091",
+      "lon": "-65.449"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

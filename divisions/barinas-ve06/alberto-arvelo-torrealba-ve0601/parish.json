@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE060102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rodríguez Domínguez",
+      "en": "Rodriguez Dominguez",
+      "slug": "rodriguez-dominguez-ve060102"
+    },
+    "code": {
+      "id": "VE060102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0601",
+      "level": 2,
+      "name": {
+        "local": "Alberto Arvelo Torrealba",
+        "en": "Alberto Arvelo Torrealba",
+        "slug": "alberto-arvelo-torrealba-ve0601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0601",
+        "level": 2,
+        "name": {
+          "local": "Alberto Arvelo Torrealba",
+          "en": "Alberto Arvelo Torrealba",
+          "slug": "alberto-arvelo-torrealba-ve0601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.891",
+      "lon": "-70.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabaneta",
+      "en": "Sabaneta",
+      "slug": "sabaneta-ve060101"
+    },
+    "code": {
+      "id": "VE060101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0601",
+      "level": 2,
+      "name": {
+        "local": "Alberto Arvelo Torrealba",
+        "en": "Alberto Arvelo Torrealba",
+        "slug": "alberto-arvelo-torrealba-ve0601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0601",
+        "level": 2,
+        "name": {
+          "local": "Alberto Arvelo Torrealba",
+          "en": "Alberto Arvelo Torrealba",
+          "slug": "alberto-arvelo-torrealba-ve0601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.719",
+      "lon": "-69.893"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "VE1401",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Alberto Adriani",
+    "en": "Alberto Adriani",
+    "slug": "alberto-adriani-ve1401"
+  },
+  "code": {
+    "id": "VE1401",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE14",
+    "level": 1,
+    "name": {
+      "local": "Mérida",
+      "en": "Merida",
+      "slug": "merida-ve14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE14",
+      "level": 1,
+      "name": {
+        "local": "Mérida",
+        "en": "Merida",
+        "slug": "merida-ve14"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.631",
+    "lon": "-71.737"
+  },
+  "metadata": {},
+  "source": {}
+}

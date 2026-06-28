@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE070301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital el Callao",
+      "en": "Seccion Capital el Callao",
+      "slug": "seccion-capital-el-callao-ve070301"
+    },
+    "code": {
+      "id": "VE070301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0703",
+      "level": 2,
+      "name": {
+        "local": "El Callao",
+        "en": "El Callao",
+        "slug": "el-callao-ve0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0703",
+        "level": 2,
+        "name": {
+          "local": "El Callao",
+          "en": "El Callao",
+          "slug": "el-callao-ve0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.21",
+      "lon": "-61.768"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

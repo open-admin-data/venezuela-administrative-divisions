@@ -1,0 +1,47 @@
+{
+  "id": "VE2319",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Simón Bolívar",
+    "en": "Simón Bolívar",
+    "slug": "simn-bolvar-ve2319"
+  },
+  "code": {
+    "id": "VE2319",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE23",
+    "level": 1,
+    "name": {
+      "local": "Zulia",
+      "en": "Zulia",
+      "slug": "zulia-ve23"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE23",
+      "level": 1,
+      "name": {
+        "local": "Zulia",
+        "en": "Zulia",
+        "slug": "zulia-ve23"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.299",
+    "lon": "-71.304"
+  },
+  "metadata": {},
+  "source": {}
+}

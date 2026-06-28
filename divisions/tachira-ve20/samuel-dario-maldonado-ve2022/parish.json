@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE202202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boconó",
+      "en": "Bocono",
+      "slug": "bocono-ve202202"
+    },
+    "code": {
+      "id": "VE202202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2022",
+      "level": 2,
+      "name": {
+        "local": "Samuel Darío Maldonado",
+        "en": "Samuel Dario Maldonado",
+        "slug": "samuel-dario-maldonado-ve2022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2022",
+        "level": 2,
+        "name": {
+          "local": "Samuel Darío Maldonado",
+          "en": "Samuel Dario Maldonado",
+          "slug": "samuel-dario-maldonado-ve2022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.473",
+      "lon": "-71.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Hernández",
+      "en": "Hernandez",
+      "slug": "hernandez-ve202203"
+    },
+    "code": {
+      "id": "VE202203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2022",
+      "level": 2,
+      "name": {
+        "local": "Samuel Darío Maldonado",
+        "en": "Samuel Dario Maldonado",
+        "slug": "samuel-dario-maldonado-ve2022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2022",
+        "level": 2,
+        "name": {
+          "local": "Samuel Darío Maldonado",
+          "en": "Samuel Dario Maldonado",
+          "slug": "samuel-dario-maldonado-ve2022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.385",
+      "lon": "-71.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE202201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Samuel Darío Maldonado",
+      "en": "Samuel Dario Maldonado",
+      "slug": "samuel-dario-maldonado-ve202201"
+    },
+    "code": {
+      "id": "VE202201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2022",
+      "level": 2,
+      "name": {
+        "local": "Samuel Darío Maldonado",
+        "en": "Samuel Dario Maldonado",
+        "slug": "samuel-dario-maldonado-ve2022"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2022",
+        "level": 2,
+        "name": {
+          "local": "Samuel Darío Maldonado",
+          "en": "Samuel Dario Maldonado",
+          "slug": "samuel-dario-maldonado-ve2022"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.528",
+      "lon": "-71.862"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

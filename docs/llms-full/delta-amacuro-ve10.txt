@@ -1,0 +1,113 @@
+# Delta Amacuro — Venezuela Administrative Divisions
+
+> 4 municipalitys, 21 parishs
+> Code: VE10
+> Coordinates: 8.885, -61.363
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Antonio Díaz (Antonio Diaz)
+
+Code: VE1001, Coordinates: 8.619, -61.148
+Parishs: 6
+
+#### Almirante Luis Brión (Almirante Luis Brion)
+
+Code: VE100102, Coordinates: 8.197, -61.525
+
+#### Curiapo
+
+Code: VE100101, Coordinates: 8.296, -61.06
+
+#### Francisco Aniceto Lugo
+
+Code: VE100103, Coordinates: 8.274, -60.297
+
+#### Manuel Renaud
+
+Code: VE100104, Coordinates: 9.15, -61.055
+
+#### Padre Barral
+
+Code: VE100105, Coordinates: 8.864, -60.911
+
+#### Santos de Abelgas
+
+Code: VE100106, Coordinates: 8.82, -61.305
+
+### Casacoima
+
+Code: VE1002, Coordinates: 8.499, -62.091
+Parishs: 5
+
+#### Cinco de Julio
+
+Code: VE100202, Coordinates: 8.424, -62.554
+
+#### Imataca
+
+Code: VE100201, Coordinates: 8.388, -62.172
+
+#### Juan Bautista Arismendi
+
+Code: VE100203, Coordinates: 8.537, -62.213
+
+#### Manuel Piar
+
+Code: VE100204, Coordinates: 8.424, -62.489
+
+#### Rómulo Gallegos (Romulo Gallegos)
+
+Code: VE100205, Coordinates: 8.56, -61.827
+
+### Pedernales
+
+Code: VE1003, Coordinates: 9.704, -62.139
+Parishs: 2
+
+#### Luis Beltrán Prieto Figueroa (Luis Beltran Prieto Figueroa)
+
+Code: VE100302, Coordinates: 9.773, -62.01
+
+#### Pedernales
+
+Code: VE100301, Coordinates: 9.692, -62.267
+
+### Tucupita
+
+Code: VE1004, Coordinates: 9.246, -61.714
+Parishs: 8
+
+#### José Vidal Marcano (Jose Vidal Marcano)
+
+Code: VE100402, Coordinates: 9.448, -61.734
+
+#### Juan Millán (Juan Millan)
+
+Code: VE100403, Coordinates: 9.248, -61.447
+
+#### Leonardo Ruiz Pineda
+
+Code: VE100404, Coordinates: 9.256, -61.806
+
+#### Mariscal Antonio José de Sucre (Mariscal Antonio Jose de Sucre)
+
+Code: VE100405, Coordinates: 8.974, -62.04
+
+#### Monseñor Argimiro García (Monsenor Argimiro Garcia)
+
+Code: VE100406, Coordinates: 9.127, -61.888
+
+#### San José (San Jose)
+
+Code: VE100401, Coordinates: 9.059, -62.051
+
+#### San Rafael
+
+Code: VE100407, Coordinates: 9.228, -62.232
+
+#### Virgen del Valle
+
+Code: VE100408, Coordinates: 9.455, -62.036
+

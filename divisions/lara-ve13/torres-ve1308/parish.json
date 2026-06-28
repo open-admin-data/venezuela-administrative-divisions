@@ -1,0 +1,866 @@
+[
+  {
+    "id": "VE130817",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ve130817"
+    },
+    "code": {
+      "id": "VE130817",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.413",
+      "lon": "-70.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antonio Díaz",
+      "en": "Antonio Diaz",
+      "slug": "antonio-diaz-ve130802"
+    },
+    "code": {
+      "id": "VE130802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.986",
+      "lon": "-69.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130816",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Camacaro",
+      "en": "Camacaro",
+      "slug": "camacaro-ve130816"
+    },
+    "code": {
+      "id": "VE130816",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.272",
+      "lon": "-69.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Castañeda",
+      "en": "Castaneda",
+      "slug": "castaneda-ve130804"
+    },
+    "code": {
+      "id": "VE130804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.123",
+      "lon": "-69.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130805",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cecilio Zubillaga",
+      "en": "Cecilio Zubillaga",
+      "slug": "cecilio-zubillaga-ve130805"
+    },
+    "code": {
+      "id": "VE130805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.846",
+      "lon": "-70.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130806",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chiquinquira",
+      "en": "Chiquinquira",
+      "slug": "chiquinquira-ve130806"
+    },
+    "code": {
+      "id": "VE130806",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.321",
+      "lon": "-70.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130807",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Blanco",
+      "en": "El Blanco",
+      "slug": "el-blanco-ve130807"
+    },
+    "code": {
+      "id": "VE130807",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.294",
+      "lon": "-70.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130808",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Espinoza de los Monteros",
+      "en": "Espinoza de los Monteros",
+      "slug": "espinoza-de-los-monteros-ve130808"
+    },
+    "code": {
+      "id": "VE130808",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.144",
+      "lon": "-69.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130809",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Lara",
+      "en": "Lara",
+      "slug": "lara-ve130809"
+    },
+    "code": {
+      "id": "VE130809",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.902",
+      "lon": "-70.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130810",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Mercedes",
+      "en": "Las Mercedes",
+      "slug": "las-mercedes-ve130810"
+    },
+    "code": {
+      "id": "VE130810",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.067",
+      "lon": "-70.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130811",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Morillo",
+      "en": "Manuel Morillo",
+      "slug": "manuel-morillo-ve130811"
+    },
+    "code": {
+      "id": "VE130811",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.895",
+      "lon": "-70.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130812",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Montaña Verde",
+      "en": "Montana Verde",
+      "slug": "montana-verde-ve130812"
+    },
+    "code": {
+      "id": "VE130812",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.104",
+      "lon": "-70.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130813",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Montes de Oca",
+      "en": "Montes de Oca",
+      "slug": "montes-de-oca-ve130813"
+    },
+    "code": {
+      "id": "VE130813",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.337",
+      "lon": "-70.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Reyes Vargas",
+      "en": "Reyes Vargas",
+      "slug": "reyes-vargas-ve130803"
+    },
+    "code": {
+      "id": "VE130803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.341",
+      "lon": "-69.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130814",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Torres",
+      "en": "Torres",
+      "slug": "torres-ve130814"
+    },
+    "code": {
+      "id": "VE130814",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.804",
+      "lon": "-70.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Trinidad Samuel",
+      "en": "Trinidad Samuel",
+      "slug": "trinidad-samuel-ve130801"
+    },
+    "code": {
+      "id": "VE130801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1308",
+      "level": 2,
+      "name": {
+        "local": "Torres",
+        "en": "Torres",
+        "slug": "torres-ve1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1308",
+        "level": 2,
+        "name": {
+          "local": "Torres",
+          "en": "Torres",
+          "slug": "torres-ve1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.19",
+      "lon": "-70.123"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

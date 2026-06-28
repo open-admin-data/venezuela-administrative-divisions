@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE210402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arnoldo Gabaldon",
+      "en": "Arnoldo Gabaldon",
+      "slug": "arnoldo-gabaldon-ve210402"
+    },
+    "code": {
+      "id": "VE210402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.617",
+      "lon": "-70.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Bolivia",
+      "en": "Bolivia",
+      "slug": "bolivia-ve210403"
+    },
+    "code": {
+      "id": "VE210403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.583",
+      "lon": "-70.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carrillo",
+      "en": "Carrillo",
+      "slug": "carrillo-ve210404"
+    },
+    "code": {
+      "id": "VE210404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.581",
+      "lon": "-70.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cegarra",
+      "en": "Cegarra",
+      "slug": "cegarra-ve210405"
+    },
+    "code": {
+      "id": "VE210405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.571",
+      "lon": "-70.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chejende",
+      "en": "Chejende",
+      "slug": "chejende-ve210401"
+    },
+    "code": {
+      "id": "VE210401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.696",
+      "lon": "-70.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Salvador Ulloa",
+      "en": "Manuel Salvador Ulloa",
+      "slug": "manuel-salvador-ulloa-ve210406"
+    },
+    "code": {
+      "id": "VE210406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.708",
+      "lon": "-70.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-ve210407"
+    },
+    "code": {
+      "id": "VE210407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2104",
+      "level": 2,
+      "name": {
+        "local": "Candelaria",
+        "en": "Candelaria",
+        "slug": "candelaria-ve2104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2104",
+        "level": 2,
+        "name": {
+          "local": "Candelaria",
+          "en": "Candelaria",
+          "slug": "candelaria-ve2104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.637",
+      "lon": "-70.449"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

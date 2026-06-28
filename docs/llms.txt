@@ -1,0 +1,100 @@
+# Venezuela Administrative Divisions
+
+> Open dataset of Venezuela's administrative hierarchy:
+> 24 states, 335 municipalitys, 1,134 parishs.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total states: 24
+- Total municipalitys: 335
+- Total parishs: 1,134
+- Coordinates: included (all levels)
+- Last updated: 2026-06-28
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All states (JSON)](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/data/all-state.json)
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/data/all-municipality.json)
+- [All parishs (JSON)](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/data/all-parish.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/data/schema.json)
+
+## Browse by State
+
+- [Amazonas](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/amazonas-ve02/) — 7 municipalitys, 22 parishs
+- [Anzoategui](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/anzoategui-ve03/) — 21 municipalitys, 56 parishs
+- [Apure](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/apure-ve04/) — 7 municipalitys, 26 parishs
+- [Aragua](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/aragua-ve05/) — 18 municipalitys, 50 parishs
+- [Barinas](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/barinas-ve06/) — 12 municipalitys, 54 parishs
+- [Bolivar](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/bolivar-ve07/) — 11 municipalitys, 47 parishs
+- [Carabobo](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/carabobo-ve08/) — 14 municipalitys, 38 parishs
+- [Cojedes](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/cojedes-ve09/) — 9 municipalitys, 15 parishs
+- [Delta Amacuro](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/delta-amacuro-ve10/) — 4 municipalitys, 21 parishs
+- [Distrito Capital](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/distrito-capital-ve01/) — 1 municipalitys, 22 parishs
+- [Falcon](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/falcon-ve11/) — 25 municipalitys, 83 parishs
+- [Guarico](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/guarico-ve12/) — 15 municipalitys, 39 parishs
+- [La Guaira](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/la-guaira-ve24/) — 1 municipalitys, 11 parishs
+- [Lara](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/lara-ve13/) — 9 municipalitys, 57 parishs
+- [Merida](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/merida-ve14/) — 23 municipalitys, 85 parishs
+- [Miranda](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/miranda-ve15/) — 21 municipalitys, 55 parishs
+- [Monagas](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/monagas-ve16/) — 13 municipalitys, 44 parishs
+- [Nueva Esparta](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/nueva-esparta-ve17/) — 11 municipalitys, 22 parishs
+- [Portuguesa](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/portuguesa-ve18/) — 14 municipalitys, 41 parishs
+- [Sucre](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/sucre-ve19/) — 15 municipalitys, 57 parishs
+- [Tachira](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/tachira-ve20/) — 29 municipalitys, 66 parishs
+- [Trujillo](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/trujillo-ve21/) — 20 municipalitys, 93 parishs
+- [Yaracuy](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/yaracuy-ve22/) — 14 municipalitys, 21 parishs
+- [Zulia](https://github.com/open-admin-data/venezuela-administrative-divisions/tree/main/divisions/zulia-ve23/) — 21 municipalitys, 109 parishs
+
+## Per-State Full Data
+
+- [Amazonas](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/amazonas-ve02.txt)
+- [Anzoategui](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/anzoategui-ve03.txt)
+- [Apure](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/apure-ve04.txt)
+- [Aragua](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/aragua-ve05.txt)
+- [Barinas](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/barinas-ve06.txt)
+- [Bolivar](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/bolivar-ve07.txt)
+- [Carabobo](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/carabobo-ve08.txt)
+- [Cojedes](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/cojedes-ve09.txt)
+- [Delta Amacuro](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/delta-amacuro-ve10.txt)
+- [Distrito Capital](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/distrito-capital-ve01.txt)
+- [Falcon](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/falcon-ve11.txt)
+- [Guarico](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/guarico-ve12.txt)
+- [La Guaira](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/la-guaira-ve24.txt)
+- [Lara](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/lara-ve13.txt)
+- [Merida](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/merida-ve14.txt)
+- [Miranda](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/miranda-ve15.txt)
+- [Monagas](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/monagas-ve16.txt)
+- [Nueva Esparta](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/nueva-esparta-ve17.txt)
+- [Portuguesa](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/portuguesa-ve18.txt)
+- [Sucre](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/sucre-ve19.txt)
+- [Tachira](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/tachira-ve20.txt)
+- [Trujillo](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/trujillo-ve21.txt)
+- [Yaracuy](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/yaracuy-ve22.txt)
+- [Zulia](https://raw.githubusercontent.com/open-admin-data/venezuela-administrative-divisions/main/docs/llms-full/zulia-ve23.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (state), 2 (municipality), 3 (parish)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Venezuela Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/venezuela-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

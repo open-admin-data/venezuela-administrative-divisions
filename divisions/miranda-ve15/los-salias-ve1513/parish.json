@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE151301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio de los Altos",
+      "en": "San Antonio de los Altos",
+      "slug": "san-antonio-de-los-altos-ve151301"
+    },
+    "code": {
+      "id": "VE151301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1513",
+      "level": 2,
+      "name": {
+        "local": "Los Salías",
+        "en": "Los Salias",
+        "slug": "los-salias-ve1513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1513",
+        "level": 2,
+        "name": {
+          "local": "Los Salías",
+          "en": "Los Salias",
+          "slug": "los-salias-ve1513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.385",
+      "lon": "-66.959"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

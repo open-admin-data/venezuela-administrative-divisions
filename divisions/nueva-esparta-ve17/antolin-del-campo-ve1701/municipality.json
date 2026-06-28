@@ -1,0 +1,47 @@
+{
+  "id": "VE1701",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Antolín del Campo",
+    "en": "Antolin del Campo",
+    "slug": "antolin-del-campo-ve1701"
+  },
+  "code": {
+    "id": "VE1701",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE17",
+    "level": 1,
+    "name": {
+      "local": "Nueva Esparta",
+      "en": "Nueva Esparta",
+      "slug": "nueva-esparta-ve17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE17",
+      "level": 1,
+      "name": {
+        "local": "Nueva Esparta",
+        "en": "Nueva Esparta",
+        "slug": "nueva-esparta-ve17"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.12",
+    "lon": "-63.864"
+  },
+  "metadata": {},
+  "source": {}
+}

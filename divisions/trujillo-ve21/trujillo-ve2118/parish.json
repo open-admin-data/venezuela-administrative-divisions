@@ -1,0 +1,380 @@
+[
+  {
+    "id": "VE211801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Andrés Linares",
+      "en": "Andres Linares",
+      "slug": "andres-linares-ve211801"
+    },
+    "code": {
+      "id": "VE211801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.242",
+      "lon": "-70.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chiquinquira",
+      "en": "Chiquinquira",
+      "slug": "chiquinquira-ve211802"
+    },
+    "code": {
+      "id": "VE211802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.329",
+      "lon": "-70.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cristóbal Mendoza",
+      "en": "Cristobal Mendoza",
+      "slug": "cristobal-mendoza-ve211803"
+    },
+    "code": {
+      "id": "VE211803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.388",
+      "lon": "-70.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cruz Carrillo",
+      "en": "Cruz Carrillo",
+      "slug": "cruz-carrillo-ve211804"
+    },
+    "code": {
+      "id": "VE211804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.39",
+      "lon": "-70.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211805",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Matriz",
+      "en": "Matriz",
+      "slug": "matriz-ve211805"
+    },
+    "code": {
+      "id": "VE211805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.333",
+      "lon": "-70.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211806",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monseñor Carrillo",
+      "en": "Monsenor Carrillo",
+      "slug": "monsenor-carrillo-ve211806"
+    },
+    "code": {
+      "id": "VE211806",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.286",
+      "lon": "-70.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211807",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tres Esquinas",
+      "en": "Tres Esquinas",
+      "slug": "tres-esquinas-ve211807"
+    },
+    "code": {
+      "id": "VE211807",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2118",
+      "level": 2,
+      "name": {
+        "local": "Trujillo",
+        "en": "Trujillo",
+        "slug": "trujillo-ve2118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2118",
+        "level": 2,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve2118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.412",
+      "lon": "-70.466"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE170201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Arismendi",
+      "en": "Capital Arismendi",
+      "slug": "capital-arismendi-ve170201"
+    },
+    "code": {
+      "id": "VE170201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1702",
+      "level": 2,
+      "name": {
+        "local": "Arismendi",
+        "en": "Arismendi",
+        "slug": "arismendi-ve1702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE17",
+        "level": 1,
+        "name": {
+          "local": "Nueva Esparta",
+          "en": "Nueva Esparta",
+          "slug": "nueva-esparta-ve17"
+        }
+      },
+      {
+        "id": "VE1702",
+        "level": 2,
+        "name": {
+          "local": "Arismendi",
+          "en": "Arismendi",
+          "slug": "arismendi-ve1702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.03",
+      "lon": "-63.856"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

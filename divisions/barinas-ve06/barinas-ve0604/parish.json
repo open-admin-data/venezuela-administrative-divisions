@@ -1,0 +1,758 @@
+[
+  {
+    "id": "VE060402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alfredo Arvelo Larriva",
+      "en": "Alfredo Arvelo Larriva",
+      "slug": "alfredo-arvelo-larriva-ve060402"
+    },
+    "code": {
+      "id": "VE060402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.699",
+      "lon": "-70.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060411",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alto Barinas",
+      "en": "Alto Barinas",
+      "slug": "alto-barinas-ve060411"
+    },
+    "code": {
+      "id": "VE060411",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.522",
+      "lon": "-70.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Barinas",
+      "en": "Barinas",
+      "slug": "barinas-ve060401"
+    },
+    "code": {
+      "id": "VE060401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.634",
+      "lon": "-70.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060409",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Corazón de Jesús",
+      "en": "Corazon de Jesus",
+      "slug": "corazon-de-jesus-ve060409"
+    },
+    "code": {
+      "id": "VE060409",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.589",
+      "lon": "-70.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060414",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Dominga Ortiz de Páez",
+      "en": "Dominga Ortiz de Paez",
+      "slug": "dominga-ortiz-de-paez-ve060414"
+    },
+    "code": {
+      "id": "VE060414",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.567",
+      "lon": "-70.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060408",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Don Rómulo Betancourt",
+      "en": "Don Romulo Betancourt",
+      "slug": "don-romulo-betancourt-ve060408"
+    },
+    "code": {
+      "id": "VE060408",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.656",
+      "lon": "-70.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060407",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Carmen",
+      "en": "El Carmen",
+      "slug": "el-carmen-ve060407"
+    },
+    "code": {
+      "id": "VE060407",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.627",
+      "lon": "-70.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060413",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Antonio Rodríguez Domínguez",
+      "en": "Juan Antonio Rodriguez Dominguez",
+      "slug": "juan-antonio-rodriguez-dominguez-ve060413"
+    },
+    "code": {
+      "id": "VE060413",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.505",
+      "lon": "-70.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060412",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Palacio Fajardo",
+      "en": "Manuel Palacio Fajardo",
+      "slug": "manuel-palacio-fajardo-ve060412"
+    },
+    "code": {
+      "id": "VE060412",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.565",
+      "lon": "-70.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060410",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ramón Ignacio Méndez",
+      "en": "Ramon Ignacio Mendez",
+      "slug": "ramon-ignacio-mendez-ve060410"
+    },
+    "code": {
+      "id": "VE060410",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.578",
+      "lon": "-70.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Silvestre",
+      "en": "San Silvestre",
+      "slug": "san-silvestre-ve060403"
+    },
+    "code": {
+      "id": "VE060403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.195",
+      "lon": "-70.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Inés",
+      "en": "Santa Ines",
+      "slug": "santa-ines-ve060404"
+    },
+    "code": {
+      "id": "VE060404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.246",
+      "lon": "-69.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Lucia",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-ve060405"
+    },
+    "code": {
+      "id": "VE060405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.081",
+      "lon": "-69.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Torunos",
+      "en": "Torunos",
+      "slug": "torunos-ve060406"
+    },
+    "code": {
+      "id": "VE060406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0604",
+      "level": 2,
+      "name": {
+        "local": "Barinas",
+        "en": "Barinas",
+        "slug": "barinas-ve0604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0604",
+        "level": 2,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve0604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.4",
+      "lon": "-70.084"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

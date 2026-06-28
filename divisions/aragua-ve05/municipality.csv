@@ -1,0 +1,19 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE0501,Bolívar,Bolivar,bolivar-ve0501,VE0501,1,10.25,-67.408
+VE0502,Camatagua,Camatagua,camatagua-ve0502,VE0502,2,9.823,-66.902
+VE0516,Ezequiel Zamora,Ezequiel Zamora,ezequiel-zamora-ve0516,VE0516,5,10.036,-67.493
+VE0517,Francisco Linares Alcántara,Francisco Linares Alcantara,francisco-linares-alcantara-ve0517,VE0517,3,10.201,-67.578
+VE0503,Girardot,Girardot,girardot-ve0503,VE0503,8,10.359,-67.584
+VE0504,José Ángel Lamas,Jose Angel Lamas,jose-angel-lamas-ve0504,VE0504,1,10.16,-67.507
+VE0505,José Félix Ribas,Jose Felix Ribas,jose-felix-ribas-ve0505,VE0505,5,10.214,-67.342
+VE0506,José Rafael Revenga,Jose Rafael Revenga,jose-rafael-revenga-ve0506,VE0506,1,10.264,-67.247
+VE0507,Libertador,Libertador,libertador-ve0507,VE0507,2,10.17,-67.569
+VE0508,Mario Briceño Iragorri,Mario Briceno Iragorri,mario-briceno-iragorri-ve0508,VE0508,2,10.314,-67.637
+VE0518,Ocumare de la Costa de Oro,Ocumare de la Costa de Oro,ocumare-de-la-costa-de-oro-ve0518,VE0518,1,10.416,-67.756
+VE0509,San Casimiro,San Casimiro,san-casimiro-ve0509,VE0509,4,9.978,-66.903
+VE0510,San Sebastián,San Sebastian,san-sebastian-ve0510,VE0510,1,9.966,-67.201
+VE0511,Santiago Mariño,Santiago Marino,santiago-marino-ve0511,VE0511,5,10.361,-67.48
+VE0512,Santos Michelena,Santos Michelena,santos-michelena-ve0512,VE0512,2,10.192,-67.155
+VE0513,Sucre,Sucre,sucre-ve0513,VE0513,2,10.16,-67.449
+VE0514,Tovar,Tovar,tovar-ve0514,VE0514,1,10.425,-67.391
+VE0515,Urdaneta,Urdaneta,urdaneta-ve0515,VE0515,4,9.617,-66.694

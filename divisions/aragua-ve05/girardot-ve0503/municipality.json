@@ -1,0 +1,47 @@
+{
+  "id": "VE0503",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Girardot",
+    "en": "Girardot",
+    "slug": "girardot-ve0503"
+  },
+  "code": {
+    "id": "VE0503",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.359",
+    "lon": "-67.584"
+  },
+  "metadata": {},
+  "source": {}
+}

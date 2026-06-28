@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE190902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Campo Elías",
+      "en": "Campo Elias",
+      "slug": "campo-elias-ve190902"
+    },
+    "code": {
+      "id": "VE190902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1909",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1909"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1909",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1909"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.545",
+      "lon": "-62.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tunapuy",
+      "en": "Tunapuy",
+      "slug": "tunapuy-ve190901"
+    },
+    "code": {
+      "id": "VE190901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1909",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1909"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1909",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1909"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.515",
+      "lon": "-63"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE190801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Araya",
+      "en": "Araya",
+      "slug": "araya-ve190801"
+    },
+    "code": {
+      "id": "VE190801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1908",
+      "level": 2,
+      "name": {
+        "local": "Cruz Salmerón Acosta",
+        "en": "Cruz Salmeron Acosta",
+        "slug": "cruz-salmeron-acosta-ve1908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1908",
+        "level": 2,
+        "name": {
+          "local": "Cruz Salmerón Acosta",
+          "en": "Cruz Salmeron Acosta",
+          "slug": "cruz-salmeron-acosta-ve1908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.601",
+      "lon": "-64.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chacopata",
+      "en": "Chacopata",
+      "slug": "chacopata-ve190802"
+    },
+    "code": {
+      "id": "VE190802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1908",
+      "level": 2,
+      "name": {
+        "local": "Cruz Salmerón Acosta",
+        "en": "Cruz Salmeron Acosta",
+        "slug": "cruz-salmeron-acosta-ve1908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1908",
+        "level": 2,
+        "name": {
+          "local": "Cruz Salmerón Acosta",
+          "en": "Cruz Salmeron Acosta",
+          "slug": "cruz-salmeron-acosta-ve1908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.618",
+      "lon": "-63.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manicuare",
+      "en": "Manicuare",
+      "slug": "manicuare-ve190803"
+    },
+    "code": {
+      "id": "VE190803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1908",
+      "level": 2,
+      "name": {
+        "local": "Cruz Salmerón Acosta",
+        "en": "Cruz Salmeron Acosta",
+        "slug": "cruz-salmeron-acosta-ve1908"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1908",
+        "level": 2,
+        "name": {
+          "local": "Cruz Salmerón Acosta",
+          "en": "Cruz Salmeron Acosta",
+          "slug": "cruz-salmeron-acosta-ve1908"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.56",
+      "lon": "-64.212"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

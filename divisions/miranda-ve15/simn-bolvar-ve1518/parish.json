@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE151802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Antonio de Yare",
+      "en": "San Antonio de Yare",
+      "slug": "san-antonio-de-yare-ve151802"
+    },
+    "code": {
+      "id": "VE151802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1518",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simón Bolívar",
+        "slug": "simn-bolvar-ve1518"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1518",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simón Bolívar",
+          "slug": "simn-bolvar-ve1518"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.234",
+      "lon": "-66.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Francisco de Yare",
+      "en": "San Francisco de Yare",
+      "slug": "san-francisco-de-yare-ve151801"
+    },
+    "code": {
+      "id": "VE151801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1518",
+      "level": 2,
+      "name": {
+        "local": "Simón Bolívar",
+        "en": "Simón Bolívar",
+        "slug": "simn-bolvar-ve1518"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1518",
+        "level": 2,
+        "name": {
+          "local": "Simón Bolívar",
+          "en": "Simón Bolívar",
+          "slug": "simn-bolvar-ve1518"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.172",
+      "lon": "-66.726"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

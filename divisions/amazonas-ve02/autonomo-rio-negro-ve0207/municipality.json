@@ -1,0 +1,47 @@
+{
+  "id": "VE0207",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Autónomo Rio Negro",
+    "en": "Autonomo Rio Negro",
+    "slug": "autonomo-rio-negro-ve0207"
+  },
+  "code": {
+    "id": "VE0207",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "1.76",
+    "lon": "-66.245"
+  },
+  "metadata": {},
+  "source": {}
+}

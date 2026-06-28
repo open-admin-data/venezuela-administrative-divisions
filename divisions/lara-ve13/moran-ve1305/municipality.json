@@ -1,0 +1,47 @@
+{
+  "id": "VE1305",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Moran",
+    "en": "Moran",
+    "slug": "moran-ve1305"
+  },
+  "code": {
+    "id": "VE1305",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE13",
+    "level": 1,
+    "name": {
+      "local": "Lara",
+      "en": "Lara",
+      "slug": "lara-ve13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE13",
+      "level": 1,
+      "name": {
+        "local": "Lara",
+        "en": "Lara",
+        "slug": "lara-ve13"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.708",
+    "lon": "-69.875"
+  },
+  "metadata": {},
+  "source": {}
+}

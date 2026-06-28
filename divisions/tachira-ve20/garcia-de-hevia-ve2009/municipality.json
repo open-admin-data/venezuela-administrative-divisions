@@ -1,0 +1,47 @@
+{
+  "id": "VE2009",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "García de Hevia",
+    "en": "Garcia de Hevia",
+    "slug": "garcia-de-hevia-ve2009"
+  },
+  "code": {
+    "id": "VE2009",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE20",
+    "level": 1,
+    "name": {
+      "local": "Táchira",
+      "en": "Tachira",
+      "slug": "tachira-ve20"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE20",
+      "level": 1,
+      "name": {
+        "local": "Táchira",
+        "en": "Tachira",
+        "slug": "tachira-ve20"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.332",
+    "lon": "-72.262"
+  },
+  "metadata": {},
+  "source": {}
+}

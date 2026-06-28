@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE160701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Libertador",
+      "en": "Capital Libertador",
+      "slug": "capital-libertador-ve160701"
+    },
+    "code": {
+      "id": "VE160701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1607",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1607",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.001",
+      "lon": "-62.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Chaguaramas",
+      "en": "Chaguaramas",
+      "slug": "chaguaramas-ve160702"
+    },
+    "code": {
+      "id": "VE160702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1607",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1607",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.654",
+      "lon": "-62.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Alhuacas",
+      "en": "Las Alhuacas",
+      "slug": "las-alhuacas-ve160703"
+    },
+    "code": {
+      "id": "VE160703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1607",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1607",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.217",
+      "lon": "-62.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tabasca",
+      "en": "Tabasca",
+      "slug": "tabasca-ve160704"
+    },
+    "code": {
+      "id": "VE160704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1607",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve1607"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1607",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve1607"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.181",
+      "lon": "-62.366"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

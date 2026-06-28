@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE230101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Isla de Toas",
+      "en": "Isla de Toas",
+      "slug": "isla-de-toas-ve230101"
+    },
+    "code": {
+      "id": "VE230101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2301",
+      "level": 2,
+      "name": {
+        "local": "Almirante Padilla",
+        "en": "Almirante Padilla",
+        "slug": "almirante-padilla-ve2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2301",
+        "level": 2,
+        "name": {
+          "local": "Almirante Padilla",
+          "en": "Almirante Padilla",
+          "slug": "almirante-padilla-ve2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.958",
+      "lon": "-71.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve230102"
+    },
+    "code": {
+      "id": "VE230102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2301",
+      "level": 2,
+      "name": {
+        "local": "Almirante Padilla",
+        "en": "Almirante Padilla",
+        "slug": "almirante-padilla-ve2301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2301",
+        "level": 2,
+        "name": {
+          "local": "Almirante Padilla",
+          "en": "Almirante Padilla",
+          "slug": "almirante-padilla-ve2301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.055",
+      "lon": "-71.76"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+# La Guaira — Venezuela Administrative Divisions
+
+> 1 municipalitys, 11 parishs
+> Code: VE24
+> Coordinates: 10.509, -67.236
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Vargas
+
+Code: VE2401, Coordinates: 10.509, -67.236
+Parishs: 11
+
+#### Caraballeda
+
+Code: VE240101, Coordinates: 10.58, -66.825
+
+#### Carayaca
+
+Code: VE240102, Coordinates: 10.484, -67.246
+
+#### Carlos Soublette
+
+Code: VE240111, Coordinates: 10.576, -66.97
+
+#### Caruao
+
+Code: VE240103, Coordinates: 10.578, -66.424
+
+#### Catia la Mar
+
+Code: VE240104, Coordinates: 10.579, -67.053
+
+#### El Junko
+
+Code: VE240105, Coordinates: 10.482, -67.079
+
+#### La Guaira
+
+Code: VE240106, Coordinates: 10.584, -66.925
+
+#### Macuto
+
+Code: VE240107, Coordinates: 10.577, -66.889
+
+#### Maiquetía (Maiquetia)
+
+Code: VE240108, Coordinates: 10.577, -66.95
+
+#### Naiguata
+
+Code: VE240109, Coordinates: 10.583, -66.662
+
+#### Urimare
+
+Code: VE240110, Coordinates: 10.584, -66.998
+

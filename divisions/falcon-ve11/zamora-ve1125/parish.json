@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE112502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Ciénaga",
+      "en": "La Cienaga",
+      "slug": "la-cienaga-ve112502"
+    },
+    "code": {
+      "id": "VE112502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1125",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1125",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.453",
+      "lon": "-69.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Soledad",
+      "en": "La Soledad",
+      "slug": "la-soledad-ve112503"
+    },
+    "code": {
+      "id": "VE112503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1125",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1125",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.4",
+      "lon": "-69.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pueblo Cumarebo",
+      "en": "Pueblo Cumarebo",
+      "slug": "pueblo-cumarebo-ve112504"
+    },
+    "code": {
+      "id": "VE112504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1125",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1125",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.437",
+      "lon": "-69.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Puerto Cumarebo",
+      "en": "Puerto Cumarebo",
+      "slug": "puerto-cumarebo-ve112501"
+    },
+    "code": {
+      "id": "VE112501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1125",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1125",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.416",
+      "lon": "-69.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Zazarida",
+      "en": "Zazarida",
+      "slug": "zazarida-ve112505"
+    },
+    "code": {
+      "id": "VE112505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1125",
+      "level": 2,
+      "name": {
+        "local": "Zamora",
+        "en": "Zamora",
+        "slug": "zamora-ve1125"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1125",
+        "level": 2,
+        "name": {
+          "local": "Zamora",
+          "en": "Zamora",
+          "slug": "zamora-ve1125"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.242",
+      "lon": "-69.315"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE020502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Comunidad",
+      "en": "Comunidad",
+      "slug": "comunidad-ve020502"
+    },
+    "code": {
+      "id": "VE020502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0205",
+      "level": 2,
+      "name": {
+        "local": "Autónomo Maroa",
+        "en": "Autonomo Maroa",
+        "slug": "autonomo-maroa-ve0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE02",
+        "level": 1,
+        "name": {
+          "local": "Amazonas",
+          "en": "Amazonas",
+          "slug": "amazonas-ve02"
+        }
+      },
+      {
+        "id": "VE0205",
+        "level": 2,
+        "name": {
+          "local": "Autónomo Maroa",
+          "en": "Autonomo Maroa",
+          "slug": "autonomo-maroa-ve0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "2.614",
+      "lon": "-66.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

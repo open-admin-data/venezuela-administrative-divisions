@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE231502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Alta Guajira",
+      "en": "Alta Guajira",
+      "slug": "alta-guajira-ve231502"
+    },
+    "code": {
+      "id": "VE231502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2315",
+      "level": 2,
+      "name": {
+        "local": "Indígena Bolivariano Guajira",
+        "en": "Indigena Bolivariano Guajira",
+        "slug": "indigena-bolivariano-guajira-ve2315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2315",
+        "level": 2,
+        "name": {
+          "local": "Indígena Bolivariano Guajira",
+          "en": "Indigena Bolivariano Guajira",
+          "slug": "indigena-bolivariano-guajira-ve2315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.632",
+      "lon": "-71.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Elías Sánchez Rubio",
+      "en": "Elias Sanchez Rubio",
+      "slug": "elias-sanchez-rubio-ve231503"
+    },
+    "code": {
+      "id": "VE231503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2315",
+      "level": 2,
+      "name": {
+        "local": "Indígena Bolivariano Guajira",
+        "en": "Indigena Bolivariano Guajira",
+        "slug": "indigena-bolivariano-guajira-ve2315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2315",
+        "level": 2,
+        "name": {
+          "local": "Indígena Bolivariano Guajira",
+          "en": "Indigena Bolivariano Guajira",
+          "slug": "indigena-bolivariano-guajira-ve2315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.112",
+      "lon": "-72.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guajira",
+      "en": "Guajira",
+      "slug": "guajira-ve231504"
+    },
+    "code": {
+      "id": "VE231504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2315",
+      "level": 2,
+      "name": {
+        "local": "Indígena Bolivariano Guajira",
+        "en": "Indigena Bolivariano Guajira",
+        "slug": "indigena-bolivariano-guajira-ve2315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2315",
+        "level": 2,
+        "name": {
+          "local": "Indígena Bolivariano Guajira",
+          "en": "Indigena Bolivariano Guajira",
+          "slug": "indigena-bolivariano-guajira-ve2315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.309",
+      "lon": "-72.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sinamaica",
+      "en": "Sinamaica",
+      "slug": "sinamaica-ve231501"
+    },
+    "code": {
+      "id": "VE231501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2315",
+      "level": 2,
+      "name": {
+        "local": "Indígena Bolivariano Guajira",
+        "en": "Indigena Bolivariano Guajira",
+        "slug": "indigena-bolivariano-guajira-ve2315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2315",
+        "level": 2,
+        "name": {
+          "local": "Indígena Bolivariano Guajira",
+          "en": "Indigena Bolivariano Guajira",
+          "slug": "indigena-bolivariano-guajira-ve2315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.113",
+      "lon": "-71.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

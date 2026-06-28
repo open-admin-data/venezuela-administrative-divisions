@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE061002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Dolores",
+      "en": "Dolores",
+      "slug": "dolores-ve061002"
+    },
+    "code": {
+      "id": "VE061002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0610",
+      "level": 2,
+      "name": {
+        "local": "Rojas",
+        "en": "Rojas",
+        "slug": "rojas-ve0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0610",
+        "level": 2,
+        "name": {
+          "local": "Rojas",
+          "en": "Rojas",
+          "slug": "rojas-ve0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.312",
+      "lon": "-69.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve061001"
+    },
+    "code": {
+      "id": "VE061001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0610",
+      "level": 2,
+      "name": {
+        "local": "Rojas",
+        "en": "Rojas",
+        "slug": "rojas-ve0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0610",
+        "level": 2,
+        "name": {
+          "local": "Rojas",
+          "en": "Rojas",
+          "slug": "rojas-ve0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.379",
+      "lon": "-69.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Palacios Fajardo",
+      "en": "Palacios Fajardo",
+      "slug": "palacios-fajardo-ve061003"
+    },
+    "code": {
+      "id": "VE061003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0610",
+      "level": 2,
+      "name": {
+        "local": "Rojas",
+        "en": "Rojas",
+        "slug": "rojas-ve0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0610",
+        "level": 2,
+        "name": {
+          "local": "Rojas",
+          "en": "Rojas",
+          "slug": "rojas-ve0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.628",
+      "lon": "-69.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-ve061004"
+    },
+    "code": {
+      "id": "VE061004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0610",
+      "level": 2,
+      "name": {
+        "local": "Rojas",
+        "en": "Rojas",
+        "slug": "rojas-ve0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0610",
+        "level": 2,
+        "name": {
+          "local": "Rojas",
+          "en": "Rojas",
+          "slug": "rojas-ve0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.469",
+      "lon": "-69.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE061005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Simón Rodríguez",
+      "en": "Simon Rodriguez",
+      "slug": "simon-rodriguez-ve061005"
+    },
+    "code": {
+      "id": "VE061005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0610",
+      "level": 2,
+      "name": {
+        "local": "Rojas",
+        "en": "Rojas",
+        "slug": "rojas-ve0610"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0610",
+        "level": 2,
+        "name": {
+          "local": "Rojas",
+          "en": "Rojas",
+          "slug": "rojas-ve0610"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.629",
+      "lon": "-69.582"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

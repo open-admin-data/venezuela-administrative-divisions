@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE230401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Encontrados",
+      "en": "Encontrados",
+      "slug": "encontrados-ve230401"
+    },
+    "code": {
+      "id": "VE230401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2304",
+      "level": 2,
+      "name": {
+        "local": "Catatumbo",
+        "en": "Catatumbo",
+        "slug": "catatumbo-ve2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2304",
+        "level": 2,
+        "name": {
+          "local": "Catatumbo",
+          "en": "Catatumbo",
+          "slug": "catatumbo-ve2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.213",
+      "lon": "-72.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Udon Perez",
+      "en": "Udon Perez",
+      "slug": "udon-perez-ve230402"
+    },
+    "code": {
+      "id": "VE230402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2304",
+      "level": 2,
+      "name": {
+        "local": "Catatumbo",
+        "en": "Catatumbo",
+        "slug": "catatumbo-ve2304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2304",
+        "level": 2,
+        "name": {
+          "local": "Catatumbo",
+          "en": "Catatumbo",
+          "slug": "catatumbo-ve2304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.604",
+      "lon": "-72.303"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE181101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital San Rafael de Onoto",
+      "en": "Capital San Rafael de Onoto",
+      "slug": "capital-san-rafael-de-onoto-ve181101"
+    },
+    "code": {
+      "id": "VE181101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1811",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Onoto",
+        "en": "San Rafael de Onoto",
+        "slug": "san-rafael-de-onoto-ve1811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1811",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Onoto",
+          "en": "San Rafael de Onoto",
+          "slug": "san-rafael-de-onoto-ve1811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.703",
+      "lon": "-69.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-ve181102"
+    },
+    "code": {
+      "id": "VE181102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1811",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Onoto",
+        "en": "San Rafael de Onoto",
+        "slug": "san-rafael-de-onoto-ve1811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1811",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Onoto",
+          "en": "San Rafael de Onoto",
+          "slug": "san-rafael-de-onoto-ve1811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.587",
+      "lon": "-68.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE181103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Thermo Morles",
+      "en": "Thermo Morles",
+      "slug": "thermo-morles-ve181103"
+    },
+    "code": {
+      "id": "VE181103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1811",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Onoto",
+        "en": "San Rafael de Onoto",
+        "slug": "san-rafael-de-onoto-ve1811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1811",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Onoto",
+          "en": "San Rafael de Onoto",
+          "slug": "san-rafael-de-onoto-ve1811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.626",
+      "lon": "-68.981"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

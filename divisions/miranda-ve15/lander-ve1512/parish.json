@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE151202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Democracia",
+      "en": "La Democracia",
+      "slug": "la-democracia-ve151202"
+    },
+    "code": {
+      "id": "VE151202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1512",
+      "level": 2,
+      "name": {
+        "local": "Lander",
+        "en": "Lander",
+        "slug": "lander-ve1512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1512",
+        "level": 2,
+        "name": {
+          "local": "Lander",
+          "en": "Lander",
+          "slug": "lander-ve1512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.035",
+      "lon": "-66.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ocumare del Tuy",
+      "en": "Ocumare del Tuy",
+      "slug": "ocumare-del-tuy-ve151201"
+    },
+    "code": {
+      "id": "VE151201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1512",
+      "level": 2,
+      "name": {
+        "local": "Lander",
+        "en": "Lander",
+        "slug": "lander-ve1512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1512",
+        "level": 2,
+        "name": {
+          "local": "Lander",
+          "en": "Lander",
+          "slug": "lander-ve1512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.095",
+      "lon": "-66.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Barbará",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ve151203"
+    },
+    "code": {
+      "id": "VE151203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1512",
+      "level": 2,
+      "name": {
+        "local": "Lander",
+        "en": "Lander",
+        "slug": "lander-ve1512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1512",
+        "level": 2,
+        "name": {
+          "local": "Lander",
+          "en": "Lander",
+          "slug": "lander-ve1512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.158",
+      "lon": "-66.818"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

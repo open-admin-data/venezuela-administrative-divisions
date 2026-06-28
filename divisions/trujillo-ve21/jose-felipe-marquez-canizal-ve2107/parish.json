@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE210702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antonio José de Sucre",
+      "en": "Antonio Jose de Sucre",
+      "slug": "antonio-jose-de-sucre-ve210702"
+    },
+    "code": {
+      "id": "VE210702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2107",
+      "level": 2,
+      "name": {
+        "local": "José Felipe Márquez Cañizal",
+        "en": "Jose Felipe Marquez Canizal",
+        "slug": "jose-felipe-marquez-canizal-ve2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2107",
+        "level": 2,
+        "name": {
+          "local": "José Felipe Márquez Cañizal",
+          "en": "Jose Felipe Marquez Canizal",
+          "slug": "jose-felipe-marquez-canizal-ve2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.758",
+      "lon": "-70.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Socorro",
+      "en": "El Socorro",
+      "slug": "el-socorro-ve210701"
+    },
+    "code": {
+      "id": "VE210701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2107",
+      "level": 2,
+      "name": {
+        "local": "José Felipe Márquez Cañizal",
+        "en": "Jose Felipe Marquez Canizal",
+        "slug": "jose-felipe-marquez-canizal-ve2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2107",
+        "level": 2,
+        "name": {
+          "local": "José Felipe Márquez Cañizal",
+          "en": "Jose Felipe Marquez Canizal",
+          "slug": "jose-felipe-marquez-canizal-ve2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.818",
+      "lon": "-70.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Caprichos",
+      "en": "Los Caprichos",
+      "slug": "los-caprichos-ve210703"
+    },
+    "code": {
+      "id": "VE210703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2107",
+      "level": 2,
+      "name": {
+        "local": "José Felipe Márquez Cañizal",
+        "en": "Jose Felipe Marquez Canizal",
+        "slug": "jose-felipe-marquez-canizal-ve2107"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2107",
+        "level": 2,
+        "name": {
+          "local": "José Felipe Márquez Cañizal",
+          "en": "Jose Felipe Marquez Canizal",
+          "slug": "jose-felipe-marquez-canizal-ve2107"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.925",
+      "lon": "-70.618"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

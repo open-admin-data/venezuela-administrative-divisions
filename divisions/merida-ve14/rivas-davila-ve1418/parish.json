@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE141801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Rivas Dávila",
+      "en": "Capital Rivas Davila",
+      "slug": "capital-rivas-davila-ve141801"
+    },
+    "code": {
+      "id": "VE141801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1418",
+      "level": 2,
+      "name": {
+        "local": "Rivas Dávila",
+        "en": "Rivas Davila",
+        "slug": "rivas-davila-ve1418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1418",
+        "level": 2,
+        "name": {
+          "local": "Rivas Dávila",
+          "en": "Rivas Davila",
+          "slug": "rivas-davila-ve1418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.239",
+      "lon": "-71.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Gerónimo Maldonado",
+      "en": "Geronimo Maldonado",
+      "slug": "geronimo-maldonado-ve141802"
+    },
+    "code": {
+      "id": "VE141802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1418",
+      "level": 2,
+      "name": {
+        "local": "Rivas Dávila",
+        "en": "Rivas Davila",
+        "slug": "rivas-davila-ve1418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1418",
+        "level": 2,
+        "name": {
+          "local": "Rivas Dávila",
+          "en": "Rivas Davila",
+          "slug": "rivas-davila-ve1418"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.274",
+      "lon": "-71.781"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

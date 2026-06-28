@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE231802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Mene",
+      "en": "El Mene",
+      "slug": "el-mene-ve231802"
+    },
+    "code": {
+      "id": "VE231802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2318",
+      "level": 2,
+      "name": {
+        "local": "Santa Rita",
+        "en": "Santa Rita",
+        "slug": "santa-rita-ve2318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2318",
+        "level": 2,
+        "name": {
+          "local": "Santa Rita",
+          "en": "Santa Rita",
+          "slug": "santa-rita-ve2318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.471",
+      "lon": "-71.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231803",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Cenovio Urribarri",
+      "en": "Jose Cenovio Urribarri",
+      "slug": "jose-cenovio-urribarri-ve231803"
+    },
+    "code": {
+      "id": "VE231803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2318",
+      "level": 2,
+      "name": {
+        "local": "Santa Rita",
+        "en": "Santa Rita",
+        "slug": "santa-rita-ve2318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2318",
+        "level": 2,
+        "name": {
+          "local": "Santa Rita",
+          "en": "Santa Rita",
+          "slug": "santa-rita-ve2318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.584",
+      "lon": "-71.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231804",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pedro Lucas Urribarri",
+      "en": "Pedro Lucas Urribarri",
+      "slug": "pedro-lucas-urribarri-ve231804"
+    },
+    "code": {
+      "id": "VE231804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2318",
+      "level": 2,
+      "name": {
+        "local": "Santa Rita",
+        "en": "Santa Rita",
+        "slug": "santa-rita-ve2318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2318",
+        "level": 2,
+        "name": {
+          "local": "Santa Rita",
+          "en": "Santa Rita",
+          "slug": "santa-rita-ve2318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.532",
+      "lon": "-71.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE231801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rita",
+      "en": "Santa Rita",
+      "slug": "santa-rita-ve231801"
+    },
+    "code": {
+      "id": "VE231801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2318",
+      "level": 2,
+      "name": {
+        "local": "Santa Rita",
+        "en": "Santa Rita",
+        "slug": "santa-rita-ve2318"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2318",
+        "level": 2,
+        "name": {
+          "local": "Santa Rita",
+          "en": "Santa Rita",
+          "slug": "santa-rita-ve2318"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.539",
+      "lon": "-71.468"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

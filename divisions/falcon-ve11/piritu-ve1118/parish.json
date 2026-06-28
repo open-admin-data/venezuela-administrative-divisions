@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE111801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Piritu",
+      "en": "Piritu",
+      "slug": "piritu-ve111801"
+    },
+    "code": {
+      "id": "VE111801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1118",
+      "level": 2,
+      "name": {
+        "local": "Piritu",
+        "en": "Piritu",
+        "slug": "piritu-ve1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1118",
+        "level": 2,
+        "name": {
+          "local": "Piritu",
+          "en": "Piritu",
+          "slug": "piritu-ve1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.344",
+      "lon": "-69.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE111802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de la Costa",
+      "en": "San Jose de la Costa",
+      "slug": "san-jose-de-la-costa-ve111802"
+    },
+    "code": {
+      "id": "VE111802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1118",
+      "level": 2,
+      "name": {
+        "local": "Piritu",
+        "en": "Piritu",
+        "slug": "piritu-ve1118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1118",
+        "level": 2,
+        "name": {
+          "local": "Piritu",
+          "en": "Piritu",
+          "slug": "piritu-ve1118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.339",
+      "lon": "-68.869"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

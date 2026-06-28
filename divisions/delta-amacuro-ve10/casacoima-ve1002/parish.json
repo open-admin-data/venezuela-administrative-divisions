@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE100202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cinco de Julio",
+      "en": "Cinco de Julio",
+      "slug": "cinco-de-julio-ve100202"
+    },
+    "code": {
+      "id": "VE100202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1002",
+      "level": 2,
+      "name": {
+        "local": "Casacoima",
+        "en": "Casacoima",
+        "slug": "casacoima-ve1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1002",
+        "level": 2,
+        "name": {
+          "local": "Casacoima",
+          "en": "Casacoima",
+          "slug": "casacoima-ve1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.424",
+      "lon": "-62.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Imataca",
+      "en": "Imataca",
+      "slug": "imataca-ve100201"
+    },
+    "code": {
+      "id": "VE100201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1002",
+      "level": 2,
+      "name": {
+        "local": "Casacoima",
+        "en": "Casacoima",
+        "slug": "casacoima-ve1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1002",
+        "level": 2,
+        "name": {
+          "local": "Casacoima",
+          "en": "Casacoima",
+          "slug": "casacoima-ve1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.388",
+      "lon": "-62.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100203",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Juan Bautista Arismendi",
+      "en": "Juan Bautista Arismendi",
+      "slug": "juan-bautista-arismendi-ve100203"
+    },
+    "code": {
+      "id": "VE100203",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1002",
+      "level": 2,
+      "name": {
+        "local": "Casacoima",
+        "en": "Casacoima",
+        "slug": "casacoima-ve1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1002",
+        "level": 2,
+        "name": {
+          "local": "Casacoima",
+          "en": "Casacoima",
+          "slug": "casacoima-ve1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.537",
+      "lon": "-62.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100204",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Manuel Piar",
+      "en": "Manuel Piar",
+      "slug": "manuel-piar-ve100204"
+    },
+    "code": {
+      "id": "VE100204",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1002",
+      "level": 2,
+      "name": {
+        "local": "Casacoima",
+        "en": "Casacoima",
+        "slug": "casacoima-ve1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1002",
+        "level": 2,
+        "name": {
+          "local": "Casacoima",
+          "en": "Casacoima",
+          "slug": "casacoima-ve1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.424",
+      "lon": "-62.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE100205",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rómulo Gallegos",
+      "en": "Romulo Gallegos",
+      "slug": "romulo-gallegos-ve100205"
+    },
+    "code": {
+      "id": "VE100205",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1002",
+      "level": 2,
+      "name": {
+        "local": "Casacoima",
+        "en": "Casacoima",
+        "slug": "casacoima-ve1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE10",
+        "level": 1,
+        "name": {
+          "local": "Delta Amacuro",
+          "en": "Delta Amacuro",
+          "slug": "delta-amacuro-ve10"
+        }
+      },
+      {
+        "id": "VE1002",
+        "level": 2,
+        "name": {
+          "local": "Casacoima",
+          "en": "Casacoima",
+          "slug": "casacoima-ve1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.56",
+      "lon": "-61.827"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

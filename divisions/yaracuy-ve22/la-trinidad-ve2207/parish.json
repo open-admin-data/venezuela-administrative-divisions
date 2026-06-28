@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE220701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Trinidad",
+      "en": "La Trinidad",
+      "slug": "la-trinidad-ve220701"
+    },
+    "code": {
+      "id": "VE220701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2207",
+      "level": 2,
+      "name": {
+        "local": "La Trinidad",
+        "en": "La Trinidad",
+        "slug": "la-trinidad-ve2207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE22",
+        "level": 1,
+        "name": {
+          "local": "Yaracuy",
+          "en": "Yaracuy",
+          "slug": "yaracuy-ve22"
+        }
+      },
+      {
+        "id": "VE2207",
+        "level": 2,
+        "name": {
+          "local": "La Trinidad",
+          "en": "La Trinidad",
+          "slug": "la-trinidad-ve2207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.235",
+      "lon": "-68.746"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

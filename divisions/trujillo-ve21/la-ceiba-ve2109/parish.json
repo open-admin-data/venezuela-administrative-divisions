@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE210902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Progreso",
+      "en": "El Progreso",
+      "slug": "el-progreso-ve210902"
+    },
+    "code": {
+      "id": "VE210902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2109",
+      "level": 2,
+      "name": {
+        "local": "La Ceiba",
+        "en": "La Ceiba",
+        "slug": "la-ceiba-ve2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2109",
+        "level": 2,
+        "name": {
+          "local": "La Ceiba",
+          "en": "La Ceiba",
+          "slug": "la-ceiba-ve2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.421",
+      "lon": "-70.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Ceiba",
+      "en": "La Ceiba",
+      "slug": "la-ceiba-ve210903"
+    },
+    "code": {
+      "id": "VE210903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2109",
+      "level": 2,
+      "name": {
+        "local": "La Ceiba",
+        "en": "La Ceiba",
+        "slug": "la-ceiba-ve2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2109",
+        "level": 2,
+        "name": {
+          "local": "La Ceiba",
+          "en": "La Ceiba",
+          "slug": "la-ceiba-ve2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.488",
+      "lon": "-71.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Apolonia",
+      "en": "Santa Apolonia",
+      "slug": "santa-apolonia-ve210901"
+    },
+    "code": {
+      "id": "VE210901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2109",
+      "level": 2,
+      "name": {
+        "local": "La Ceiba",
+        "en": "La Ceiba",
+        "slug": "la-ceiba-ve2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2109",
+        "level": 2,
+        "name": {
+          "local": "La Ceiba",
+          "en": "La Ceiba",
+          "slug": "la-ceiba-ve2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.434",
+      "lon": "-71.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE210904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tres de Febrero",
+      "en": "Tres de Febrero",
+      "slug": "tres-de-febrero-ve210904"
+    },
+    "code": {
+      "id": "VE210904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2109",
+      "level": 2,
+      "name": {
+        "local": "La Ceiba",
+        "en": "La Ceiba",
+        "slug": "la-ceiba-ve2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2109",
+        "level": 2,
+        "name": {
+          "local": "La Ceiba",
+          "en": "La Ceiba",
+          "slug": "la-ceiba-ve2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.547",
+      "lon": "-70.956"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

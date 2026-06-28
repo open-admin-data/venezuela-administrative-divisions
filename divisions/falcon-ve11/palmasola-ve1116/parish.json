@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE111601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Palmasola",
+      "en": "Palmasola",
+      "slug": "palmasola-ve111601"
+    },
+    "code": {
+      "id": "VE111601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1116",
+      "level": 2,
+      "name": {
+        "local": "Palmasola",
+        "en": "Palmasola",
+        "slug": "palmasola-ve1116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1116",
+        "level": 2,
+        "name": {
+          "local": "Palmasola",
+          "en": "Palmasola",
+          "slug": "palmasola-ve1116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.671",
+      "lon": "-68.56"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

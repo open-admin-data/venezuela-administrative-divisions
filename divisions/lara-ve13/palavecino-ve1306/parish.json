@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE130603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Viva",
+      "en": "Agua Viva",
+      "slug": "agua-viva-ve130603"
+    },
+    "code": {
+      "id": "VE130603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1306",
+      "level": 2,
+      "name": {
+        "local": "Palavecino",
+        "en": "Palavecino",
+        "slug": "palavecino-ve1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1306",
+        "level": 2,
+        "name": {
+          "local": "Palavecino",
+          "en": "Palavecino",
+          "slug": "palavecino-ve1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.973",
+      "lon": "-69.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Cabudare",
+      "en": "Cabudare",
+      "slug": "cabudare-ve130601"
+    },
+    "code": {
+      "id": "VE130601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1306",
+      "level": 2,
+      "name": {
+        "local": "Palavecino",
+        "en": "Palavecino",
+        "slug": "palavecino-ve1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1306",
+        "level": 2,
+        "name": {
+          "local": "Palavecino",
+          "en": "Palavecino",
+          "slug": "palavecino-ve1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.02",
+      "lon": "-69.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE130602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Gregorio Bastidas",
+      "en": "Jose Gregorio Bastidas",
+      "slug": "jose-gregorio-bastidas-ve130602"
+    },
+    "code": {
+      "id": "VE130602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1306",
+      "level": 2,
+      "name": {
+        "local": "Palavecino",
+        "en": "Palavecino",
+        "slug": "palavecino-ve1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE13",
+        "level": 1,
+        "name": {
+          "local": "Lara",
+          "en": "Lara",
+          "slug": "lara-ve13"
+        }
+      },
+      {
+        "id": "VE1306",
+        "level": 2,
+        "name": {
+          "local": "Palavecino",
+          "en": "Palavecino",
+          "slug": "palavecino-ve1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.971",
+      "lon": "-69.208"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

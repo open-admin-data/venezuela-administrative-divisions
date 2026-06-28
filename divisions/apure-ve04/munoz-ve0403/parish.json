@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE040302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mantecal",
+      "en": "Mantecal",
+      "slug": "mantecal-ve040302"
+    },
+    "code": {
+      "id": "VE040302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0403",
+      "level": 2,
+      "name": {
+        "local": "Muñoz",
+        "en": "Munoz",
+        "slug": "munoz-ve0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0403",
+        "level": 2,
+        "name": {
+          "local": "Muñoz",
+          "en": "Munoz",
+          "slug": "munoz-ve0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.599",
+      "lon": "-69.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Quintero",
+      "en": "Quintero",
+      "slug": "quintero-ve040303"
+    },
+    "code": {
+      "id": "VE040303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0403",
+      "level": 2,
+      "name": {
+        "local": "Muñoz",
+        "en": "Munoz",
+        "slug": "munoz-ve0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0403",
+        "level": 2,
+        "name": {
+          "local": "Muñoz",
+          "en": "Munoz",
+          "slug": "munoz-ve0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.729",
+      "lon": "-69.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rincón Hondo",
+      "en": "Rincon Hondo",
+      "slug": "rincon-hondo-ve040304"
+    },
+    "code": {
+      "id": "VE040304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0403",
+      "level": 2,
+      "name": {
+        "local": "Muñoz",
+        "en": "Munoz",
+        "slug": "munoz-ve0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0403",
+        "level": 2,
+        "name": {
+          "local": "Muñoz",
+          "en": "Munoz",
+          "slug": "munoz-ve0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.305",
+      "lon": "-69.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040305",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Vicente",
+      "en": "San Vicente",
+      "slug": "san-vicente-ve040305"
+    },
+    "code": {
+      "id": "VE040305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0403",
+      "level": 2,
+      "name": {
+        "local": "Muñoz",
+        "en": "Munoz",
+        "slug": "munoz-ve0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0403",
+        "level": 2,
+        "name": {
+          "local": "Muñoz",
+          "en": "Munoz",
+          "slug": "munoz-ve0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.796",
+      "lon": "-69.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Bruzual",
+      "en": "Urbana Bruzual",
+      "slug": "urbana-bruzual-ve040301"
+    },
+    "code": {
+      "id": "VE040301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0403",
+      "level": 2,
+      "name": {
+        "local": "Muñoz",
+        "en": "Munoz",
+        "slug": "munoz-ve0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0403",
+        "level": 2,
+        "name": {
+          "local": "Muñoz",
+          "en": "Munoz",
+          "slug": "munoz-ve0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.872",
+      "lon": "-69.197"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

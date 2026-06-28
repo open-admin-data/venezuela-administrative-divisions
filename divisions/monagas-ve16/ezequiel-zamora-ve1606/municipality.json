@@ -1,0 +1,47 @@
+{
+  "id": "VE1606",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Ezequiel Zamora",
+    "en": "Ezequiel Zamora",
+    "slug": "ezequiel-zamora-ve1606"
+  },
+  "code": {
+    "id": "VE1606",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE16",
+    "level": 1,
+    "name": {
+      "local": "Monagas",
+      "en": "Monagas",
+      "slug": "monagas-ve16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE16",
+      "level": 1,
+      "name": {
+        "local": "Monagas",
+        "en": "Monagas",
+        "slug": "monagas-ve16"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.594",
+    "lon": "-63.707"
+  },
+  "metadata": {},
+  "source": {}
+}

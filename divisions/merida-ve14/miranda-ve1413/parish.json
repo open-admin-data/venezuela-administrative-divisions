@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE141302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Andrés Eloy Blanco",
+      "en": "Andres Eloy Blanco",
+      "slug": "andres-eloy-blanco-ve141302"
+    },
+    "code": {
+      "id": "VE141302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1413",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1413"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1413",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1413"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.927",
+      "lon": "-70.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Miranda",
+      "en": "Capital Miranda",
+      "slug": "capital-miranda-ve141301"
+    },
+    "code": {
+      "id": "VE141301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1413",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1413"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1413",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1413"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.994",
+      "lon": "-70.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Venta",
+      "en": "La Venta",
+      "slug": "la-venta-ve141303"
+    },
+    "code": {
+      "id": "VE141303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1413",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1413"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1413",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1413"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.892",
+      "lon": "-70.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE141304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Piñango",
+      "en": "Pinango",
+      "slug": "pinango-ve141304"
+    },
+    "code": {
+      "id": "VE141304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1413",
+      "level": 2,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve1413"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1413",
+        "level": 2,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve1413"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.009",
+      "lon": "-70.86"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

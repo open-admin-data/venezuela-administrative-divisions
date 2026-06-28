@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE080602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Independencia",
+      "en": "Urbana Independencia",
+      "slug": "urbana-independencia-ve080602"
+    },
+    "code": {
+      "id": "VE080602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0806",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0806",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.975",
+      "lon": "-68.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE080601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Tocuyito",
+      "en": "Urbana Tocuyito",
+      "slug": "urbana-tocuyito-ve080601"
+    },
+    "code": {
+      "id": "VE080601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0806",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0806"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0806",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0806"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.114",
+      "lon": "-68.125"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

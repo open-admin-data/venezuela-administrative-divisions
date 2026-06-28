@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE051105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Alfredo Pacheco Miranda",
+      "en": "No Urbana Alfredo Pacheco Miranda",
+      "slug": "no-urbana-alfredo-pacheco-miranda-ve051105"
+    },
+    "code": {
+      "id": "VE051105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0511",
+      "level": 2,
+      "name": {
+        "local": "Santiago Mariño",
+        "en": "Santiago Marino",
+        "slug": "santiago-marino-ve0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0511",
+        "level": 2,
+        "name": {
+          "local": "Santiago Mariño",
+          "en": "Santiago Marino",
+          "slug": "santiago-marino-ve0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.259",
+      "lon": "-67.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Arévalo Aponte",
+      "en": "No Urbana Arevalo Aponte",
+      "slug": "no-urbana-arevalo-aponte-ve051102"
+    },
+    "code": {
+      "id": "VE051102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0511",
+      "level": 2,
+      "name": {
+        "local": "Santiago Mariño",
+        "en": "Santiago Marino",
+        "slug": "santiago-marino-ve0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0511",
+        "level": 2,
+        "name": {
+          "local": "Santiago Mariño",
+          "en": "Santiago Marino",
+          "slug": "santiago-marino-ve0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.307",
+      "lon": "-67.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Chuao",
+      "en": "No Urbana Chuao",
+      "slug": "no-urbana-chuao-ve051103"
+    },
+    "code": {
+      "id": "VE051103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0511",
+      "level": 2,
+      "name": {
+        "local": "Santiago Mariño",
+        "en": "Santiago Marino",
+        "slug": "santiago-marino-ve0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0511",
+        "level": 2,
+        "name": {
+          "local": "Santiago Mariño",
+          "en": "Santiago Marino",
+          "slug": "santiago-marino-ve0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.442",
+      "lon": "-67.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Samán de Guere",
+      "en": "No Urbana Saman de Guere",
+      "slug": "no-urbana-saman-de-guere-ve051104"
+    },
+    "code": {
+      "id": "VE051104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0511",
+      "level": 2,
+      "name": {
+        "local": "Santiago Mariño",
+        "en": "Santiago Marino",
+        "slug": "santiago-marino-ve0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0511",
+        "level": 2,
+        "name": {
+          "local": "Santiago Mariño",
+          "en": "Santiago Marino",
+          "slug": "santiago-marino-ve0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.226",
+      "lon": "-67.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE051101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santiago Mariño",
+      "en": "Santiago Marino",
+      "slug": "santiago-marino-ve051101"
+    },
+    "code": {
+      "id": "VE051101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0511",
+      "level": 2,
+      "name": {
+        "local": "Santiago Mariño",
+        "en": "Santiago Marino",
+        "slug": "santiago-marino-ve0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0511",
+        "level": 2,
+        "name": {
+          "local": "Santiago Mariño",
+          "en": "Santiago Marino",
+          "slug": "santiago-marino-ve0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.211",
+      "lon": "-67.476"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

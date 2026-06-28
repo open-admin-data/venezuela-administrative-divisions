@@ -1,0 +1,15 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE1801,Agua Blanca,Agua Blanca,agua-blanca-ve1801,VE1801,1,9.604,-69.053
+VE1802,Araure,Araure,araure-ve1802,VE1802,2,9.623,-69.27
+VE1803,Esteller,Esteller,esteller-ve1803,VE1803,2,9.204,-69.189
+VE1804,Guanare,Guanare,guanare-ve1804,VE1804,5,9.15,-69.727
+VE1805,Guanarito,Guanarito,guanarito-ve1805,VE1805,3,8.443,-68.881
+VE1806,Monseñor José Vicente de Und,Monsenor Jose Vicente de Und,monsenor-jose-vicente-de-und-ve1806,VE1806,2,9.462,-69.941
+VE1807,Ospino,Ospino,ospino-ve1807,VE1807,3,9.24,-69.395
+VE1808,Páez,Paez,paez-ve1808,VE1808,4,9.462,-68.984
+VE1809,Papelón,Papelon,papelon-ve1809,VE1809,2,8.864,-69.307
+VE1810,San Genaro de Boconoito,San Genaro de Boconoito,san-genaro-de-boconoito-ve1810,VE1810,2,8.943,-69.993
+VE1811,San Rafael de Onoto,San Rafael de Onoto,san-rafael-de-onoto-ve1811,VE1811,3,9.663,-69.006
+VE1812,Santa Rosalía,Santa Rosalia,santa-rosalia-ve1812,VE1812,2,9.026,-68.987
+VE1813,Sucre,Sucre,sucre-ve1813,VE1813,6,9.296,-70.008
+VE1814,Turen,Turen,turen-ve1814,VE1814,4,9.222,-68.882

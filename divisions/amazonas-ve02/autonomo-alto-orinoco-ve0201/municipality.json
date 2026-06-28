@@ -1,0 +1,47 @@
+{
+  "id": "VE0201",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Autónomo Alto Orinoco",
+    "en": "Autonomo Alto Orinoco",
+    "slug": "autonomo-alto-orinoco-ve0201"
+  },
+  "code": {
+    "id": "VE0201",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE02",
+    "level": 1,
+    "name": {
+      "local": "Amazonas",
+      "en": "Amazonas",
+      "slug": "amazonas-ve02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE02",
+      "level": 1,
+      "name": {
+        "local": "Amazonas",
+        "en": "Amazonas",
+        "slug": "amazonas-ve02"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "2.823",
+    "lon": "-64.937"
+  },
+  "metadata": {},
+  "source": {}
+}

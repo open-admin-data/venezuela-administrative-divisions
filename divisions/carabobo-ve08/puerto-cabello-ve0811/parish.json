@@ -1,0 +1,434 @@
+[
+  {
+    "id": "VE081107",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Borburata",
+      "en": "No Urbana Borburata",
+      "slug": "no-urbana-borburata-ve081107"
+    },
+    "code": {
+      "id": "VE081107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.414",
+      "lon": "-67.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081108",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Patanemo",
+      "en": "No Urbana Patanemo",
+      "slug": "no-urbana-patanemo-ve081108"
+    },
+    "code": {
+      "id": "VE081108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.419",
+      "lon": "-67.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Bartolomé Salom",
+      "en": "Urbana Bartolome Salom",
+      "slug": "urbana-bartolome-salom-ve081101"
+    },
+    "code": {
+      "id": "VE081101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.401",
+      "lon": "-68.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Democracia",
+      "en": "Urbana Democracia",
+      "slug": "urbana-democracia-ve081102"
+    },
+    "code": {
+      "id": "VE081102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.396",
+      "lon": "-68.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Goaigoaza",
+      "en": "Urbana Goaigoaza",
+      "slug": "urbana-goaigoaza-ve081104"
+    },
+    "code": {
+      "id": "VE081104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.399",
+      "lon": "-68.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Juan José Flores",
+      "en": "Urbana Juan Jose Flores",
+      "slug": "urbana-juan-jose-flores-ve081105"
+    },
+    "code": {
+      "id": "VE081105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.48",
+      "lon": "-68.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Unión",
+      "en": "Urbana Union",
+      "slug": "urbana-union-ve081106"
+    },
+    "code": {
+      "id": "VE081106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.477",
+      "lon": "-68.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE081103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbanafraternidad",
+      "en": "Urbanafraternidad",
+      "slug": "urbanafraternidad-ve081103"
+    },
+    "code": {
+      "id": "VE081103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0811",
+      "level": 2,
+      "name": {
+        "local": "Puerto Cabello",
+        "en": "Puerto Cabello",
+        "slug": "puerto-cabello-ve0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      },
+      {
+        "id": "VE0811",
+        "level": 2,
+        "name": {
+          "local": "Puerto Cabello",
+          "en": "Puerto Cabello",
+          "slug": "puerto-cabello-ve0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.475",
+      "lon": "-67.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

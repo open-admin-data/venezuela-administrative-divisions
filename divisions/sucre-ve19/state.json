@@ -1,0 +1,34 @@
+{
+  "id": "VE19",
+  "level": 1,
+  "level_name": {
+    "local": "Estado",
+    "en": "State"
+  },
+  "name": {
+    "local": "Sucre",
+    "en": "Sucre",
+    "slug": "sucre-ve19"
+  },
+  "code": {
+    "id": "VE19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "municipality": 15,
+    "parish": 57
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.399",
+    "lon": "-63.575"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ve/states/sucre-ve19/",
+    "api": "https://openadmindata.org/api/ve/"
+  }
+}

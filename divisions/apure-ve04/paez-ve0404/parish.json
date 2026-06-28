@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE040402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Arismendi",
+      "en": "Arismendi",
+      "slug": "arismendi-ve040402"
+    },
+    "code": {
+      "id": "VE040402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0404",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0404",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.501",
+      "lon": "-70.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Amparo",
+      "en": "El Amparo",
+      "slug": "el-amparo-ve040403"
+    },
+    "code": {
+      "id": "VE040403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0404",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0404",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.089",
+      "lon": "-70.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Camilo",
+      "en": "San Camilo",
+      "slug": "san-camilo-ve040404"
+    },
+    "code": {
+      "id": "VE040404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0404",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0404",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.317",
+      "lon": "-71.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urbana Guasdualito",
+      "en": "Urbana Guasdualito",
+      "slug": "urbana-guasdualito-ve040401"
+    },
+    "code": {
+      "id": "VE040401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0404",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0404",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.3",
+      "lon": "-71.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE040405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Urdaneta",
+      "en": "Urdaneta",
+      "slug": "urdaneta-ve040405"
+    },
+    "code": {
+      "id": "VE040405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0404",
+      "level": 2,
+      "name": {
+        "local": "Páez",
+        "en": "Paez",
+        "slug": "paez-ve0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE04",
+        "level": 1,
+        "name": {
+          "local": "Apure",
+          "en": "Apure",
+          "slug": "apure-ve04"
+        }
+      },
+      {
+        "id": "VE0404",
+        "level": 2,
+        "name": {
+          "local": "Páez",
+          "en": "Paez",
+          "slug": "paez-ve0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.137",
+      "lon": "-71.668"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

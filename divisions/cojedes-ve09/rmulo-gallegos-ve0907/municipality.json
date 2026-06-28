@@ -1,0 +1,47 @@
+{
+  "id": "VE0907",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Rómulo Gallegos",
+    "en": "Rómulo Gallegos",
+    "slug": "rmulo-gallegos-ve0907"
+  },
+  "code": {
+    "id": "VE0907",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE09",
+    "level": 1,
+    "name": {
+      "local": "Cojedes",
+      "en": "Cojedes",
+      "slug": "cojedes-ve09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE09",
+      "level": 1,
+      "name": {
+        "local": "Cojedes",
+        "en": "Cojedes",
+        "slug": "cojedes-ve09"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.337",
+    "lon": "-68.489"
+  },
+  "metadata": {},
+  "source": {}
+}

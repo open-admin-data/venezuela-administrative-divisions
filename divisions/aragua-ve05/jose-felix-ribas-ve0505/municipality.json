@@ -1,0 +1,47 @@
+{
+  "id": "VE0505",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "José Félix Ribas",
+    "en": "Jose Felix Ribas",
+    "slug": "jose-felix-ribas-ve0505"
+  },
+  "code": {
+    "id": "VE0505",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.214",
+    "lon": "-67.342"
+  },
+  "metadata": {},
+  "source": {}
+}

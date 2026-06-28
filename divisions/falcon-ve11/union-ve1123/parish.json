@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE112302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Charal",
+      "en": "El Charal",
+      "slug": "el-charal-ve112302"
+    },
+    "code": {
+      "id": "VE112302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1123",
+      "level": 2,
+      "name": {
+        "local": "Unión",
+        "en": "Union",
+        "slug": "union-ve1123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1123",
+        "level": 2,
+        "name": {
+          "local": "Unión",
+          "en": "Union",
+          "slug": "union-ve1123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.93",
+      "lon": "-69.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Vegas Deltuy",
+      "en": "Las Vegas Deltuy",
+      "slug": "las-vegas-deltuy-ve112303"
+    },
+    "code": {
+      "id": "VE112303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1123",
+      "level": 2,
+      "name": {
+        "local": "Unión",
+        "en": "Union",
+        "slug": "union-ve1123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1123",
+        "level": 2,
+        "name": {
+          "local": "Unión",
+          "en": "Union",
+          "slug": "union-ve1123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.762",
+      "lon": "-69.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE112301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Cruz de Bucaral",
+      "en": "Santa Cruz de Bucaral",
+      "slug": "santa-cruz-de-bucaral-ve112301"
+    },
+    "code": {
+      "id": "VE112301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1123",
+      "level": 2,
+      "name": {
+        "local": "Unión",
+        "en": "Union",
+        "slug": "union-ve1123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1123",
+        "level": 2,
+        "name": {
+          "local": "Unión",
+          "en": "Union",
+          "slug": "union-ve1123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.851",
+      "lon": "-69.286"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

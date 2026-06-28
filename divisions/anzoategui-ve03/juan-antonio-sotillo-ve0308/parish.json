@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE030802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Pozuelos",
+      "en": "Pozuelos",
+      "slug": "pozuelos-ve030802"
+    },
+    "code": {
+      "id": "VE030802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0308",
+      "level": 2,
+      "name": {
+        "local": "Juan Antonio Sotillo",
+        "en": "Juan Antonio Sotillo",
+        "slug": "juan-antonio-sotillo-ve0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0308",
+        "level": 2,
+        "name": {
+          "local": "Juan Antonio Sotillo",
+          "en": "Juan Antonio Sotillo",
+          "slug": "juan-antonio-sotillo-ve0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.157",
+      "lon": "-64.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Puerto la Cruz",
+      "en": "Puerto la Cruz",
+      "slug": "puerto-la-cruz-ve030801"
+    },
+    "code": {
+      "id": "VE030801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0308",
+      "level": 2,
+      "name": {
+        "local": "Juan Antonio Sotillo",
+        "en": "Juan Antonio Sotillo",
+        "slug": "juan-antonio-sotillo-ve0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0308",
+        "level": 2,
+        "name": {
+          "local": "Juan Antonio Sotillo",
+          "en": "Juan Antonio Sotillo",
+          "slug": "juan-antonio-sotillo-ve0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.215",
+      "lon": "-64.63"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

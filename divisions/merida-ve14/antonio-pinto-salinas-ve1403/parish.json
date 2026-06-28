@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE140301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Pinto Salinas",
+      "en": "Capital Pinto Salinas",
+      "slug": "capital-pinto-salinas-ve140301"
+    },
+    "code": {
+      "id": "VE140301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1403",
+      "level": 2,
+      "name": {
+        "local": "Antonio Pinto Salinas",
+        "en": "Antonio Pinto Salinas",
+        "slug": "antonio-pinto-salinas-ve1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1403",
+        "level": 2,
+        "name": {
+          "local": "Antonio Pinto Salinas",
+          "en": "Antonio Pinto Salinas",
+          "slug": "antonio-pinto-salinas-ve1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.409",
+      "lon": "-71.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mesa de Bolívar",
+      "en": "Mesa de Bolivar",
+      "slug": "mesa-de-bolivar-ve140302"
+    },
+    "code": {
+      "id": "VE140302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1403",
+      "level": 2,
+      "name": {
+        "local": "Antonio Pinto Salinas",
+        "en": "Antonio Pinto Salinas",
+        "slug": "antonio-pinto-salinas-ve1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1403",
+        "level": 2,
+        "name": {
+          "local": "Antonio Pinto Salinas",
+          "en": "Antonio Pinto Salinas",
+          "slug": "antonio-pinto-salinas-ve1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.483",
+      "lon": "-71.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mesa de las Palmas",
+      "en": "Mesa de las Palmas",
+      "slug": "mesa-de-las-palmas-ve140303"
+    },
+    "code": {
+      "id": "VE140303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1403",
+      "level": 2,
+      "name": {
+        "local": "Antonio Pinto Salinas",
+        "en": "Antonio Pinto Salinas",
+        "slug": "antonio-pinto-salinas-ve1403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1403",
+        "level": 2,
+        "name": {
+          "local": "Antonio Pinto Salinas",
+          "en": "Antonio Pinto Salinas",
+          "slug": "antonio-pinto-salinas-ve1403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.403",
+      "lon": "-71.578"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

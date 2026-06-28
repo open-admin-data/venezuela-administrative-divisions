@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE161101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Barbará",
+      "en": "Santa Barbara",
+      "slug": "santa-barbara-ve161101"
+    },
+    "code": {
+      "id": "VE161101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1611",
+      "level": 2,
+      "name": {
+        "local": "Santa Babara",
+        "en": "Santa Babara",
+        "slug": "santa-babara-ve1611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1611",
+        "level": 2,
+        "name": {
+          "local": "Santa Babara",
+          "en": "Santa Babara",
+          "slug": "santa-babara-ve1611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.576",
+      "lon": "-63.545"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

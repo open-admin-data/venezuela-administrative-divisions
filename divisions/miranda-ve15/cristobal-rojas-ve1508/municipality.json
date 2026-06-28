@@ -1,0 +1,47 @@
+{
+  "id": "VE1508",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Cristóbal Rojas",
+    "en": "Cristobal Rojas",
+    "slug": "cristobal-rojas-ve1508"
+  },
+  "code": {
+    "id": "VE1508",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.249",
+    "lon": "-66.832"
+  },
+  "metadata": {},
+  "source": {}
+}

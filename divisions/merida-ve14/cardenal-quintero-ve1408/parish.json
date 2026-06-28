@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE140801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Cardenal Quintero",
+      "en": "Capital Cardenal Quintero",
+      "slug": "capital-cardenal-quintero-ve140801"
+    },
+    "code": {
+      "id": "VE140801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1408",
+      "level": 2,
+      "name": {
+        "local": "Cardenal Quintero",
+        "en": "Cardenal Quintero",
+        "slug": "cardenal-quintero-ve1408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1408",
+        "level": 2,
+        "name": {
+          "local": "Cardenal Quintero",
+          "en": "Cardenal Quintero",
+          "slug": "cardenal-quintero-ve1408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.832",
+      "lon": "-70.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140802",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Piedras",
+      "en": "Las Piedras",
+      "slug": "las-piedras-ve140802"
+    },
+    "code": {
+      "id": "VE140802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1408",
+      "level": 2,
+      "name": {
+        "local": "Cardenal Quintero",
+        "en": "Cardenal Quintero",
+        "slug": "cardenal-quintero-ve1408"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1408",
+        "level": 2,
+        "name": {
+          "local": "Cardenal Quintero",
+          "en": "Cardenal Quintero",
+          "slug": "cardenal-quintero-ve1408"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.918",
+      "lon": "-70.602"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,114 @@
+# Cojedes — Venezuela Administrative Divisions
+
+> 9 municipalitys, 15 parishs
+> Code: VE09
+> Coordinates: 9.309, -68.351
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Anzoátegui (Anzoategui)
+
+Code: VE0901, Coordinates: 9.647, -68.891
+Parishs: 2
+
+#### Cojedes
+
+Code: VE090101, Coordinates: 9.541, -68.819
+
+#### Juan de Mata Suarez
+
+Code: VE090102, Coordinates: 9.758, -68.898
+
+### Ezequiel Zamora
+
+Code: VE0908, Coordinates: 9.748, -68.658
+Parishs: 3
+
+#### Juan Ángel Bravo (Juan Angel Bravo)
+
+Code: VE090802, Coordinates: 9.888, -68.628
+
+#### Manuel Manrique
+
+Code: VE090803, Coordinates: 9.816, -68.54
+
+#### San Carlos de Austria
+
+Code: VE090801, Coordinates: 9.677, -68.674
+
+### Girardot
+
+Code: VE0903, Coordinates: 8.876, -68.308
+Parishs: 2
+
+#### El Baúl (El Baul)
+
+Code: VE090301, Coordinates: 8.802, -68.342
+
+#### Sucre
+
+Code: VE090302, Coordinates: 9.027, -68.517
+
+### Lima Blanco
+
+Code: VE0904, Coordinates: 9.834, -68.437
+Parishs: 2
+
+#### La Aguadita
+
+Code: VE090402, Coordinates: 9.806, -68.39
+
+#### Macapo
+
+Code: VE090401, Coordinates: 9.835, -68.45
+
+### Pao de San Juan Bautista
+
+Code: VE0905, Coordinates: 9.258, -68.118
+Parishs: 1
+
+#### El Pao
+
+Code: VE090501, Coordinates: 9.258, -68.118
+
+### Ricaurte
+
+Code: VE0906, Coordinates: 9.307, -68.654
+Parishs: 2
+
+#### El Amparo
+
+Code: VE090602, Coordinates: 9.321, -68.744
+
+#### Libertad de Cojedes
+
+Code: VE090601, Coordinates: 9.307, -68.617
+
+### Rómulo Gallegos
+
+Code: VE0907, Coordinates: 9.337, -68.489
+Parishs: 1
+
+#### Rómulo Gallegos (Romulo Gallegos)
+
+Code: VE090701, Coordinates: 9.337, -68.489
+
+### Tinaco
+
+Code: VE0909, Coordinates: 9.438, -68.351
+Parishs: 1
+
+#### General En Jefe José Laurencio Silva (General En Jefe Jose Laurencio Silva)
+
+Code: VE090901, Coordinates: 9.438, -68.351
+
+### Tinaquillo
+
+Code: VE0902, Coordinates: 9.941, -68.317
+Parishs: 1
+
+#### Tinaquillo
+
+Code: VE090201, Coordinates: 9.941, -68.317
+

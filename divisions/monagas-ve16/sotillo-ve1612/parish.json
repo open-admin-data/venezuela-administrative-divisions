@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE161201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Sotillo",
+      "en": "Capital Sotillo",
+      "slug": "capital-sotillo-ve161201"
+    },
+    "code": {
+      "id": "VE161201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1612",
+      "level": 2,
+      "name": {
+        "local": "Sotillo",
+        "en": "Sotillo",
+        "slug": "sotillo-ve1612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1612",
+        "level": 2,
+        "name": {
+          "local": "Sotillo",
+          "en": "Sotillo",
+          "slug": "sotillo-ve1612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.701",
+      "lon": "-62.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE161202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Los Barrancos de Fajardo",
+      "en": "Los Barrancos de Fajardo",
+      "slug": "los-barrancos-de-fajardo-ve161202"
+    },
+    "code": {
+      "id": "VE161202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1612",
+      "level": 2,
+      "name": {
+        "local": "Sotillo",
+        "en": "Sotillo",
+        "slug": "sotillo-ve1612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1612",
+        "level": 2,
+        "name": {
+          "local": "Sotillo",
+          "en": "Sotillo",
+          "slug": "sotillo-ve1612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.583",
+      "lon": "-62.594"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

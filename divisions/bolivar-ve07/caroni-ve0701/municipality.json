@@ -1,0 +1,47 @@
+{
+  "id": "VE0701",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Caroní",
+    "en": "Caroni",
+    "slug": "caroni-ve0701"
+  },
+  "code": {
+    "id": "VE0701",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE07",
+    "level": 1,
+    "name": {
+      "local": "Bolívar",
+      "en": "Bolivar",
+      "slug": "bolivar-ve07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.165",
+    "lon": "-62.783"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE190101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mariño",
+      "en": "Marino",
+      "slug": "marino-ve190101"
+    },
+    "code": {
+      "id": "VE190101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1901",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andrés Eloy Blanco",
+        "slug": "andrs-eloy-blanco-ve1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1901",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andrés Eloy Blanco",
+          "slug": "andrs-eloy-blanco-ve1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.504",
+      "lon": "-63.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rómulo Gallegos",
+      "en": "Romulo Gallegos",
+      "slug": "romulo-gallegos-ve190102"
+    },
+    "code": {
+      "id": "VE190102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1901",
+      "level": 2,
+      "name": {
+        "local": "Andrés Eloy Blanco",
+        "en": "Andrés Eloy Blanco",
+        "slug": "andrs-eloy-blanco-ve1901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1901",
+        "level": 2,
+        "name": {
+          "local": "Andrés Eloy Blanco",
+          "en": "Andrés Eloy Blanco",
+          "slug": "andrs-eloy-blanco-ve1901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.258",
+      "lon": "-63.273"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "VE160401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Caripe",
+      "en": "Capital Caripe",
+      "slug": "capital-caripe-ve160401"
+    },
+    "code": {
+      "id": "VE160401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1604",
+      "level": 2,
+      "name": {
+        "local": "Caripe",
+        "en": "Caripe",
+        "slug": "caripe-ve1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1604",
+        "level": 2,
+        "name": {
+          "local": "Caripe",
+          "en": "Caripe",
+          "slug": "caripe-ve1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.15",
+      "lon": "-63.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Guácharo",
+      "en": "El Guacharo",
+      "slug": "el-guacharo-ve160402"
+    },
+    "code": {
+      "id": "VE160402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1604",
+      "level": 2,
+      "name": {
+        "local": "Caripe",
+        "en": "Caripe",
+        "slug": "caripe-ve1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1604",
+        "level": 2,
+        "name": {
+          "local": "Caripe",
+          "en": "Caripe",
+          "slug": "caripe-ve1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.154",
+      "lon": "-63.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160403",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Guanota",
+      "en": "La Guanota",
+      "slug": "la-guanota-ve160403"
+    },
+    "code": {
+      "id": "VE160403",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1604",
+      "level": 2,
+      "name": {
+        "local": "Caripe",
+        "en": "Caripe",
+        "slug": "caripe-ve1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1604",
+        "level": 2,
+        "name": {
+          "local": "Caripe",
+          "en": "Caripe",
+          "slug": "caripe-ve1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.257",
+      "lon": "-63.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160404",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sabana de Piedra",
+      "en": "Sabana de Piedra",
+      "slug": "sabana-de-piedra-ve160404"
+    },
+    "code": {
+      "id": "VE160404",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1604",
+      "level": 2,
+      "name": {
+        "local": "Caripe",
+        "en": "Caripe",
+        "slug": "caripe-ve1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1604",
+        "level": 2,
+        "name": {
+          "local": "Caripe",
+          "en": "Caripe",
+          "slug": "caripe-ve1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.264",
+      "lon": "-63.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160405",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Agustín",
+      "en": "San Agustin",
+      "slug": "san-agustin-ve160405"
+    },
+    "code": {
+      "id": "VE160405",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1604",
+      "level": 2,
+      "name": {
+        "local": "Caripe",
+        "en": "Caripe",
+        "slug": "caripe-ve1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1604",
+        "level": 2,
+        "name": {
+          "local": "Caripe",
+          "en": "Caripe",
+          "slug": "caripe-ve1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.192",
+      "lon": "-63.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE160406",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Teresen",
+      "en": "Teresen",
+      "slug": "teresen-ve160406"
+    },
+    "code": {
+      "id": "VE160406",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1604",
+      "level": 2,
+      "name": {
+        "local": "Caripe",
+        "en": "Caripe",
+        "slug": "caripe-ve1604"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE16",
+        "level": 1,
+        "name": {
+          "local": "Monagas",
+          "en": "Monagas",
+          "slug": "monagas-ve16"
+        }
+      },
+      {
+        "id": "VE1604",
+        "level": 2,
+        "name": {
+          "local": "Caripe",
+          "en": "Caripe",
+          "slug": "caripe-ve1604"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.176",
+      "lon": "-63.347"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

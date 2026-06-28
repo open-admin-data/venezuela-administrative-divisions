@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE202401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Seboruco",
+      "en": "Capital Seboruco",
+      "slug": "capital-seboruco-ve202401"
+    },
+    "code": {
+      "id": "VE202401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2024",
+      "level": 2,
+      "name": {
+        "local": "Seboruco",
+        "en": "Seboruco",
+        "slug": "seboruco-ve2024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2024",
+        "level": 2,
+        "name": {
+          "local": "Seboruco",
+          "en": "Seboruco",
+          "slug": "seboruco-ve2024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.142",
+      "lon": "-72.077"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

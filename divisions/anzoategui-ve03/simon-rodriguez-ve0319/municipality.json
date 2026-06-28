@@ -1,0 +1,47 @@
+{
+  "id": "VE0319",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Simón Rodríguez",
+    "en": "Simon Rodriguez",
+    "slug": "simon-rodriguez-ve0319"
+  },
+  "code": {
+    "id": "VE0319",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE03",
+    "level": 1,
+    "name": {
+      "local": "Anzoátegui",
+      "en": "Anzoategui",
+      "slug": "anzoategui-ve03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.757",
+    "lon": "-64.147"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE051801",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ocumare de la Costa de Oro",
+      "en": "Ocumare de la Costa de Oro",
+      "slug": "ocumare-de-la-costa-de-oro-ve051801"
+    },
+    "code": {
+      "id": "VE051801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0518",
+      "level": 2,
+      "name": {
+        "local": "Ocumare de la Costa de Oro",
+        "en": "Ocumare de la Costa de Oro",
+        "slug": "ocumare-de-la-costa-de-oro-ve0518"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0518",
+        "level": 2,
+        "name": {
+          "local": "Ocumare de la Costa de Oro",
+          "en": "Ocumare de la Costa de Oro",
+          "slug": "ocumare-de-la-costa-de-oro-ve0518"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.416",
+      "lon": "-67.756"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

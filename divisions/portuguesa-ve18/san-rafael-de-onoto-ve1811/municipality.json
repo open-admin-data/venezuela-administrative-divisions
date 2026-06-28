@@ -1,0 +1,47 @@
+{
+  "id": "VE1811",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Rafael de Onoto",
+    "en": "San Rafael de Onoto",
+    "slug": "san-rafael-de-onoto-ve1811"
+  },
+  "code": {
+    "id": "VE1811",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE18",
+    "level": 1,
+    "name": {
+      "local": "Portuguesa",
+      "en": "Portuguesa",
+      "slug": "portuguesa-ve18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE18",
+      "level": 1,
+      "name": {
+        "local": "Portuguesa",
+        "en": "Portuguesa",
+        "slug": "portuguesa-ve18"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.663",
+    "lon": "-69.006"
+  },
+  "metadata": {},
+  "source": {}
+}

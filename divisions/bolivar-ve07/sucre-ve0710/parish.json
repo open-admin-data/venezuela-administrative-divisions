@@ -1,0 +1,272 @@
+[
+  {
+    "id": "VE071002",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ariapo",
+      "en": "Ariapo",
+      "slug": "ariapo-ve071002"
+    },
+    "code": {
+      "id": "VE071002",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0710",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve0710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0710",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve0710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.581",
+      "lon": "-64.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE071003",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Guarataro",
+      "en": "Guarataro",
+      "slug": "guarataro-ve071003"
+    },
+    "code": {
+      "id": "VE071003",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0710",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve0710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0710",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve0710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.414",
+      "lon": "-64.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE071004",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Majadas",
+      "en": "Las Majadas",
+      "slug": "las-majadas-ve071004"
+    },
+    "code": {
+      "id": "VE071004",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0710",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve0710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0710",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve0710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.472",
+      "lon": "-64.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE071005",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Motiaco",
+      "en": "Motiaco",
+      "slug": "motiaco-ve071005"
+    },
+    "code": {
+      "id": "VE071005",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0710",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve0710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0710",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve0710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.171",
+      "lon": "-64.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE071001",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Sucre",
+      "en": "Seccion Capital Sucre",
+      "slug": "seccion-capital-sucre-ve071001"
+    },
+    "code": {
+      "id": "VE071001",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0710",
+      "level": 2,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve0710"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0710",
+        "level": 2,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve0710"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.366",
+      "lon": "-65.036"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

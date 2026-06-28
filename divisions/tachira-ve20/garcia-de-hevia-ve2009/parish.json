@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE200902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boca de Grita",
+      "en": "Boca de Grita",
+      "slug": "boca-de-grita-ve200902"
+    },
+    "code": {
+      "id": "VE200902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2009",
+      "level": 2,
+      "name": {
+        "local": "García de Hevia",
+        "en": "Garcia de Hevia",
+        "slug": "garcia-de-hevia-ve2009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2009",
+        "level": 2,
+        "name": {
+          "local": "García de Hevia",
+          "en": "Garcia de Hevia",
+          "slug": "garcia-de-hevia-ve2009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.359",
+      "lon": "-72.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "García de Hevia",
+      "en": "Garcia de Hevia",
+      "slug": "garcia-de-hevia-ve200901"
+    },
+    "code": {
+      "id": "VE200901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2009",
+      "level": 2,
+      "name": {
+        "local": "García de Hevia",
+        "en": "Garcia de Hevia",
+        "slug": "garcia-de-hevia-ve2009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2009",
+        "level": 2,
+        "name": {
+          "local": "García de Hevia",
+          "en": "Garcia de Hevia",
+          "slug": "garcia-de-hevia-ve2009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.251",
+      "lon": "-72.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE200903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Antonio Páez",
+      "en": "Jose Antonio Paez",
+      "slug": "jose-antonio-paez-ve200903"
+    },
+    "code": {
+      "id": "VE200903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2009",
+      "level": 2,
+      "name": {
+        "local": "García de Hevia",
+        "en": "Garcia de Hevia",
+        "slug": "garcia-de-hevia-ve2009"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE20",
+        "level": 1,
+        "name": {
+          "local": "Táchira",
+          "en": "Tachira",
+          "slug": "tachira-ve20"
+        }
+      },
+      {
+        "id": "VE2009",
+        "level": 2,
+        "name": {
+          "local": "García de Hevia",
+          "en": "Garcia de Hevia",
+          "slug": "garcia-de-hevia-ve2009"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.416",
+      "lon": "-72.199"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

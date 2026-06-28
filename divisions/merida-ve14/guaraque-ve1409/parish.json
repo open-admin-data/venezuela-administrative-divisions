@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE140901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Guaraque",
+      "en": "Capital Guaraque",
+      "slug": "capital-guaraque-ve140901"
+    },
+    "code": {
+      "id": "VE140901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1409",
+      "level": 2,
+      "name": {
+        "local": "Guaraque",
+        "en": "Guaraque",
+        "slug": "guaraque-ve1409"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1409",
+        "level": 2,
+        "name": {
+          "local": "Guaraque",
+          "en": "Guaraque",
+          "slug": "guaraque-ve1409"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.15",
+      "lon": "-71.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mesa de Quintero",
+      "en": "Mesa de Quintero",
+      "slug": "mesa-de-quintero-ve140902"
+    },
+    "code": {
+      "id": "VE140902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1409",
+      "level": 2,
+      "name": {
+        "local": "Guaraque",
+        "en": "Guaraque",
+        "slug": "guaraque-ve1409"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1409",
+        "level": 2,
+        "name": {
+          "local": "Guaraque",
+          "en": "Guaraque",
+          "slug": "guaraque-ve1409"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.066",
+      "lon": "-71.634"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE140903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Rio Negro",
+      "en": "Rio Negro",
+      "slug": "rio-negro-ve140903"
+    },
+    "code": {
+      "id": "VE140903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1409",
+      "level": 2,
+      "name": {
+        "local": "Guaraque",
+        "en": "Guaraque",
+        "slug": "guaraque-ve1409"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE14",
+        "level": 1,
+        "name": {
+          "local": "Mérida",
+          "en": "Merida",
+          "slug": "merida-ve14"
+        }
+      },
+      {
+        "id": "VE1409",
+        "level": 2,
+        "name": {
+          "local": "Guaraque",
+          "en": "Guaraque",
+          "slug": "guaraque-ve1409"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.207",
+      "lon": "-71.659"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

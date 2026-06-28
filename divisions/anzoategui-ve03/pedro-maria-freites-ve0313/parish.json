@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE031301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Pedro María Freites",
+      "en": "Capital Pedro Maria Freites",
+      "slug": "capital-pedro-maria-freites-ve031301"
+    },
+    "code": {
+      "id": "VE031301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0313",
+      "level": 2,
+      "name": {
+        "local": "Pedro María Freites",
+        "en": "Pedro Maria Freites",
+        "slug": "pedro-maria-freites-ve0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0313",
+        "level": 2,
+        "name": {
+          "local": "Pedro María Freites",
+          "en": "Pedro Maria Freites",
+          "slug": "pedro-maria-freites-ve0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.152",
+      "lon": "-64.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve031302"
+    },
+    "code": {
+      "id": "VE031302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0313",
+      "level": 2,
+      "name": {
+        "local": "Pedro María Freites",
+        "en": "Pedro Maria Freites",
+        "slug": "pedro-maria-freites-ve0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0313",
+        "level": 2,
+        "name": {
+          "local": "Pedro María Freites",
+          "en": "Pedro Maria Freites",
+          "slug": "pedro-maria-freites-ve0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.989",
+      "lon": "-64.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-ve031303"
+    },
+    "code": {
+      "id": "VE031303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0313",
+      "level": 2,
+      "name": {
+        "local": "Pedro María Freites",
+        "en": "Pedro Maria Freites",
+        "slug": "pedro-maria-freites-ve0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0313",
+        "level": 2,
+        "name": {
+          "local": "Pedro María Freites",
+          "en": "Pedro Maria Freites",
+          "slug": "pedro-maria-freites-ve0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.652",
+      "lon": "-64.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE031304",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Úrica",
+      "en": "Urica",
+      "slug": "urica-ve031304"
+    },
+    "code": {
+      "id": "VE031304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0313",
+      "level": 2,
+      "name": {
+        "local": "Pedro María Freites",
+        "en": "Pedro Maria Freites",
+        "slug": "pedro-maria-freites-ve0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0313",
+        "level": 2,
+        "name": {
+          "local": "Pedro María Freites",
+          "en": "Pedro Maria Freites",
+          "slug": "pedro-maria-freites-ve0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.725",
+      "lon": "-64.065"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

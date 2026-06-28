@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE211602",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antonio Nicolás Briceño",
+      "en": "Antonio Nicolas Briceno",
+      "slug": "antonio-nicolas-briceno-ve211602"
+    },
+    "code": {
+      "id": "VE211602",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2116",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Carvajal",
+        "en": "San Rafael de Carvajal",
+        "slug": "san-rafael-de-carvajal-ve2116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2116",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Carvajal",
+          "en": "San Rafael de Carvajal",
+          "slug": "san-rafael-de-carvajal-ve2116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.368",
+      "lon": "-70.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211603",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Campo Alegre",
+      "en": "Campo Alegre",
+      "slug": "campo-alegre-ve211603"
+    },
+    "code": {
+      "id": "VE211603",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2116",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Carvajal",
+        "en": "San Rafael de Carvajal",
+        "slug": "san-rafael-de-carvajal-ve2116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2116",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Carvajal",
+          "en": "San Rafael de Carvajal",
+          "slug": "san-rafael-de-carvajal-ve2116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.338",
+      "lon": "-70.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carvajal",
+      "en": "Carvajal",
+      "slug": "carvajal-ve211601"
+    },
+    "code": {
+      "id": "VE211601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2116",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Carvajal",
+        "en": "San Rafael de Carvajal",
+        "slug": "san-rafael-de-carvajal-ve2116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2116",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Carvajal",
+          "en": "San Rafael de Carvajal",
+          "slug": "san-rafael-de-carvajal-ve2116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.311",
+      "lon": "-70.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE211604",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Leonardo Suarez",
+      "en": "Jose Leonardo Suarez",
+      "slug": "jose-leonardo-suarez-ve211604"
+    },
+    "code": {
+      "id": "VE211604",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2116",
+      "level": 2,
+      "name": {
+        "local": "San Rafael de Carvajal",
+        "en": "San Rafael de Carvajal",
+        "slug": "san-rafael-de-carvajal-ve2116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE21",
+        "level": 1,
+        "name": {
+          "local": "Trujillo",
+          "en": "Trujillo",
+          "slug": "trujillo-ve21"
+        }
+      },
+      {
+        "id": "VE2116",
+        "level": 2,
+        "name": {
+          "local": "San Rafael de Carvajal",
+          "en": "San Rafael de Carvajal",
+          "slug": "san-rafael-de-carvajal-ve2116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.42",
+      "lon": "-70.564"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

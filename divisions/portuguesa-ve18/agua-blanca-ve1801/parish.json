@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE180101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital Agua Blanca",
+      "en": "Capital Agua Blanca",
+      "slug": "capital-agua-blanca-ve180101"
+    },
+    "code": {
+      "id": "VE180101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1801",
+      "level": 2,
+      "name": {
+        "local": "Agua Blanca",
+        "en": "Agua Blanca",
+        "slug": "agua-blanca-ve1801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE18",
+        "level": 1,
+        "name": {
+          "local": "Portuguesa",
+          "en": "Portuguesa",
+          "slug": "portuguesa-ve18"
+        }
+      },
+      {
+        "id": "VE1801",
+        "level": 2,
+        "name": {
+          "local": "Agua Blanca",
+          "en": "Agua Blanca",
+          "slug": "agua-blanca-ve1801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.604",
+      "lon": "-69.053"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

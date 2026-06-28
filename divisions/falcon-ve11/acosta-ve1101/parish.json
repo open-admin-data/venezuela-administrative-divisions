@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE110102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capadare",
+      "en": "Capadare",
+      "slug": "capadare-ve110102"
+    },
+    "code": {
+      "id": "VE110102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1101",
+      "level": 2,
+      "name": {
+        "local": "Acosta",
+        "en": "Acosta",
+        "slug": "acosta-ve1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1101",
+        "level": 2,
+        "name": {
+          "local": "Acosta",
+          "en": "Acosta",
+          "slug": "acosta-ve1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.125",
+      "lon": "-68.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Pastora",
+      "en": "La Pastora",
+      "slug": "la-pastora-ve110103"
+    },
+    "code": {
+      "id": "VE110103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1101",
+      "level": 2,
+      "name": {
+        "local": "Acosta",
+        "en": "Acosta",
+        "slug": "acosta-ve1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1101",
+        "level": 2,
+        "name": {
+          "local": "Acosta",
+          "en": "Acosta",
+          "slug": "acosta-ve1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.254",
+      "lon": "-68.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve110104"
+    },
+    "code": {
+      "id": "VE110104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1101",
+      "level": 2,
+      "name": {
+        "local": "Acosta",
+        "en": "Acosta",
+        "slug": "acosta-ve1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1101",
+        "level": 2,
+        "name": {
+          "local": "Acosta",
+          "en": "Acosta",
+          "slug": "acosta-ve1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.027",
+      "lon": "-68.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan de los Cayos",
+      "en": "San Juan de los Cayos",
+      "slug": "san-juan-de-los-cayos-ve110101"
+    },
+    "code": {
+      "id": "VE110101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1101",
+      "level": 2,
+      "name": {
+        "local": "Acosta",
+        "en": "Acosta",
+        "slug": "acosta-ve1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1101",
+        "level": 2,
+        "name": {
+          "local": "Acosta",
+          "en": "Acosta",
+          "slug": "acosta-ve1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.131",
+      "lon": "-68.447"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

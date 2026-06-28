@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE150302",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Cafetal",
+      "en": "El Cafetal",
+      "slug": "el-cafetal-ve150302"
+    },
+    "code": {
+      "id": "VE150302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1503",
+      "level": 2,
+      "name": {
+        "local": "Baruta",
+        "en": "Baruta",
+        "slug": "baruta-ve1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1503",
+        "level": 2,
+        "name": {
+          "local": "Baruta",
+          "en": "Baruta",
+          "slug": "baruta-ve1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.468",
+      "lon": "-66.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150303",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Las Minas de Baruta",
+      "en": "Las Minas de Baruta",
+      "slug": "las-minas-de-baruta-ve150303"
+    },
+    "code": {
+      "id": "VE150303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1503",
+      "level": 2,
+      "name": {
+        "local": "Baruta",
+        "en": "Baruta",
+        "slug": "baruta-ve1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1503",
+        "level": 2,
+        "name": {
+          "local": "Baruta",
+          "en": "Baruta",
+          "slug": "baruta-ve1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.461",
+      "lon": "-66.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE150301",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Nuestra Señora del Rosario de Baruta",
+      "en": "Nuestra Senora del Rosario de Baruta",
+      "slug": "nuestra-senora-del-rosario-de-baruta-ve150301"
+    },
+    "code": {
+      "id": "VE150301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1503",
+      "level": 2,
+      "name": {
+        "local": "Baruta",
+        "en": "Baruta",
+        "slug": "baruta-ve1503"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1503",
+        "level": 2,
+        "name": {
+          "local": "Baruta",
+          "en": "Baruta",
+          "slug": "baruta-ve1503"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.416",
+      "lon": "-66.873"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

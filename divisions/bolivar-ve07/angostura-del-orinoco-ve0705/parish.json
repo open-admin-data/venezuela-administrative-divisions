@@ -1,0 +1,488 @@
+[
+  {
+    "id": "VE070501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Agua Salada",
+      "en": "Agua Salada",
+      "slug": "agua-salada-ve070501"
+    },
+    "code": {
+      "id": "VE070501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.109",
+      "lon": "-63.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Catedral",
+      "en": "Catedral",
+      "slug": "catedral-ve070502"
+    },
+    "code": {
+      "id": "VE070502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.142",
+      "lon": "-63.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Antonio Páez",
+      "en": "Jose Antonio Paez",
+      "slug": "jose-antonio-paez-ve070503"
+    },
+    "code": {
+      "id": "VE070503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.828",
+      "lon": "-63.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Sabanita",
+      "en": "La Sabanita",
+      "slug": "la-sabanita-ve070504"
+    },
+    "code": {
+      "id": "VE070504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.094",
+      "lon": "-63.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070505",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Marhuanta",
+      "en": "Marhuanta",
+      "slug": "marhuanta-ve070505"
+    },
+    "code": {
+      "id": "VE070505",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.077",
+      "lon": "-63.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070507",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Orinoco",
+      "en": "Orinoco",
+      "slug": "orinoco-ve070507"
+    },
+    "code": {
+      "id": "VE070507",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.869",
+      "lon": "-63.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070508",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Panapana",
+      "en": "Panapana",
+      "slug": "panapana-ve070508"
+    },
+    "code": {
+      "id": "VE070508",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.069",
+      "lon": "-63.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070506",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Vista Hermosa",
+      "en": "Vista Hermosa",
+      "slug": "vista-hermosa-ve070506"
+    },
+    "code": {
+      "id": "VE070506",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.094",
+      "lon": "-63.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070509",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Zea",
+      "en": "Zea",
+      "slug": "zea-ve070509"
+    },
+    "code": {
+      "id": "VE070509",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0705",
+      "level": 2,
+      "name": {
+        "local": "Angostura del Orinoco",
+        "en": "Angostura del Orinoco",
+        "slug": "angostura-del-orinoco-ve0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0705",
+        "level": 2,
+        "name": {
+          "local": "Angostura del Orinoco",
+          "en": "Angostura del Orinoco",
+          "slug": "angostura-del-orinoco-ve0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.722",
+      "lon": "-64.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

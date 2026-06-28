@@ -1,0 +1,252 @@
+# Bolivar — Venezuela Administrative Divisions
+
+> 11 municipalitys, 47 parishs
+> Code: VE07
+> Coordinates: 5.997, -63.472
+> Last updated: 2026-06-28. License: CC-BY-4.0.
+
+## Municipalitys
+
+### Angostura del Orinoco
+
+Code: VE0705, Coordinates: 7.881, -63.788
+Parishs: 9
+
+#### Agua Salada
+
+Code: VE070501, Coordinates: 8.109, -63.607
+
+#### Catedral
+
+Code: VE070502, Coordinates: 8.142, -63.538
+
+#### José Antonio Páez (Jose Antonio Paez)
+
+Code: VE070503, Coordinates: 7.828, -63.533
+
+#### La Sabanita
+
+Code: VE070504, Coordinates: 8.094, -63.554
+
+#### Marhuanta
+
+Code: VE070505, Coordinates: 8.077, -63.447
+
+#### Orinoco
+
+Code: VE070507, Coordinates: 7.869, -63.812
+
+#### Panapana
+
+Code: VE070508, Coordinates: 8.069, -63.195
+
+#### Vista Hermosa
+
+Code: VE070506, Coordinates: 8.094, -63.524
+
+#### Zea
+
+Code: VE070509, Coordinates: 7.722, -64.005
+
+### Bolivariano Angostura
+
+Code: VE0707, Coordinates: 5.776, -63.489
+Parishs: 4
+
+#### Barceloneta
+
+Code: VE070702, Coordinates: 5.37, -63.29
+
+#### Capital Angostura
+
+Code: VE070701, Coordinates: 7.679, -63.156
+
+#### San Francisco
+
+Code: VE070703, Coordinates: 6.943, -63.624
+
+#### Santa Bárbara (Santa Barbara)
+
+Code: VE070704, Coordinates: 7.288, -63.238
+
+### Caroní (Caroni)
+
+Code: VE0701, Coordinates: 8.165, -62.783
+Parishs: 11
+
+#### Cachamay
+
+Code: VE070101, Coordinates: 8.346, -62.742
+
+#### Chirica
+
+Code: VE070102, Coordinates: 8.307, -62.625
+
+#### Cinco de Julio
+
+Code: VE070111, Coordinates: 8.383, -62.542
+
+#### Dalla Costa
+
+Code: VE070103, Coordinates: 8.307, -62.66
+
+#### Once de Abril
+
+Code: VE070104, Coordinates: 8.4, -62.613
+
+#### Pozo Verde
+
+Code: VE070109, Coordinates: 8.185, -62.664
+
+#### Simón Bolívar (Simon Bolivar)
+
+Code: VE070105, Coordinates: 8.365, -62.682
+
+#### Unare
+
+Code: VE070106, Coordinates: 8.198, -62.886
+
+#### Universidad
+
+Code: VE070107, Coordinates: 8.281, -62.709
+
+#### Vista Al Sol
+
+Code: VE070108, Coordinates: 8.332, -62.61
+
+#### Yocoima
+
+Code: VE070110, Coordinates: 8.314, -62.558
+
+### Cedeño (Cedeno)
+
+Code: VE0702, Coordinates: 6.771, -65.931
+Parishs: 6
+
+#### Altagracia
+
+Code: VE070202, Coordinates: 7.704, -65.596
+
+#### Ascensión Farreras (Ascension Farreras)
+
+Code: VE070203, Coordinates: 6.766, -65.272
+
+#### Guainiamo
+
+Code: VE070204, Coordinates: 6.462, -65.833
+
+#### La Urbana
+
+Code: VE070205, Coordinates: 6.517, -66.387
+
+#### Pijiguaos
+
+Code: VE070206, Coordinates: 6.222, -66.901
+
+#### Sección Capital Cedeño (Seccion Capital Cedeno)
+
+Code: VE070201, Coordinates: 6.813, -66.15
+
+### El Callao
+
+Code: VE0703, Coordinates: 7.21, -61.768
+Parishs: 1
+
+#### Sección Capital el Callao (Seccion Capital el Callao)
+
+Code: VE070301, Coordinates: 7.21, -61.768
+
+### Gran Sabana
+
+Code: VE0704, Coordinates: 5.203, -61.599
+Parishs: 2
+
+#### Ikabaru
+
+Code: VE070402, Coordinates: 4.499, -61.787
+
+#### Sección Capital Gran Sabana (Seccion Capital Gran Sabana)
+
+Code: VE070401, Coordinates: 5.384, -61.854
+
+### Padre Pedro Chien
+
+Code: VE0711, Coordinates: 8.004, -61.894
+Parishs: 1
+
+#### Sección Capital Padre Pedro Chien (Seccion Capital Padre Pedro Chien)
+
+Code: VE071101, Coordinates: 8.004, -61.894
+
+### Piar
+
+Code: VE0706, Coordinates: 7.305, -62.536
+Parishs: 3
+
+#### Andrés Eloy Blanco (Andres Eloy Blanco)
+
+Code: VE070602, Coordinates: 8.038, -62.778
+
+#### Pedro Cova
+
+Code: VE070603, Coordinates: 6.973, -62.562
+
+#### Sección Capital Piar (Seccion Capital Piar)
+
+Code: VE070601, Coordinates: 7.972, -62.575
+
+### Roscio
+
+Code: VE0708, Coordinates: 7.148, -62.122
+Parishs: 2
+
+#### Salom
+
+Code: VE070802, Coordinates: 7.746, -61.71
+
+#### Sección Capital Roscio (Seccion Capital Roscio)
+
+Code: VE070801, Coordinates: 7.072, -62.113
+
+### Sifontes
+
+Code: VE0709, Coordinates: 6.903, -61.056
+Parishs: 3
+
+#### Dalla Costa
+
+Code: VE070902, Coordinates: 6.678, -61.558
+
+#### San Isidro
+
+Code: VE070903, Coordinates: 6.192, -61.605
+
+#### Sección Capital Sifontes (Seccion Capital Sifontes)
+
+Code: VE070901, Coordinates: 7.366, -61.138
+
+### Sucre
+
+Code: VE0710, Coordinates: 5.971, -64.593
+Parishs: 5
+
+#### Ariapo
+
+Code: VE071002, Coordinates: 5.581, -64.632
+
+#### Guarataro
+
+Code: VE071003, Coordinates: 7.414, -64.779
+
+#### Las Majadas
+
+Code: VE071004, Coordinates: 7.472, -64.629
+
+#### Motiaco
+
+Code: VE071005, Coordinates: 7.171, -64.104
+
+#### Sección Capital Sucre (Seccion Capital Sucre)
+
+Code: VE071001, Coordinates: 7.366, -65.036
+

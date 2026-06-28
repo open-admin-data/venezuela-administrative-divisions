@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE110501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Carirubana",
+      "en": "Carirubana",
+      "slug": "carirubana-ve110501"
+    },
+    "code": {
+      "id": "VE110501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1105",
+      "level": 2,
+      "name": {
+        "local": "Carirubana",
+        "en": "Carirubana",
+        "slug": "carirubana-ve1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1105",
+        "level": 2,
+        "name": {
+          "local": "Carirubana",
+          "en": "Carirubana",
+          "slug": "carirubana-ve1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.712",
+      "lon": "-70.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Norte",
+      "en": "Norte",
+      "slug": "norte-ve110502"
+    },
+    "code": {
+      "id": "VE110502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1105",
+      "level": 2,
+      "name": {
+        "local": "Carirubana",
+        "en": "Carirubana",
+        "slug": "carirubana-ve1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1105",
+        "level": 2,
+        "name": {
+          "local": "Carirubana",
+          "en": "Carirubana",
+          "slug": "carirubana-ve1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.723",
+      "lon": "-70.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Punta Cardón",
+      "en": "Punta Cardon",
+      "slug": "punta-cardon-ve110503"
+    },
+    "code": {
+      "id": "VE110503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1105",
+      "level": 2,
+      "name": {
+        "local": "Carirubana",
+        "en": "Carirubana",
+        "slug": "carirubana-ve1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1105",
+        "level": 2,
+        "name": {
+          "local": "Carirubana",
+          "en": "Carirubana",
+          "slug": "carirubana-ve1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.698",
+      "lon": "-70.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE110504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-ve110504"
+    },
+    "code": {
+      "id": "VE110504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1105",
+      "level": 2,
+      "name": {
+        "local": "Carirubana",
+        "en": "Carirubana",
+        "slug": "carirubana-ve1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE11",
+        "level": 1,
+        "name": {
+          "local": "Falcón",
+          "en": "Falcon",
+          "slug": "falcon-ve11"
+        }
+      },
+      {
+        "id": "VE1105",
+        "level": 2,
+        "name": {
+          "local": "Carirubana",
+          "en": "Carirubana",
+          "slug": "carirubana-ve1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.74",
+      "lon": "-69.928"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

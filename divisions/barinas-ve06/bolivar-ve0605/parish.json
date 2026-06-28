@@ -1,0 +1,164 @@
+[
+  {
+    "id": "VE060502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altamira",
+      "en": "Altamira",
+      "slug": "altamira-ve060502"
+    },
+    "code": {
+      "id": "VE060502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0605",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0605",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.83",
+      "lon": "-70.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Barinitas",
+      "en": "Barinitas",
+      "slug": "barinitas-ve060501"
+    },
+    "code": {
+      "id": "VE060501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0605",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0605",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.72",
+      "lon": "-70.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE060503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Calderas",
+      "en": "Calderas",
+      "slug": "calderas-ve060503"
+    },
+    "code": {
+      "id": "VE060503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0605",
+      "level": 2,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve0605"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE06",
+        "level": 1,
+        "name": {
+          "local": "Barinas",
+          "en": "Barinas",
+          "slug": "barinas-ve06"
+        }
+      },
+      {
+        "id": "VE0605",
+        "level": 2,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve0605"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.904",
+      "lon": "-70.446"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,660 @@
+[
+  {
+    "id": "VE0801",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bejuma",
+      "en": "Bejuma",
+      "slug": "bejuma-ve0801"
+    },
+    "code": {
+      "id": "VE0801",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.225",
+      "lon": "-68.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0802",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Carlos Arvelo",
+      "en": "Carlos Arvelo",
+      "slug": "carlos-arvelo-ve0802"
+    },
+    "code": {
+      "id": "VE0802",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.983",
+      "lon": "-67.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0803",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diego Ibarra",
+      "en": "Diego Ibarra",
+      "slug": "diego-ibarra-ve0803"
+    },
+    "code": {
+      "id": "VE0803",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.29",
+      "lon": "-67.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0804",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guacara",
+      "en": "Guacara",
+      "slug": "guacara-ve0804"
+    },
+    "code": {
+      "id": "VE0804",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.263",
+      "lon": "-67.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0805",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juan José Mora",
+      "en": "Juan Jose Mora",
+      "slug": "juan-jose-mora-ve0805"
+    },
+    "code": {
+      "id": "VE0805",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.44",
+      "lon": "-68.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0806",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertador",
+      "en": "Libertador",
+      "slug": "libertador-ve0806"
+    },
+    "code": {
+      "id": "VE0806",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.056",
+      "lon": "-68.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0807",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Los Guayos",
+      "en": "Los Guayos",
+      "slug": "los-guayos-ve0807"
+    },
+    "code": {
+      "id": "VE0807",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.152",
+      "lon": "-67.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0808",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve0808"
+    },
+    "code": {
+      "id": "VE0808",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.108",
+      "lon": "-68.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0809",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Montalbán",
+      "en": "Montalban",
+      "slug": "montalban-ve0809"
+    },
+    "code": {
+      "id": "VE0809",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.212",
+      "lon": "-68.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0810",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Naguanagua",
+      "en": "Naguanagua",
+      "slug": "naguanagua-ve0810"
+    },
+    "code": {
+      "id": "VE0810",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.285",
+      "lon": "-68.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0811",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Puerto Cabello",
+      "en": "Puerto Cabello",
+      "slug": "puerto-cabello-ve0811"
+    },
+    "code": {
+      "id": "VE0811",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.409",
+      "lon": "-68.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0812",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Diego",
+      "en": "San Diego",
+      "slug": "san-diego-ve0812"
+    },
+    "code": {
+      "id": "VE0812",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.271",
+      "lon": "-67.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0813",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Joaquín",
+      "en": "San Joaquin",
+      "slug": "san-joaquin-ve0813"
+    },
+    "code": {
+      "id": "VE0813",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.277",
+      "lon": "-67.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0814",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Valencia",
+      "en": "Valencia",
+      "slug": "valencia-ve0814"
+    },
+    "code": {
+      "id": "VE0814",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE08",
+        "level": 1,
+        "name": {
+          "local": "Carabobo",
+          "en": "Carabobo",
+          "slug": "carabobo-ve08"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.023",
+      "lon": "-68.003"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

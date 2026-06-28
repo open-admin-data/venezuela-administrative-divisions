@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE050902",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Guiripa",
+      "en": "No Urbana Guiripa",
+      "slug": "no-urbana-guiripa-ve050902"
+    },
+    "code": {
+      "id": "VE050902",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0509",
+      "level": 2,
+      "name": {
+        "local": "San Casimiro",
+        "en": "San Casimiro",
+        "slug": "san-casimiro-ve0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0509",
+        "level": 2,
+        "name": {
+          "local": "San Casimiro",
+          "en": "San Casimiro",
+          "slug": "san-casimiro-ve0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.04",
+      "lon": "-67.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050903",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Ollas de Caramacate",
+      "en": "No Urbana Ollas de Caramacate",
+      "slug": "no-urbana-ollas-de-caramacate-ve050903"
+    },
+    "code": {
+      "id": "VE050903",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0509",
+      "level": 2,
+      "name": {
+        "local": "San Casimiro",
+        "en": "San Casimiro",
+        "slug": "san-casimiro-ve0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0509",
+        "level": 2,
+        "name": {
+          "local": "San Casimiro",
+          "en": "San Casimiro",
+          "slug": "san-casimiro-ve0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.959",
+      "lon": "-66.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050904",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "No Urbana Valle Morín",
+      "en": "No Urbana Valle Morin",
+      "slug": "no-urbana-valle-morin-ve050904"
+    },
+    "code": {
+      "id": "VE050904",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0509",
+      "level": 2,
+      "name": {
+        "local": "San Casimiro",
+        "en": "San Casimiro",
+        "slug": "san-casimiro-ve0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0509",
+        "level": 2,
+        "name": {
+          "local": "San Casimiro",
+          "en": "San Casimiro",
+          "slug": "san-casimiro-ve0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.959",
+      "lon": "-66.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE050901",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Casimiro",
+      "en": "San Casimiro",
+      "slug": "san-casimiro-ve050901"
+    },
+    "code": {
+      "id": "VE050901",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0509",
+      "level": 2,
+      "name": {
+        "local": "San Casimiro",
+        "en": "San Casimiro",
+        "slug": "san-casimiro-ve0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0509",
+        "level": 2,
+        "name": {
+          "local": "San Casimiro",
+          "en": "San Casimiro",
+          "slug": "san-casimiro-ve0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.978",
+      "lon": "-67.018"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

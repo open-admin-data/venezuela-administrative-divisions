@@ -1,0 +1,56 @@
+[
+  {
+    "id": "VE050601",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Capital José Rafael Revenga",
+      "en": "Capital Jose Rafael Revenga",
+      "slug": "capital-jose-rafael-revenga-ve050601"
+    },
+    "code": {
+      "id": "VE050601",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0506",
+      "level": 2,
+      "name": {
+        "local": "José Rafael Revenga",
+        "en": "Jose Rafael Revenga",
+        "slug": "jose-rafael-revenga-ve0506"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE05",
+        "level": 1,
+        "name": {
+          "local": "Aragua",
+          "en": "Aragua",
+          "slug": "aragua-ve05"
+        }
+      },
+      {
+        "id": "VE0506",
+        "level": 2,
+        "name": {
+          "local": "José Rafael Revenga",
+          "en": "Jose Rafael Revenga",
+          "slug": "jose-rafael-revenga-ve0506"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.264",
+      "lon": "-67.247"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

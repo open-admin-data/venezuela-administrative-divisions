@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE151102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Cartanal",
+      "en": "El Cartanal",
+      "slug": "el-cartanal-ve151102"
+    },
+    "code": {
+      "id": "VE151102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1511",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve1511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1511",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve1511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.251",
+      "lon": "-66.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE151101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Teresa del Tuy",
+      "en": "Santa Teresa del Tuy",
+      "slug": "santa-teresa-del-tuy-ve151101"
+    },
+    "code": {
+      "id": "VE151101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1511",
+      "level": 2,
+      "name": {
+        "local": "Independencia",
+        "en": "Independencia",
+        "slug": "independencia-ve1511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE15",
+        "level": 1,
+        "name": {
+          "local": "Miranda",
+          "en": "Miranda",
+          "slug": "miranda-ve15"
+        }
+      },
+      {
+        "id": "VE1511",
+        "level": 2,
+        "name": {
+          "local": "Independencia",
+          "en": "Independencia",
+          "slug": "independencia-ve1511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.174",
+      "lon": "-66.586"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

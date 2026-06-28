@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "VE010122",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "23 de Enero",
+      "en": "23 de Enero",
+      "slug": "23-de-enero-ve010122"
+    },
+    "code": {
+      "id": "VE010122",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.507",
+      "lon": "-66.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010101",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Altagracia",
+      "en": "Altagracia",
+      "slug": "altagracia-ve010101"
+    },
+    "code": {
+      "id": "VE010101",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.532",
+      "lon": "-66.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010102",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Antimano",
+      "en": "Antimano",
+      "slug": "antimano-ve010102"
+    },
+    "code": {
+      "id": "VE010102",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.468",
+      "lon": "-66.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010103",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Candelaria",
+      "en": "Candelaria",
+      "slug": "candelaria-ve010103"
+    },
+    "code": {
+      "id": "VE010103",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.507",
+      "lon": "-66.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010104",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Caricuao",
+      "en": "Caricuao",
+      "slug": "caricuao-ve010104"
+    },
+    "code": {
+      "id": "VE010104",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.425",
+      "lon": "-66.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010105",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Catedral",
+      "en": "Catedral",
+      "slug": "catedral-ve010105"
+    },
+    "code": {
+      "id": "VE010105",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.506",
+      "lon": "-66.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010106",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Coche",
+      "en": "Coche",
+      "slug": "coche-ve010106"
+    },
+    "code": {
+      "id": "VE010106",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.434",
+      "lon": "-66.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010107",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Junquito",
+      "en": "El Junquito",
+      "slug": "el-junquito-ve010107"
+    },
+    "code": {
+      "id": "VE010107",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.495",
+      "lon": "-67.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010108",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Paraíso",
+      "en": "El Paraiso",
+      "slug": "el-paraiso-ve010108"
+    },
+    "code": {
+      "id": "VE010108",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.485",
+      "lon": "-66.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010109",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Recreo",
+      "en": "El Recreo",
+      "slug": "el-recreo-ve010109"
+    },
+    "code": {
+      "id": "VE010109",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.516",
+      "lon": "-66.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010110",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Valle",
+      "en": "El Valle",
+      "slug": "el-valle-ve010110"
+    },
+    "code": {
+      "id": "VE010110",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.443",
+      "lon": "-66.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010111",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Pastora",
+      "en": "La Pastora",
+      "slug": "la-pastora-ve010111"
+    },
+    "code": {
+      "id": "VE010111",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.532",
+      "lon": "-66.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010112",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Vega",
+      "en": "La Vega",
+      "slug": "la-vega-ve010112"
+    },
+    "code": {
+      "id": "VE010112",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.463",
+      "lon": "-66.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010113",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Macarao",
+      "en": "Macarao",
+      "slug": "macarao-ve010113"
+    },
+    "code": {
+      "id": "VE010113",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.423",
+      "lon": "-67.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010114",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Agustín",
+      "en": "San Agustin",
+      "slug": "san-agustin-ve010114"
+    },
+    "code": {
+      "id": "VE010114",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.496",
+      "lon": "-66.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010115",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Bernandino",
+      "en": "San Bernandino",
+      "slug": "san-bernandino-ve010115"
+    },
+    "code": {
+      "id": "VE010115",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.532",
+      "lon": "-66.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010116",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-ve010116"
+    },
+    "code": {
+      "id": "VE010116",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.532",
+      "lon": "-66.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010117",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-ve010117"
+    },
+    "code": {
+      "id": "VE010117",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.497",
+      "lon": "-66.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010118",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San Pedro",
+      "en": "San Pedro",
+      "slug": "san-pedro-ve010118"
+    },
+    "code": {
+      "id": "VE010118",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.481",
+      "lon": "-66.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010119",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Rosalía",
+      "en": "Santa Rosalia",
+      "slug": "santa-rosalia-ve010119"
+    },
+    "code": {
+      "id": "VE010119",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.483",
+      "lon": "-66.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010120",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Santa Teresa",
+      "en": "Santa Teresa",
+      "slug": "santa-teresa-ve010120"
+    },
+    "code": {
+      "id": "VE010120",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.497",
+      "lon": "-66.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE010121",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve010121"
+    },
+    "code": {
+      "id": "VE010121",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0101",
+      "level": 2,
+      "name": {
+        "local": "Libertador",
+        "en": "Libertador",
+        "slug": "libertador-ve0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE01",
+        "level": 1,
+        "name": {
+          "local": "Distrito Capital",
+          "en": "Distrito Capital",
+          "slug": "distrito-capital-ve01"
+        }
+      },
+      {
+        "id": "VE0101",
+        "level": 2,
+        "name": {
+          "local": "Libertador",
+          "en": "Libertador",
+          "slug": "libertador-ve0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.528",
+      "lon": "-66.966"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

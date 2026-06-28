@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE190201",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José de Aerocuar",
+      "en": "San Jose de Aerocuar",
+      "slug": "san-jose-de-aerocuar-ve190201"
+    },
+    "code": {
+      "id": "VE190201",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1902",
+      "level": 2,
+      "name": {
+        "local": "Andrés Mata",
+        "en": "Andres Mata",
+        "slug": "andres-mata-ve1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1902",
+        "level": 2,
+        "name": {
+          "local": "Andrés Mata",
+          "en": "Andres Mata",
+          "slug": "andres-mata-ve1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.597",
+      "lon": "-63.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE190202",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Tavera Acosta",
+      "en": "Tavera Acosta",
+      "slug": "tavera-acosta-ve190202"
+    },
+    "code": {
+      "id": "VE190202",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE1902",
+      "level": 2,
+      "name": {
+        "local": "Andrés Mata",
+        "en": "Andres Mata",
+        "slug": "andres-mata-ve1902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE19",
+        "level": 1,
+        "name": {
+          "local": "Sucre",
+          "en": "Sucre",
+          "slug": "sucre-ve19"
+        }
+      },
+      {
+        "id": "VE1902",
+        "level": 2,
+        "name": {
+          "local": "Andrés Mata",
+          "en": "Andres Mata",
+          "slug": "andres-mata-ve1902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.462",
+      "lon": "-63.335"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

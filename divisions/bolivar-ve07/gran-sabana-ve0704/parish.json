@@ -1,0 +1,110 @@
+[
+  {
+    "id": "VE070402",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Ikabaru",
+      "en": "Ikabaru",
+      "slug": "ikabaru-ve070402"
+    },
+    "code": {
+      "id": "VE070402",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0704",
+      "level": 2,
+      "name": {
+        "local": "Gran Sabana",
+        "en": "Gran Sabana",
+        "slug": "gran-sabana-ve0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0704",
+        "level": 2,
+        "name": {
+          "local": "Gran Sabana",
+          "en": "Gran Sabana",
+          "slug": "gran-sabana-ve0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "4.499",
+      "lon": "-61.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE070401",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Sección Capital Gran Sabana",
+      "en": "Seccion Capital Gran Sabana",
+      "slug": "seccion-capital-gran-sabana-ve070401"
+    },
+    "code": {
+      "id": "VE070401",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0704",
+      "level": 2,
+      "name": {
+        "local": "Gran Sabana",
+        "en": "Gran Sabana",
+        "slug": "gran-sabana-ve0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      },
+      {
+        "id": "VE0704",
+        "level": 2,
+        "name": {
+          "local": "Gran Sabana",
+          "en": "Gran Sabana",
+          "slug": "gran-sabana-ve0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.384",
+      "lon": "-61.854"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

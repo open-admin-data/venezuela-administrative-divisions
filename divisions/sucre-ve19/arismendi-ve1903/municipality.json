@@ -1,0 +1,47 @@
+{
+  "id": "VE1903",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Arismendi",
+    "en": "Arismendi",
+    "slug": "arismendi-ve1903"
+  },
+  "code": {
+    "id": "VE1903",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE19",
+    "level": 1,
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve19"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE19",
+      "level": 1,
+      "name": {
+        "local": "Sucre",
+        "en": "Sucre",
+        "slug": "sucre-ve19"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.68",
+    "lon": "-63.045"
+  },
+  "metadata": {},
+  "source": {}
+}

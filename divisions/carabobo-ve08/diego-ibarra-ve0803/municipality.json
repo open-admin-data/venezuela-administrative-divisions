@@ -1,0 +1,47 @@
+{
+  "id": "VE0803",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Diego Ibarra",
+    "en": "Diego Ibarra",
+    "slug": "diego-ibarra-ve0803"
+  },
+  "code": {
+    "id": "VE0803",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE08",
+    "level": 1,
+    "name": {
+      "local": "Carabobo",
+      "en": "Carabobo",
+      "slug": "carabobo-ve08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE08",
+      "level": 1,
+      "name": {
+        "local": "Carabobo",
+        "en": "Carabobo",
+        "slug": "carabobo-ve08"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.29",
+    "lon": "-67.698"
+  },
+  "metadata": {},
+  "source": {}
+}

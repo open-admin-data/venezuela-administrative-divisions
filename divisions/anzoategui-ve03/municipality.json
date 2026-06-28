@@ -1,0 +1,989 @@
+[
+  {
+    "id": "VE0301",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anaco",
+      "en": "Anaco",
+      "slug": "anaco-ve0301"
+    },
+    "code": {
+      "id": "VE0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.303",
+      "lon": "-64.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0302",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve0302"
+    },
+    "code": {
+      "id": "VE0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.286",
+      "lon": "-64.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0321",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Diego Bautista Urbaneja",
+      "en": "Diego Bautista Urbaneja",
+      "slug": "diego-bautista-urbaneja-ve0321"
+    },
+    "code": {
+      "id": "VE0321",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.291",
+      "lon": "-64.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0303",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fernando de Peñalver",
+      "en": "Fernando de Penalver",
+      "slug": "fernando-de-penalver-ve0303"
+    },
+    "code": {
+      "id": "VE0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.962",
+      "lon": "-64.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0305",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Francisco de Miranda",
+      "en": "Francisco de Miranda",
+      "slug": "francisco-de-miranda-ve0305"
+    },
+    "code": {
+      "id": "VE0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.446",
+      "lon": "-64.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0304",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Francisco del Carmen Carvajal",
+      "en": "Francisco del Carmen Carvajal",
+      "slug": "francisco-del-carmen-carvajal-ve0304"
+    },
+    "code": {
+      "id": "VE0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.88",
+      "lon": "-65.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0306",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Guanta",
+      "en": "Guanta",
+      "slug": "guanta-ve0306"
+    },
+    "code": {
+      "id": "VE0306",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.217",
+      "lon": "-64.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0307",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Independencia",
+      "en": "Independencia",
+      "slug": "independencia-ve0307"
+    },
+    "code": {
+      "id": "VE0307",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.527",
+      "lon": "-63.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0310",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "José Gregorio Monagas",
+      "en": "Jose Gregorio Monagas",
+      "slug": "jose-gregorio-monagas-ve0310"
+    },
+    "code": {
+      "id": "VE0310",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.212",
+      "lon": "-64.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0308",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juan Antonio Sotillo",
+      "en": "Juan Antonio Sotillo",
+      "slug": "juan-antonio-sotillo-ve0308"
+    },
+    "code": {
+      "id": "VE0308",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.169",
+      "lon": "-64.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0309",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Juan Manuel Cajigal",
+      "en": "Juan Manuel Cajigal",
+      "slug": "juan-manuel-cajigal-ve0309"
+    },
+    "code": {
+      "id": "VE0309",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.622",
+      "lon": "-65.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0311",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Libertad",
+      "en": "Libertad",
+      "slug": "libertad-ve0311"
+    },
+    "code": {
+      "id": "VE0311",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.806",
+      "lon": "-64.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0312",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Manuel Ezequiel Bruzual",
+      "en": "Manuel Ezequiel Bruzual",
+      "slug": "manuel-ezequiel-bruzual-ve0312"
+    },
+    "code": {
+      "id": "VE0312",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.869",
+      "lon": "-65.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0313",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pedro María Freites",
+      "en": "Pedro Maria Freites",
+      "slug": "pedro-maria-freites-ve0313"
+    },
+    "code": {
+      "id": "VE0313",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.464",
+      "lon": "-64.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0314",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piritu",
+      "en": "Piritu",
+      "slug": "piritu-ve0314"
+    },
+    "code": {
+      "id": "VE0314",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.932",
+      "lon": "-65.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0315",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San José de Guanipa",
+      "en": "San Jose de Guanipa",
+      "slug": "san-jose-de-guanipa-ve0315"
+    },
+    "code": {
+      "id": "VE0315",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.745",
+      "lon": "-63.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0316",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "San Juan de Capistrano",
+      "en": "San Juan de Capistrano",
+      "slug": "san-juan-de-capistrano-ve0316"
+    },
+    "code": {
+      "id": "VE0316",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.083",
+      "lon": "-65.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0317",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-ve0317"
+    },
+    "code": {
+      "id": "VE0317",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.256",
+      "lon": "-64.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0318",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simón Bolívar",
+      "en": "Simon Bolivar",
+      "slug": "simon-bolivar-ve0318"
+    },
+    "code": {
+      "id": "VE0318",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.953",
+      "lon": "-64.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0319",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Simón Rodríguez",
+      "en": "Simon Rodriguez",
+      "slug": "simon-rodriguez-ve0319"
+    },
+    "code": {
+      "id": "VE0319",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.757",
+      "lon": "-64.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0320",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sir Arthur Mc Gregor",
+      "en": "Sir Arthur Mc Gregor",
+      "slug": "sir-arthur-mc-gregor-ve0320"
+    },
+    "code": {
+      "id": "VE0320",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE03",
+      "level": 1,
+      "name": {
+        "local": "Anzoátegui",
+        "en": "Anzoategui",
+        "slug": "anzoategui-ve03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.181",
+      "lon": "-64.993"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

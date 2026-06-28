@@ -1,0 +1,47 @@
+{
+  "id": "VE0509",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "San Casimiro",
+    "en": "San Casimiro",
+    "slug": "san-casimiro-ve0509"
+  },
+  "code": {
+    "id": "VE0509",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.978",
+    "lon": "-66.903"
+  },
+  "metadata": {},
+  "source": {}
+}

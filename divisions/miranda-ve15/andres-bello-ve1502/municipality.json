@@ -1,0 +1,47 @@
+{
+  "id": "VE1502",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Andrés Bello",
+    "en": "Andres Bello",
+    "slug": "andres-bello-ve1502"
+  },
+  "code": {
+    "id": "VE1502",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE15",
+    "level": 1,
+    "name": {
+      "local": "Miranda",
+      "en": "Miranda",
+      "slug": "miranda-ve15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE15",
+      "level": 1,
+      "name": {
+        "local": "Miranda",
+        "en": "Miranda",
+        "slug": "miranda-ve15"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.294",
+    "lon": "-66.016"
+  },
+  "metadata": {},
+  "source": {}
+}

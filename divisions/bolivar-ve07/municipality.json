@@ -1,0 +1,519 @@
+[
+  {
+    "id": "VE0705",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Angostura del Orinoco",
+      "en": "Angostura del Orinoco",
+      "slug": "angostura-del-orinoco-ve0705"
+    },
+    "code": {
+      "id": "VE0705",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.881",
+      "lon": "-63.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0707",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Bolivariano Angostura",
+      "en": "Bolivariano Angostura",
+      "slug": "bolivariano-angostura-ve0707"
+    },
+    "code": {
+      "id": "VE0707",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.776",
+      "lon": "-63.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0701",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Caroní",
+      "en": "Caroni",
+      "slug": "caroni-ve0701"
+    },
+    "code": {
+      "id": "VE0701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.165",
+      "lon": "-62.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0702",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Cedeño",
+      "en": "Cedeno",
+      "slug": "cedeno-ve0702"
+    },
+    "code": {
+      "id": "VE0702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.771",
+      "lon": "-65.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0703",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "El Callao",
+      "en": "El Callao",
+      "slug": "el-callao-ve0703"
+    },
+    "code": {
+      "id": "VE0703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.21",
+      "lon": "-61.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0704",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gran Sabana",
+      "en": "Gran Sabana",
+      "slug": "gran-sabana-ve0704"
+    },
+    "code": {
+      "id": "VE0704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.203",
+      "lon": "-61.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0711",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Padre Pedro Chien",
+      "en": "Padre Pedro Chien",
+      "slug": "padre-pedro-chien-ve0711"
+    },
+    "code": {
+      "id": "VE0711",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 1
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.004",
+      "lon": "-61.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0706",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Piar",
+      "en": "Piar",
+      "slug": "piar-ve0706"
+    },
+    "code": {
+      "id": "VE0706",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.305",
+      "lon": "-62.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0708",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Roscio",
+      "en": "Roscio",
+      "slug": "roscio-ve0708"
+    },
+    "code": {
+      "id": "VE0708",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.148",
+      "lon": "-62.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0709",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sifontes",
+      "en": "Sifontes",
+      "slug": "sifontes-ve0709"
+    },
+    "code": {
+      "id": "VE0709",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "6.903",
+      "lon": "-61.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE0710",
+    "level": 2,
+    "level_name": {
+      "local": "Municipio",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sucre",
+      "en": "Sucre",
+      "slug": "sucre-ve0710"
+    },
+    "code": {
+      "id": "VE0710",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE07",
+      "level": 1,
+      "name": {
+        "local": "Bolívar",
+        "en": "Bolivar",
+        "slug": "bolivar-ve07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE07",
+        "level": 1,
+        "name": {
+          "local": "Bolívar",
+          "en": "Bolivar",
+          "slug": "bolivar-ve07"
+        }
+      }
+    ],
+    "children_count": {
+      "parish": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "5.971",
+      "lon": "-64.593"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

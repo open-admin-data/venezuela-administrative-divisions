@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE1001,Antonio Díaz,Antonio Diaz,antonio-diaz-ve1001,VE1001,6,8.619,-61.148
+VE1002,Casacoima,Casacoima,casacoima-ve1002,VE1002,5,8.499,-62.091
+VE1003,Pedernales,Pedernales,pedernales-ve1003,VE1003,2,9.704,-62.139
+VE1004,Tucupita,Tucupita,tucupita-ve1004,VE1004,8,9.246,-61.714

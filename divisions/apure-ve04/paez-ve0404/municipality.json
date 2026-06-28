@@ -1,0 +1,47 @@
+{
+  "id": "VE0404",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "Páez",
+    "en": "Paez",
+    "slug": "paez-ve0404"
+  },
+  "code": {
+    "id": "VE0404",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE04",
+    "level": 1,
+    "name": {
+      "local": "Apure",
+      "en": "Apure",
+      "slug": "apure-ve04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE04",
+      "level": 1,
+      "name": {
+        "local": "Apure",
+        "en": "Apure",
+        "slug": "apure-ve04"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.362",
+    "lon": "-70.086"
+  },
+  "metadata": {},
+  "source": {}
+}

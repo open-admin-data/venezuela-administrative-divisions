@@ -1,0 +1,47 @@
+{
+  "id": "VE0506",
+  "level": 2,
+  "level_name": {
+    "local": "Municipio",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "José Rafael Revenga",
+    "en": "Jose Rafael Revenga",
+    "slug": "jose-rafael-revenga-ve0506"
+  },
+  "code": {
+    "id": "VE0506",
+    "iso": null
+  },
+  "parent": {
+    "id": "VE05",
+    "level": 1,
+    "name": {
+      "local": "Aragua",
+      "en": "Aragua",
+      "slug": "aragua-ve05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "VE05",
+      "level": 1,
+      "name": {
+        "local": "Aragua",
+        "en": "Aragua",
+        "slug": "aragua-ve05"
+      }
+    }
+  ],
+  "children_count": {
+    "parish": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.264",
+    "lon": "-67.247"
+  },
+  "metadata": {},
+  "source": {}
+}

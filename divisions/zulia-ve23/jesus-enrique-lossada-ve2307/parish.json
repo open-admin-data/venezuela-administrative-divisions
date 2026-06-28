@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE230702",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "José Ramón Yepez",
+      "en": "Jose Ramon Yepez",
+      "slug": "jose-ramon-yepez-ve230702"
+    },
+    "code": {
+      "id": "VE230702",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2307",
+      "level": 2,
+      "name": {
+        "local": "Jesús Enrique Lossada",
+        "en": "Jesus Enrique Lossada",
+        "slug": "jesus-enrique-lossada-ve2307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2307",
+        "level": 2,
+        "name": {
+          "local": "Jesús Enrique Lossada",
+          "en": "Jesus Enrique Lossada",
+          "slug": "jesus-enrique-lossada-ve2307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.563",
+      "lon": "-72.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230701",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "La Concepción",
+      "en": "La Concepcion",
+      "slug": "la-concepcion-ve230701"
+    },
+    "code": {
+      "id": "VE230701",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2307",
+      "level": 2,
+      "name": {
+        "local": "Jesús Enrique Lossada",
+        "en": "Jesus Enrique Lossada",
+        "slug": "jesus-enrique-lossada-ve2307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2307",
+        "level": 2,
+        "name": {
+          "local": "Jesús Enrique Lossada",
+          "en": "Jesus Enrique Lossada",
+          "slug": "jesus-enrique-lossada-ve2307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.623",
+      "lon": "-71.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230703",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Mariano Parra León",
+      "en": "Mariano Parra Leon",
+      "slug": "mariano-parra-leon-ve230703"
+    },
+    "code": {
+      "id": "VE230703",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2307",
+      "level": 2,
+      "name": {
+        "local": "Jesús Enrique Lossada",
+        "en": "Jesus Enrique Lossada",
+        "slug": "jesus-enrique-lossada-ve2307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2307",
+        "level": 2,
+        "name": {
+          "local": "Jesús Enrique Lossada",
+          "en": "Jesus Enrique Lossada",
+          "slug": "jesus-enrique-lossada-ve2307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.563",
+      "lon": "-71.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE230704",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-ve230704"
+    },
+    "code": {
+      "id": "VE230704",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE2307",
+      "level": 2,
+      "name": {
+        "local": "Jesús Enrique Lossada",
+        "en": "Jesus Enrique Lossada",
+        "slug": "jesus-enrique-lossada-ve2307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE23",
+        "level": 1,
+        "name": {
+          "local": "Zulia",
+          "en": "Zulia",
+          "slug": "zulia-ve23"
+        }
+      },
+      {
+        "id": "VE2307",
+        "level": 2,
+        "name": {
+          "local": "Jesús Enrique Lossada",
+          "en": "Jesus Enrique Lossada",
+          "slug": "jesus-enrique-lossada-ve2307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.697",
+      "lon": "-71.854"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

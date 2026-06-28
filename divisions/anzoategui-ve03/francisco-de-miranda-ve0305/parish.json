@@ -1,0 +1,218 @@
+[
+  {
+    "id": "VE030502",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Atapirire",
+      "en": "Atapirire",
+      "slug": "atapirire-ve030502"
+    },
+    "code": {
+      "id": "VE030502",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0305",
+      "level": 2,
+      "name": {
+        "local": "Francisco de Miranda",
+        "en": "Francisco de Miranda",
+        "slug": "francisco-de-miranda-ve0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0305",
+        "level": 2,
+        "name": {
+          "local": "Francisco de Miranda",
+          "en": "Francisco de Miranda",
+          "slug": "francisco-de-miranda-ve0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.526",
+      "lon": "-64.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030503",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Boca del Pao",
+      "en": "Boca del Pao",
+      "slug": "boca-del-pao-ve030503"
+    },
+    "code": {
+      "id": "VE030503",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0305",
+      "level": 2,
+      "name": {
+        "local": "Francisco de Miranda",
+        "en": "Francisco de Miranda",
+        "slug": "francisco-de-miranda-ve0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0305",
+        "level": 2,
+        "name": {
+          "local": "Francisco de Miranda",
+          "en": "Francisco de Miranda",
+          "slug": "francisco-de-miranda-ve0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.104",
+      "lon": "-64.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030504",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "El Pao",
+      "en": "El Pao",
+      "slug": "el-pao-ve030504"
+    },
+    "code": {
+      "id": "VE030504",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0305",
+      "level": 2,
+      "name": {
+        "local": "Francisco de Miranda",
+        "en": "Francisco de Miranda",
+        "slug": "francisco-de-miranda-ve0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0305",
+        "level": 2,
+        "name": {
+          "local": "Francisco de Miranda",
+          "en": "Francisco de Miranda",
+          "slug": "francisco-de-miranda-ve0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.749",
+      "lon": "-64.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "VE030501",
+    "level": 3,
+    "level_name": {
+      "local": "Parroquia",
+      "en": "Parish"
+    },
+    "name": {
+      "local": "Francisco de Miranda",
+      "en": "Francisco de Miranda",
+      "slug": "francisco-de-miranda-ve030501"
+    },
+    "code": {
+      "id": "VE030501",
+      "iso": null
+    },
+    "parent": {
+      "id": "VE0305",
+      "level": 2,
+      "name": {
+        "local": "Francisco de Miranda",
+        "en": "Francisco de Miranda",
+        "slug": "francisco-de-miranda-ve0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "VE03",
+        "level": 1,
+        "name": {
+          "local": "Anzoátegui",
+          "en": "Anzoategui",
+          "slug": "anzoategui-ve03"
+        }
+      },
+      {
+        "id": "VE0305",
+        "level": 2,
+        "name": {
+          "local": "Francisco de Miranda",
+          "en": "Francisco de Miranda",
+          "slug": "francisco-de-miranda-ve0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.811",
+      "lon": "-64.728"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,26 @@
+id,name.local,name.en,name.slug,code.id,children_count.parish,geo.lat,geo.lon
+VE1101,Acosta,Acosta,acosta-ve1101,VE1101,4,11.161,-68.512
+VE1102,Bolívar,Bolivar,bolivar-ve1102,VE1102,3,11.075,-69.647
+VE1103,Buchivacoa,Buchivacoa,buchivacoa-ve1103,VE1103,6,10.817,-70.784
+VE1104,Cacique Manaure,Cacique Manaure,cacique-manaure-ve1104,VE1104,1,10.998,-68.549
+VE1105,Carirubana,Carirubana,carirubana-ve1105,VE1105,4,11.727,-70.014
+VE1106,Colina,Colina,colina-ve1106,VE1106,5,11.314,-69.452
+VE1107,Dabajuro,Dabajuro,dabajuro-ve1107,VE1107,1,10.708,-70.619
+VE1108,Democracia,Democracia,democracia-ve1108,VE1108,5,10.88,-70.249
+VE1109,Falcón,Falcon,falcon-ve1109,VE1109,9,11.853,-69.991
+VE1110,Federación,Federacion,federacion-ve1110,VE1110,5,10.825,-69.577
+VE1111,Jacura,Jacura,jacura-ve1111,VE1111,3,10.974,-68.898
+VE1112,Los Taques,Los Taques,los-taques-ve1112,VE1112,2,11.837,-70.222
+VE1113,Mauroa,Mauroa,mauroa-ve1113,VE1113,3,10.784,-70.99
+VE1114,Miranda,Miranda,miranda-ve1114,VE1114,7,11.335,-69.86
+VE1115,Monseñor Iturriza,Monsenor Iturriza,monsenor-iturriza-ve1115,VE1115,3,10.855,-68.661
+VE1116,Palmasola,Palmasola,palmasola-ve1116,VE1116,1,10.671,-68.56
+VE1117,Petit,Petit,petit-ve1117,VE1117,3,11.071,-69.405
+VE1118,Piritu,Piritu,piritu-ve1118,VE1118,2,11.341,-68.989
+VE1119,San Francisco,San Francisco,san-francisco-ve1119,VE1119,1,11.158,-68.716
+VE1120,Silva,Silva,silva-ve1120,VE1120,2,10.727,-68.403
+VE1121,Sucre,Sucre,sucre-ve1121,VE1121,2,11.003,-69.869
+VE1122,Tocopero,Tocopero,tocopero-ve1122,VE1122,1,11.491,-69.228
+VE1123,Unión,Union,union-ve1123,VE1123,3,10.863,-69.251
+VE1124,Urumaco,Urumaco,urumaco-ve1124,VE1124,2,11.125,-70.247
+VE1125,Zamora,Zamora,zamora-ve1125,VE1125,5,11.312,-69.326
